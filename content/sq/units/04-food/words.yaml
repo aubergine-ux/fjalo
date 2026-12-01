@@ -1,0 +1,386 @@
+# Food and drink
+- id: sq.w.buke
+  text: "bukë"
+  en: ["bread"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "buka", def_acc: "bukën" }
+  tags: [noun.fem, food]
+
+- id: sq.w.uje
+  text: "ujë"
+  en: ["water"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "uji", def_acc: "ujin" }
+  tags: [noun.masc, food]
+
+- id: sq.w.kafe
+  text: "kafe"
+  en: ["coffee"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "kafja", def_acc: "kafen" }
+  tags: [noun.fem, food]
+
+- id: sq.w.caj
+  text: "çaj"
+  en: ["tea"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "çaji", def_acc: "çajin" }
+  tags: [noun.masc, food]
+
+- id: sq.w.qumesht
+  text: "qumësht"
+  en: ["milk"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "qumështi" }
+  tags: [noun.masc, food]
+
+- id: sq.w.dua
+  text: "dua"
+  en: ["I want"]
+  pos: verb
+  tags: [verb.dua]
+
+- id: sq.w.me
+  text: "me"
+  en: ["with"]
+  pos: preposition
+  tags: [preposition.me]
+
+- id: sq.w.mish
+  text: "mish"
+  en: ["meat"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "mishi", def_acc: "mishin" }
+  tags: [noun.masc, food]
+
+- id: sq.w.peshk
+  text: "peshk"
+  en: ["fish"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "peshku" }
+  tags: [noun.masc, food]
+  note: "After k, the definite ending is -u: peshku."
+
+- id: sq.w.djathe
+  text: "djathë"
+  en: ["cheese"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "djathi" }
+  tags: [noun.masc, food]
+
+- id: sq.w.sallate
+  text: "sallatë"
+  en: ["salad"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "sallata", def_acc: "sallatën" }
+  tags: [noun.fem, food]
+
+- id: sq.w.supe
+  text: "supë"
+  en: ["soup"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "supa" }
+  tags: [noun.fem, food]
+
+- id: sq.w.apo
+  text: "apo"
+  en: ["or"]
+  pos: conjunction
+  tags: [conjunction]
+  note: "Used in questions that offer a choice."
+
+- id: sq.w.do
+  text: "do"
+  en: ["you want"]
+  pos: verb
+  tags: [verb.dua, informal]
+  note: "Also \"he wants\" and \"she wants\"."
+
+
+# Eating and drinking
+- id: sq.w.ha
+  text: "ha"
+  en: ["I eat", "you eat", "eats"]
+  pos: verb
+  tags: [verb.present]
+  note: "The same form for unë, ti and ai or ajo."
+
+- id: sq.w.pi
+  text: "pi"
+  en: ["I drink", "you drink", "drinks"]
+  pos: verb
+  tags: [verb.present]
+  note: "The same form for unë, ti and ai or ajo."
+
+- id: sq.w.mengjes
+  text: "mëngjes"
+  en: ["breakfast", "morning"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "mëngjesi" }
+  tags: [noun.masc, food]
+
+- id: sq.w.dreke
+  text: "drekë"
+  en: ["lunch"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "dreka" }
+  tags: [noun.fem, food]
+
+- id: sq.w.darke
+  text: "darkë"
+  en: ["dinner"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "darka", def_acc: "darkën" }
+  tags: [noun.fem, food]
+
+- id: sq.w.per
+  text: "për"
+  en: ["for"]
+  pos: preposition
+  tags: [preposition]
+
+- id: sq.w.fruta
+  text: "fruta"
+  en: ["fruit"]
+  pos: noun
+  gender: f
+  forms: { def_pl: "frutat" }
+  tags: [noun.fem, food, noun.plural]
+  note: "A plural word in Albanian."
+
+- id: sq.w.hame
+  text: "hamë"
+  en: ["we eat"]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.pime
+  text: "pimë"
+  en: ["we drink"]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.birre
+  text: "birrë"
+  en: ["beer"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "birra" }
+  tags: [noun.fem, food]
+
+- id: sq.w.vere
+  text: "verë"
+  en: ["wine"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "vera", def_acc: "verën" }
+  tags: [noun.fem, food]
+
+- id: sq.w.leng
+  text: "lëng"
+  en: ["juice"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "lëngu" }
+  tags: [noun.masc, food]
+
+- id: sq.w.bashke
+  text: "bashkë"
+  en: ["together"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.shpesh
+  text: "shpesh"
+  en: ["often"]
+  pos: adverb
+  tags: [adverb]
+
+
+# At the restaurant
+- id: sq.w.tavoline
+  text: "tavolinë"
+  en: ["table"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "tavolina" }
+  tags: [noun.fem]
+
+- id: sq.w.menu
+  text: "menu"
+  en: ["menu"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "menuja", def_acc: "menunë" }
+  tags: [noun.fem, food]
+
+- id: sq.w.llogari
+  text: "llogari"
+  en: ["bill", "check"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "llogaria", def_acc: "llogarinë" }
+  tags: [noun.fem, food]
+
+- id: sq.w.restorant
+  text: "restorant"
+  en: ["restaurant"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "restoranti" }
+  tags: [noun.masc, food]
+
+- id: sq.w.dicka
+  text: "diçka"
+  en: ["something", "anything"]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sq.w.tjeter
+  text: "tjetër"
+  en: ["other", "else", "next"]
+  pos: adjective
+  tags: [adjective.agreement]
+  note: "One of the few adjectives without i or e in front."
+
+- id: sq.w.sigurisht
+  text: "sigurisht"
+  en: ["of course", "certainly"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.do-te-doja
+  text: "do të doja"
+  en: ["I would like"]
+  pos: phrase
+  tags: [verb.dua, politeness]
+  note: "A polite way to order."
+
+- id: sq.w.akullore
+  text: "akullore"
+  en: ["ice cream"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "akullorja" }
+  tags: [noun.fem, food]
+
+- id: sq.w.embelsire
+  text: "ëmbëlsirë"
+  en: ["dessert"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "ëmbëlsira" }
+  tags: [noun.fem, food]
+
+- id: sq.w.i-ftohte
+  text: "i ftohtë"
+  en: ["cold"]
+  pos: adjective
+  forms: { f: "e ftohtë" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-ngrohte
+  text: "i ngrohtë"
+  en: ["warm", "hot"]
+  pos: adjective
+  forms: { f: "e ngrohtë" }
+  tags: [adjective.agreement]
+
+- id: sq.w.gote
+  text: "gotë"
+  en: ["glass"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "gota" }
+  tags: [noun.fem, food]
+
+- id: sq.w.shishe
+  text: "shishe"
+  en: ["bottle"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "shishja" }
+  tags: [noun.fem, food]
+
+
+# The object
+- id: sq.w.sheqer
+  text: "sheqer"
+  en: ["sugar"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "sheqeri" }
+  tags: [noun.masc, food]
+
+- id: sq.w.kripe
+  text: "kripë"
+  en: ["salt"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "kripa", def_acc: "kripën" }
+  tags: [noun.fem, food]
+
+- id: sq.w.me-jepni
+  text: "më jepni"
+  en: ["give me (formal)"]
+  pos: phrase
+  tags: [verb.imperative, formal]
+  note: "To a friend: më jep."
+
+
+# Likes
+- id: sq.w.me-pelqen
+  text: "më pëlqen"
+  en: ["I like"]
+  pos: phrase
+  tags: [verb.pelqen]
+  note: "Literally \"it pleases me\". The thing you like is the subject."
+
+- id: sq.w.me-pelqejne
+  text: "më pëlqejnë"
+  en: ["I like (several things)"]
+  pos: phrase
+  tags: [verb.pelqen]
+  note: "Used when what you like is plural."
+
+- id: sq.w.te-pelqen
+  text: "të pëlqen"
+  en: ["you like"]
+  pos: phrase
+  tags: [verb.pelqen, informal]
+
+- id: sq.w.i-shijshem
+  text: "i shijshëm"
+  en: ["tasty", "delicious"]
+  pos: adjective
+  forms: { f: "e shijshme" }
+  tags: [adjective.agreement, food]
+
+- id: sq.w.ushqim
+  text: "ushqim"
+  en: ["food"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "ushqimi" }
+  tags: [noun.masc, food]
+
+- id: sq.w.shqiptar
+  text: "shqiptar"
+  en: ["Albanian"]
+  pos: adjective
+  tags: [adjective.agreement]
+  note: "For people and things. The language is shqip."
+

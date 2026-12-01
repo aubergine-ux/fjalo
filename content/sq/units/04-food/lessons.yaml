@@ -1,0 +1,101 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.food
+    title: "Food and drink"
+    icon: food
+    lessons:
+      - id: sq.l.food-1
+        words: [sq.w.buke, sq.w.uje, sq.w.kafe, sq.w.caj, sq.w.qumesht, sq.w.dua, sq.w.me]
+        sentences: [sq.s.food-001, sq.s.food-002, sq.s.food-003, sq.s.food-004, sq.s.food-005, sq.s.food-006, sq.s.food-007, sq.s.food-008]
+      - id: sq.l.food-2
+        words: [sq.w.mish, sq.w.peshk, sq.w.djathe, sq.w.sallate, sq.w.supe, sq.w.apo, sq.w.do]
+        sentences: [sq.s.food-010, sq.s.food-011, sq.s.food-012, sq.s.food-013, sq.s.food-014, sq.s.food-015, sq.s.food-016, sq.s.food-017]
+
+  - id: sq.sk.eating
+    title: "Eating and drinking"
+    icon: cafe
+    tip: sq.g.ha-pi
+    lessons:
+      - id: sq.l.eat-1
+        words: [sq.w.ha, sq.w.pi, sq.w.mengjes, sq.w.dreke, sq.w.darke, sq.w.per, sq.w.fruta]
+        sentences: [sq.s.food-020, sq.s.food-021, sq.s.food-022, sq.s.food-023, sq.s.food-024, sq.s.food-025, sq.s.food-026, sq.s.food-027]
+      - id: sq.l.eat-2
+        words: [sq.w.hame, sq.w.pime, sq.w.birre, sq.w.vere, sq.w.leng, sq.w.bashke, sq.w.shpesh]
+        sentences: [sq.s.food-030, sq.s.food-031, sq.s.food-032, sq.s.food-033, sq.s.food-034, sq.s.food-035, sq.s.food-036, sq.s.food-037]
+
+  - id: sq.sk.restaurant
+    title: "At the restaurant"
+    icon: cart
+    lessons:
+      - id: sq.l.order-1
+        words: [sq.w.tavoline, sq.w.menu, sq.w.llogari, sq.w.restorant, sq.w.dicka, sq.w.tjeter, sq.w.sigurisht]
+        sentences: [sq.s.food-040, sq.s.food-041, sq.s.food-042, sq.s.food-043, sq.s.food-044, sq.s.food-045, sq.s.food-046, sq.s.food-047]
+      - id: sq.l.order-2
+        words: [sq.w.do-te-doja, sq.w.akullore, sq.w.embelsire, sq.w.i-ftohte, sq.w.i-ngrohte, sq.w.gote, sq.w.shishe]
+        sentences: [sq.s.food-050, sq.s.food-051, sq.s.food-052, sq.s.food-053, sq.s.food-054, sq.s.food-055, sq.s.food-056, sq.s.food-057, sq.s.food-058]
+
+  - id: sq.sk.object
+    title: "The bread, the water"
+    icon: tag
+    tip: sq.g.accusative
+    lessons:
+      - id: sq.l.acc-1
+        sentences: [sq.s.food-060, sq.s.food-061, sq.s.food-062, sq.s.food-063, sq.s.food-064, sq.s.food-065, sq.s.food-066]
+        exercises:
+          - type: choose_ending
+            item: sq.s.food-060
+            blank: "bukën"
+            options: ["buka", "bukë"]
+            tag: definite.accusative
+            explain: "The bread is the object of ha, so it takes the definite accusative: bukën."
+          - type: choose_ending
+            item: sq.s.food-061
+            blank: "ujin"
+            options: ["uji", "ujë"]
+            tag: definite.accusative
+            explain: "The water is the object of pi. Masculine -i becomes -in: ujin."
+          - type: choose_ending
+            item: sq.s.food-066
+            blank: "Kafja"
+            options: ["Kafen", "Kafe"]
+            tag: definite.nominative
+            explain: "Here the coffee is the subject, so it stays in the nominative: kafja."
+      - id: sq.l.acc-2
+        words: [sq.w.sheqer, sq.w.kripe, sq.w.me-jepni]
+        sentences: [sq.s.food-070, sq.s.food-071, sq.s.food-072, sq.s.food-073, sq.s.food-074, sq.s.food-075]
+        exercises:
+          - type: choose_ending
+            item: sq.s.food-070
+            blank: "kripën"
+            options: ["kripa", "kripë"]
+            tag: definite.accusative
+            explain: "The salt is the object. Feminine -a becomes -ën: kripën."
+          - type: choose_ending
+            item: sq.s.food-074
+            blank: "sallatën"
+            options: ["sallata", "sallatë"]
+            tag: definite.accusative
+            explain: "The salad is the object. Feminine -a becomes -ën: sallatën."
+
+  - id: sq.sk.likes
+    title: "Likes"
+    icon: heart
+    tip: sq.g.pelqen
+    lessons:
+      - id: sq.l.like-1
+        words: [sq.w.me-pelqen, sq.w.me-pelqejne, sq.w.te-pelqen, sq.w.i-shijshem, sq.w.ushqim, sq.w.shqiptar]
+        sentences: [sq.s.food-080, sq.s.food-082, sq.s.food-083, sq.s.food-084, sq.s.food-085, sq.s.food-087, sq.s.food-088]
+        exercises:
+          - type: choose_ending
+            item: sq.s.food-080
+            blank: "kafja"
+            options: ["kafen", "kafe"]
+            tag: verb.pelqen
+            explain: "With më pëlqen, what you like is the subject, so it is in the definite nominative: kafja."
+          - type: fill_blank
+            item: sq.s.food-084
+            blank: "pëlqejnë"
+            options: ["pëlqen", "pëlqej"]
+            tag: verb.pelqen
+            explain: "Frutat is plural, so the verb is plural: më pëlqejnë."

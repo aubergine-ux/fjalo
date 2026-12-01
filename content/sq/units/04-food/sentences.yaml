@@ -1,0 +1,532 @@
+# Food and drink
+- id: sq.s.food-001
+  text: "Dua një kafe."
+  en: "I want a coffee."
+  accept: ["Unë dua një kafe."]
+  accept_en: ["I want one coffee.", "I would like a coffee."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-002
+  text: "Dua ujë."
+  en: "I want water."
+  accept: ["Unë dua ujë."]
+  accept_en: ["I want some water.", "I would like water.", "I would like some water."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-003
+  text: "Dua një çaj, ju lutem."
+  en: "I want a tea, please."
+  accept: ["Ju lutem, dua një çaj."]
+  accept_en: ["I would like a tea, please.", "I want one tea, please."]
+  tags: [statement, verb.dua, food, politeness]
+
+- id: sq.s.food-004
+  text: "Bukë dhe ujë, ju lutem."
+  en: "Bread and water, please."
+  tags: [food, politeness]
+
+- id: sq.s.food-005
+  text: "Një kafe, ju lutem."
+  en: "A coffee, please."
+  accept_en: ["One coffee, please."]
+  tags: [food, politeness]
+
+- id: sq.s.food-006
+  text: "Dua kafe me qumësht."
+  en: "I want coffee with milk."
+  accept: ["Dua një kafe me qumësht.", "Unë dua kafe me qumësht."]
+  accept_en: ["I want a coffee with milk.", "I would like coffee with milk.", "I would like a coffee with milk."]
+  tags: [statement, verb.dua, food, preposition.me]
+
+- id: sq.s.food-007
+  text: "Çaj me qumësht?"
+  en: "Tea with milk?"
+  tags: [question, food, preposition.me]
+
+- id: sq.s.food-008
+  text: "Nuk dua kafe."
+  en: "I do not want coffee."
+  accept: ["Unë nuk dua kafe.", "S'dua kafe."]
+  accept_en: ["I do not want a coffee.", "I do not want any coffee."]
+  tags: [statement, negation, verb.dua, food]
+
+- id: sq.s.food-010
+  text: "Do mish apo peshk?"
+  en: "Do you want meat or fish?"
+  context: informal
+  accept: ["A do mish apo peshk?", "Do mish ose peshk?"]
+  accept_en: ["Would you like meat or fish?"]
+  tags: [question, verb.dua, food, informal]
+
+- id: sq.s.food-011
+  text: "Dua peshk."
+  en: "I want fish."
+  accept: ["Unë dua peshk."]
+  accept_en: ["I want the fish.", "I would like fish."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-012
+  text: "Dua një sallatë."
+  en: "I want a salad."
+  accept: ["Unë dua një sallatë."]
+  accept_en: ["I would like a salad."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-013
+  text: "Bukë me djathë."
+  en: "Bread with cheese."
+  accept_en: ["Bread and cheese."]
+  tags: [food, preposition.me]
+
+- id: sq.s.food-014
+  text: "Dua një supë."
+  en: "I want a soup."
+  accept: ["Unë dua një supë."]
+  accept_en: ["I want soup.", "I would like a soup.", "I want some soup."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-015
+  text: "Do një kafe?"
+  en: "Do you want a coffee?"
+  context: informal
+  accept: ["A do një kafe?", "Do kafe?"]
+  accept_en: ["Would you like a coffee?", "Do you want coffee?"]
+  tags: [question, verb.dua, food, informal]
+
+- id: sq.s.food-016
+  text: "Nuk dua mish."
+  en: "I do not want meat."
+  accept: ["Unë nuk dua mish.", "S'dua mish."]
+  accept_en: ["I do not want any meat."]
+  tags: [statement, negation, verb.dua, food]
+
+- id: sq.s.food-017
+  text: "Mish apo sallatë?"
+  en: "Meat or salad?"
+  tags: [question, food]
+
+
+# Eating and drinking
+- id: sq.s.food-020
+  text: "Unë ha bukë me djathë."
+  en: "I eat bread with cheese."
+  accept: ["Ha bukë me djathë."]
+  accept_en: ["I am eating bread with cheese.", "I eat bread and cheese."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-021
+  text: "Unë pi kafe."
+  en: "I drink coffee."
+  accept: ["Pi kafe."]
+  accept_en: ["I am drinking coffee."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-022
+  text: "Ti pi çaj?"
+  en: "Do you drink tea?"
+  context: informal
+  accept: ["Pi çaj?", "A pi çaj?", "A pi ti çaj?"]
+  accept_en: ["Are you drinking tea?"]
+  tags: [question, verb.present, food, informal]
+
+- id: sq.s.food-023
+  text: "Ajo ha fruta."
+  en: "She eats fruit."
+  accept_en: ["She is eating fruit.", "She eats fruits."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-024
+  text: "Për mëngjes ha bukë dhe pi qumësht."
+  en: "For breakfast I eat bread and drink milk."
+  accept_en: ["I eat bread and drink milk for breakfast.", "For breakfast I have bread and milk."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-025
+  text: "Për drekë ha peshk."
+  en: "For lunch I eat fish."
+  accept: ["Ha peshk për drekë."]
+  accept_en: ["I eat fish for lunch.", "For lunch I am eating fish.", "I have fish for lunch.", "For lunch I have fish."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-026
+  text: "Për darkë ha sallatë."
+  en: "For dinner I eat salad."
+  accept: ["Ha sallatë për darkë.", "Për darkë ha një sallatë."]
+  accept_en: ["I eat salad for dinner.", "For dinner I eat a salad.", "I have salad for dinner.", "For dinner I have salad."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-027
+  text: "Ai nuk ha mish."
+  en: "He does not eat meat."
+  accept: ["Ai s'ha mish."]
+  tags: [statement, negation, verb.present, food]
+
+- id: sq.s.food-030
+  text: "Ne hamë bashkë."
+  en: "We eat together."
+  accept: ["Hamë bashkë."]
+  accept_en: ["We are eating together."]
+  tags: [statement, verb.present]
+
+- id: sq.s.food-031
+  text: "Pimë një kafe?"
+  en: "Shall we have a coffee?"
+  accept: ["A pimë një kafe?", "Pimë një kafe bashkë?"]
+  accept_en: ["Shall we drink a coffee?", "Shall we get a coffee?", "Should we have a coffee?", "Do we drink a coffee?"]
+  tags: [question, verb.present, food]
+
+- id: sq.s.food-032
+  text: "Ne pimë verë."
+  en: "We drink wine."
+  accept: ["Pimë verë."]
+  accept_en: ["We are drinking wine."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-033
+  text: "Ai pi birrë."
+  en: "He drinks beer."
+  accept_en: ["He is drinking beer.", "He is drinking a beer.", "He drinks a beer."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-034
+  text: "Dua një lëng molle."
+  en: "I want an apple juice."
+  accept: ["Unë dua një lëng molle."]
+  accept_en: ["I want apple juice.", "I would like an apple juice.", "I want some apple juice."]
+  feedback:
+    - when: ["mollë"]
+      say: "\"Apple juice\" is lëng molle, with a special form of mollë."
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-035
+  text: "Hamë shpesh peshk."
+  en: "We often eat fish."
+  accept: ["Ne hamë shpesh peshk.", "Shpesh hamë peshk.", "Ne shpesh hamë peshk."]
+  accept_en: ["We eat fish often."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-036
+  text: "Unë pi shpesh çaj."
+  en: "I often drink tea."
+  accept: ["Pi shpesh çaj.", "Shpesh pi çaj.", "Unë shpesh pi çaj."]
+  accept_en: ["I drink tea often."]
+  tags: [statement, verb.present, food]
+
+- id: sq.s.food-037
+  text: "Ne hamë darkë bashkë."
+  en: "We eat dinner together."
+  accept: ["Hamë darkë bashkë.", "Ne hamë bashkë darkë."]
+  accept_en: ["We have dinner together.", "We are having dinner together.", "We are eating dinner together."]
+  tags: [statement, verb.present, food]
+
+
+# At the restaurant
+- id: sq.s.food-040
+  text: "Një tavolinë për dy, ju lutem."
+  en: "A table for two, please."
+  tags: [food, politeness]
+
+- id: sq.s.food-041
+  text: "Menunë, ju lutem."
+  en: "The menu, please."
+  feedback:
+    - when: ["menu", "menuja"]
+      say: "You are asking for it, so it is the object: menunë, not {given}."
+  tags: [food, politeness, definite.accusative]
+
+- id: sq.s.food-042
+  text: "Llogarinë, ju lutem."
+  en: "The bill, please."
+  accept_en: ["The check, please."]
+  feedback:
+    - when: ["llogari", "llogaria"]
+      say: "You are asking for it, so it is the object: llogarinë, not {given}."
+  tags: [food, politeness, definite.accusative]
+
+- id: sq.s.food-043
+  text: "Diçka tjetër?"
+  en: "Anything else?"
+  accept_en: ["Something else?"]
+  tags: [question, food]
+
+- id: sq.s.food-044
+  text: "Po, sigurisht."
+  en: "Yes, of course."
+  accept_en: ["Yes, certainly.", "Yes, sure."]
+  tags: [statement, politeness]
+
+- id: sq.s.food-045
+  text: "Jo, faleminderit, vetëm llogarinë."
+  en: "No, thank you, only the bill."
+  accept_en: ["No, thanks, just the bill.", "No, thank you, just the bill.", "No, thank you, only the check.", "No, thank you, just the check.", "No, thanks, only the bill."]
+  tags: [food, politeness, definite.accusative]
+
+- id: sq.s.food-046
+  text: "Ky restorant është shumë i mirë."
+  en: "This restaurant is very good."
+  tags: [statement, adjective.agreement, pronoun.demonstrative]
+
+- id: sq.s.food-047
+  text: "Dua diçka tjetër."
+  en: "I want something else."
+  accept: ["Unë dua diçka tjetër."]
+  accept_en: ["I would like something else."]
+  tags: [statement, verb.dua]
+
+- id: sq.s.food-050
+  text: "Do të doja një kafe, ju lutem."
+  en: "I would like a coffee, please."
+  accept_en: ["I would like one coffee, please."]
+  tags: [verb.dua, food, politeness]
+
+- id: sq.s.food-051
+  text: "Një gotë ujë, ju lutem."
+  en: "A glass of water, please."
+  accept_en: ["One glass of water, please."]
+  tags: [food, politeness]
+
+- id: sq.s.food-052
+  text: "Një shishe verë, ju lutem."
+  en: "A bottle of wine, please."
+  accept_en: ["One bottle of wine, please."]
+  tags: [food, politeness]
+
+- id: sq.s.food-053
+  text: "Dua një akullore."
+  en: "I want an ice cream."
+  accept: ["Unë dua një akullore."]
+  accept_en: ["I would like an ice cream.", "I want ice cream."]
+  tags: [statement, verb.dua, food]
+
+- id: sq.s.food-054
+  text: "Uji është i ftohtë."
+  en: "The water is cold."
+  feedback:
+    - when: ["e"]
+      say: "Ujë is masculine, so the adjective takes i: i ftohtë."
+  tags: [statement, adjective.agreement, definite.nominative]
+
+- id: sq.s.food-055
+  text: "Supa është e ngrohtë."
+  en: "The soup is warm."
+  accept_en: ["The soup is hot."]
+  feedback:
+    - when: ["i"]
+      say: "Supë is feminine, so the adjective takes e: e ngrohtë."
+  tags: [statement, adjective.agreement, definite.nominative]
+
+- id: sq.s.food-056
+  text: "Kafja është e ftohtë!"
+  en: "The coffee is cold!"
+  feedback:
+    - when: ["i"]
+      say: "Kafe is feminine, so the adjective takes e: e ftohtë."
+  tags: [statement, adjective.agreement, definite.nominative]
+
+- id: sq.s.food-057
+  text: "Do të doja një ëmbëlsirë."
+  en: "I would like a dessert."
+  accept_en: ["I would like dessert."]
+  tags: [verb.dua, food, politeness]
+
+- id: sq.s.food-058
+  text: "Një gotë verë dhe një birrë."
+  en: "A glass of wine and a beer."
+  accept_en: ["One glass of wine and one beer."]
+  tags: [food]
+
+
+# The object
+- id: sq.s.food-060
+  text: "Ana ha bukën."
+  en: "Ana is eating the bread."
+  accept: ["Ana e ha bukën."]
+  accept_en: ["Ana eats the bread."]
+  feedback:
+    - when: ["buka", "bukë"]
+      say: "The bread is what she eats, so it is the object: bukën, not {given}."
+  tags: [statement, definite.accusative, food]
+
+- id: sq.s.food-061
+  text: "Ben pi ujin."
+  en: "Ben is drinking the water."
+  accept: ["Ben e pi ujin."]
+  accept_en: ["Ben drinks the water."]
+  feedback:
+    - when: ["uji", "ujë"]
+      say: "The water is what he drinks, so it is the object: ujin, not {given}."
+  tags: [statement, definite.accusative, food]
+
+- id: sq.s.food-062
+  text: "Dua llogarinë."
+  en: "I want the bill."
+  accept: ["E dua llogarinë.", "Unë dua llogarinë."]
+  accept_en: ["I want the check.", "I would like the bill."]
+  feedback:
+    - when: ["llogaria", "llogari"]
+      say: "The bill is what you want, so it is the object: llogarinë, not {given}."
+  tags: [statement, definite.accusative, verb.dua]
+
+- id: sq.s.food-063
+  text: "Ajo pi çajin."
+  en: "She is drinking the tea."
+  accept: ["Ajo e pi çajin."]
+  accept_en: ["She drinks the tea."]
+  feedback:
+    - when: ["çaji", "çaj"]
+      say: "The tea is the object: çajin, not {given}."
+  tags: [statement, definite.accusative, food]
+
+- id: sq.s.food-064
+  text: "Ai ha mishin."
+  en: "He is eating the meat."
+  accept: ["Ai e ha mishin."]
+  accept_en: ["He eats the meat."]
+  feedback:
+    - when: ["mishi", "mish"]
+      say: "The meat is the object: mishin, not {given}."
+  tags: [statement, definite.accusative, food]
+
+- id: sq.s.food-065
+  text: "Buka është e mirë."
+  en: "The bread is good."
+  accept_en: ["The bread is nice."]
+  feedback:
+    - when: ["bukën"]
+      say: "Here the bread is the subject, so it stays in the nominative: buka."
+  tags: [statement, definite.nominative, adjective.agreement]
+
+- id: sq.s.food-066
+  text: "Kafja është shumë e mirë."
+  en: "The coffee is very good."
+  accept_en: ["The coffee is really good."]
+  feedback:
+    - when: ["kafen"]
+      say: "Here the coffee is the subject, so it stays in the nominative: kafja."
+  tags: [statement, definite.nominative, adjective.agreement]
+
+- id: sq.s.food-070
+  text: "Më jepni kripën, ju lutem."
+  en: "Give me the salt, please."
+  context: formal
+  accept: ["Ju lutem, më jepni kripën."]
+  accept_en: ["Please give me the salt.", "Pass me the salt, please.", "Please pass me the salt."]
+  feedback:
+    - when: ["kripa", "kripë"]
+      say: "The salt is the object: kripën, not {given}."
+  tags: [verb.imperative, definite.accusative, politeness, formal]
+
+- id: sq.s.food-071
+  text: "Më jepni bukën, ju lutem."
+  en: "Give me the bread, please."
+  context: formal
+  accept: ["Ju lutem, më jepni bukën."]
+  accept_en: ["Please give me the bread.", "Pass me the bread, please.", "Please pass me the bread."]
+  feedback:
+    - when: ["buka", "bukë"]
+      say: "The bread is the object: bukën, not {given}."
+  tags: [verb.imperative, definite.accusative, politeness, formal]
+
+- id: sq.s.food-072
+  text: "Kafe pa sheqer, ju lutem."
+  en: "Coffee without sugar, please."
+  accept: ["Një kafe pa sheqer, ju lutem."]
+  accept_en: ["A coffee without sugar, please.", "Coffee with no sugar, please."]
+  tags: [food, politeness]
+
+- id: sq.s.food-073
+  text: "E dua kafen pa sheqer."
+  en: "I want the coffee without sugar."
+  accept: ["Dua kafen pa sheqer.", "Kafen e dua pa sheqer."]
+  accept_en: ["I want my coffee without sugar.", "I would like the coffee without sugar."]
+  feedback:
+    - when: ["kafja", "kafe"]
+      say: "The coffee is the object: kafen, not {given}."
+  tags: [statement, definite.accusative, verb.dua]
+
+- id: sq.s.food-074
+  text: "Ajo ha sallatën."
+  en: "She is eating the salad."
+  accept: ["Ajo e ha sallatën."]
+  accept_en: ["She eats the salad."]
+  feedback:
+    - when: ["sallata", "sallatë"]
+      say: "The salad is the object: sallatën, not {given}."
+  tags: [statement, definite.accusative, food]
+
+- id: sq.s.food-075
+  text: "Ai pi verën."
+  en: "He is drinking the wine."
+  accept: ["Ai e pi verën."]
+  accept_en: ["He drinks the wine."]
+  feedback:
+    - when: ["vera", "verë"]
+      say: "The wine is the object: verën, not {given}."
+  tags: [statement, definite.accusative, food]
+
+
+# Likes
+- id: sq.s.food-080
+  text: "Më pëlqen kafja."
+  en: "I like coffee."
+  accept: ["Kafja më pëlqen.", "Mua më pëlqen kafja."]
+  accept_en: ["I like the coffee."]
+  feedback:
+    - when: ["kafen", "kafe"]
+      say: "With më pëlqen, the thing you like is the subject, so it is in the definite nominative: kafja."
+  tags: [statement, verb.pelqen, definite.nominative]
+
+- id: sq.s.food-082
+  text: "Nuk më pëlqen mishi."
+  en: "I do not like meat."
+  accept: ["Mishi nuk më pëlqen.", "S'më pëlqen mishi."]
+  accept_en: ["I do not like the meat."]
+  feedback:
+    - when: ["mishin", "mish"]
+      say: "With më pëlqen, the thing you like is the subject: mishi."
+  tags: [statement, negation, verb.pelqen, definite.nominative]
+
+- id: sq.s.food-083
+  text: "Të pëlqen çaji?"
+  en: "Do you like tea?"
+  context: informal
+  accept: ["A të pëlqen çaji?"]
+  accept_en: ["Do you like the tea?"]
+  feedback:
+    - when: ["çajin", "çaj"]
+      say: "With të pëlqen, the thing liked is the subject: çaji."
+  tags: [question, verb.pelqen, informal]
+
+- id: sq.s.food-084
+  text: "Më pëlqejnë frutat."
+  en: "I like fruit."
+  accept: ["Frutat më pëlqejnë."]
+  accept_en: ["I like fruits.", "I like the fruit."]
+  feedback:
+    - when: ["pëlqen"]
+      say: "Frutat is plural, so the verb is plural too: më pëlqejnë."
+  tags: [statement, verb.pelqen, noun.plural]
+
+- id: sq.s.food-085
+  text: "Më pëlqen ushqimi shqiptar."
+  en: "I like Albanian food."
+  accept: ["Ushqimi shqiptar më pëlqen."]
+  accept_en: ["I like the Albanian food."]
+  tags: [statement, verb.pelqen, definite.nominative]
+
+- id: sq.s.food-087
+  text: "Peshku është i shijshëm."
+  en: "The fish is tasty."
+  accept_en: ["The fish is delicious."]
+  tags: [statement, adjective.agreement, food]
+
+- id: sq.s.food-088
+  text: "Më pëlqejnë mollët."
+  en: "I like apples."
+  accept: ["Mollët më pëlqejnë."]
+  accept_en: ["I like the apples."]
+  feedback:
+    - when: ["pëlqen"]
+      say: "Mollët is plural, so the verb is plural too: më pëlqejnë."
+  tags: [statement, verb.pelqen, noun.plural]
+

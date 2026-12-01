@@ -14,6 +14,7 @@ import { goHome } from '@/platform/nav';
 import { useAppState } from '@/state/hooks';
 import { store } from '@/state/store';
 import { radius, space, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 type Step = 'welcome' | 'course' | 'goal';
 
@@ -43,7 +44,7 @@ function Choice({ title, body, selected, onPress, testID, right }: { title: stri
   );
 }
 
-export default function Onboarding() {
+function Onboarding() {
   const params = useLocalSearchParams<{ step?: Step }>();
   const { t } = useTranslation();
   const settings = useAppState((s) => s.settings);
@@ -156,3 +157,5 @@ const styles = StyleSheet.create({
     padding: space.lg,
   },
 });
+
+export default whenReady(Onboarding);

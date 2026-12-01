@@ -9,6 +9,7 @@ import { Table, TipCard } from '@/components/TipCard';
 import { useAppState } from '@/state/hooks';
 import { useCourse } from '@/state/selectors';
 import { radius, space, TOUCH, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 function Fold({ title, children, testID }: { title: string; children: React.ReactNode; testID: string }) {
   const theme = useTheme();
@@ -33,7 +34,7 @@ function Fold({ title, children, testID }: { title: string; children: React.Reac
   );
 }
 
-export default function ReferenceScreen() {
+function ReferenceScreen() {
   const theme = useTheme();
   const { t } = useTranslation();
   const bundle = useCourse();
@@ -121,3 +122,5 @@ const styles = StyleSheet.create({
   foldHead: { flexDirection: 'row', alignItems: 'center', minHeight: 56, paddingHorizontal: space.lg, gap: space.sm },
   foldBody: { paddingHorizontal: space.lg, paddingBottom: space.lg, gap: space.md },
 });
+
+export default whenReady(ReferenceScreen);

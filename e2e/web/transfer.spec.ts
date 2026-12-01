@@ -22,8 +22,12 @@ test('progress moves to another device by QR code', async ({ page, baseURL }, te
   await page.getByTestId('tip-start').click();
   await solveSession(page, bundle);
   await page.getByTestId('complete-continue').click();
+  await expect(page.getByTestId('streak-count')).toHaveAttribute('aria-label', '1 day streak');
 
-  await page.goto('./transfer');
+  // Reach the transfer screen the way a learner does.
+  await page.getByTestId('tab-profile').click();
+  await page.getByTestId('open-settings').click();
+  await page.getByTestId('settings-transfer').click();
   await page.getByTestId('transfer-send').click();
   const code = page.getByTestId('qr-code');
   await expect(code).toBeVisible();

@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { SideNav, SidePanel } from '@/components/WideLayout';
 import { useAppState } from '@/state/hooks';
 import { WIDE, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 const ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   index: 'map',
@@ -13,7 +14,7 @@ const ICONS: Record<string, keyof typeof Ionicons.glyphMap> = {
   profile: 'person',
 };
 
-export default function TabsLayout() {
+function TabsLayout() {
   const theme = useTheme();
   const { t } = useTranslation();
   const { width } = useWindowDimensions();
@@ -48,3 +49,5 @@ export default function TabsLayout() {
     </View>
   );
 }
+
+export default whenReady(TabsLayout);

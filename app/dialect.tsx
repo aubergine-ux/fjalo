@@ -13,11 +13,12 @@ import { goHome } from '@/platform/nav';
 import { useAppState } from '@/state/hooks';
 import { store } from '@/state/store';
 import { radius, space, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 /** The sentence used as the audio sample for each dialect. */
 const SAMPLE = 'sq.s.greet-044';
 
-export default function DialectScreen() {
+function DialectScreen() {
   const theme = useTheme();
   const { t } = useTranslation();
   const current = useAppState((s) => s.settings.dialect);
@@ -96,3 +97,5 @@ const styles = StyleSheet.create({
   beta: { borderRadius: radius.pill, paddingHorizontal: space.sm, paddingVertical: 2 },
   sample: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginTop: space.sm },
 });
+
+export default whenReady(DialectScreen);

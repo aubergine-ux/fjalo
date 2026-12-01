@@ -4,8 +4,9 @@ import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
 import { TipCard } from '@/components/TipCard';
 import { useCourse } from '@/state/selectors';
+import { whenReady } from '@/state/whenReady';
 
-export default function TipScreen() {
+function TipScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { t } = useTranslation();
   const tip = useCourse()?.tips[id];
@@ -16,3 +17,5 @@ export default function TipScreen() {
     </Screen>
   );
 }
+
+export default whenReady(TipScreen);

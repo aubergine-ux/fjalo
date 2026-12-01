@@ -1,7 +1,7 @@
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { AppState } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
@@ -10,6 +10,7 @@ import { syncReminder } from '@/platform/notifications';
 import { useAppState } from '@/state/hooks';
 import { store } from '@/state/store';
 import { createDriver } from '@/storage/driver';
+import { MemoryStorage } from '@/storage/memory';
 import { useTheme } from '@/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
@@ -19,13 +20,13 @@ export default function RootLayout() {
   const theme = useTheme();
   const ready = useAppState((s) => s.ready);
   const locale = useAppState((s) => s.settings.locale);
-  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     store
       .init(createDriver())
+      // If the database cannot be opened, keep the app usable for this session.
+      .catch(() => store.init(new MemoryStorage()))
       .then(() => syncReminder())
-      .catch(() => setFailed(true))
       .finally(() => SplashScreen.hideAsync().catch(() => {}));
     const sub = AppState.addEventListener('change', (state) => {
       if (state === 'active') store.refreshDay();
@@ -36,8 +37,6 @@ export default function RootLayout() {
   useEffect(() => {
     if (ready) initI18n(locale);
   }, [ready, locale]);
-
-  if (!ready && !failed) return null;
 
   const base = theme.dark ? DarkTheme : DefaultTheme;
   const navTheme = {

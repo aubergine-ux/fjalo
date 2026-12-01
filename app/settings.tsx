@@ -12,6 +12,7 @@ import { requestReminderPermission, syncReminder } from '@/platform/notification
 import { useAppState } from '@/state/hooks';
 import { store, type Settings } from '@/state/store';
 import { radius, space, TOUCH, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 function notify(title: string, body?: string) {
   if (Platform.OS === 'web') window.alert(body ? `${title}\n\n${body}` : title);
@@ -43,7 +44,7 @@ function Stepper({ value, onChange, label, testID }: { value: string; onChange: 
   );
 }
 
-export default function SettingsScreen() {
+function SettingsScreen() {
   const theme = useTheme();
   const { t } = useTranslation();
   const settings = useAppState((s) => s.settings);
@@ -251,3 +252,5 @@ const styles = StyleSheet.create({
   stepValue: { minWidth: 64, textAlign: 'center' },
   about: { paddingHorizontal: space.lg, paddingVertical: space.md, gap: space.xs },
 });
+
+export default whenReady(SettingsScreen);

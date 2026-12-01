@@ -15,6 +15,7 @@ import { goHome } from '@/platform/nav';
 import { updateWidget } from '@/platform/widget';
 import type { SessionSummary } from '@/state/store';
 import { radius, space, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 function Stat({ icon, value, label, color, delay }: { icon: keyof typeof Ionicons.glyphMap; value: string; label: string; color: string; delay: number }) {
   const theme = useTheme();
@@ -35,7 +36,7 @@ function Stat({ icon, value, label, color, delay }: { icon: keyof typeof Ionicon
   );
 }
 
-export default function CompleteScreen() {
+function CompleteScreen() {
   const params = useLocalSearchParams<{ summary: string; kind?: string }>();
   const theme = useTheme();
   const motion = useMotion();
@@ -107,3 +108,5 @@ const styles = StyleSheet.create({
   stat: { flex: 1, alignItems: 'center', gap: 2, borderWidth: 2, borderRadius: radius.lg, paddingVertical: space.lg, paddingHorizontal: space.xs },
   banner: { flexDirection: 'row', alignItems: 'center', gap: space.md, alignSelf: 'stretch', borderRadius: radius.lg, padding: space.lg },
 });
+
+export default whenReady(CompleteScreen);

@@ -12,6 +12,7 @@ import { isHumanAudio } from '@/content';
 import { exportRecordings, recordedNames, recordingFile, RECORDING_SUPPORTED, saveRecording } from '@/platform/recordings';
 import { useCourse } from '@/state/selectors';
 import { radius, space, TOUCH, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 type Filter = 'todo' | 'all' | 'gheg';
 
@@ -27,7 +28,7 @@ interface Entry {
  * Hidden screen for native speakers: read each sentence, and the take is saved under
  * the file name the content build expects. Opened by tapping the version number seven times.
  */
-export default function RecordingScreen() {
+function RecordingScreen() {
   const theme = useTheme();
   const { t } = useTranslation();
   const bundle = useCourse();
@@ -196,3 +197,5 @@ const styles = StyleSheet.create({
   nav: { flexDirection: 'row', gap: space.sm },
   flex: { flex: 1, paddingHorizontal: space.sm },
 });
+
+export default whenReady(RecordingScreen);

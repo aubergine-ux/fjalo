@@ -9,9 +9,10 @@ import { T } from '@/components/Text';
 import { useAppState } from '@/state/hooks';
 import { useCourse } from '@/state/selectors';
 import { CONTENT_WIDTH, radius, space, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 /** Bottom sheet shown when a skill on the path is tapped. */
-export default function SkillSheet() {
+function SkillSheet() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const theme = useTheme();
   const insets = useSafeAreaInsets();
@@ -86,3 +87,5 @@ const styles = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: space.md, marginBottom: space.sm },
   icon: { width: 56, height: 56, borderRadius: 18, alignItems: 'center', justifyContent: 'center' },
 });
+
+export default whenReady(SkillSheet);

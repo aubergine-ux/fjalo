@@ -25,6 +25,7 @@ import { speechAvailable } from '@/platform/speech';
 import { useAppState } from '@/state/hooks';
 import { store, type ExerciseOutcome, type SessionResult } from '@/state/store';
 import { CONTENT_WIDTH, space, TOUCH, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 type Kind = 'lesson' | 'review' | 'weak' | 'checkpoint';
 
@@ -61,7 +62,7 @@ function patternTips(bundle: CourseBundle, specs: ExerciseSpec[], seen: string[]
   });
 }
 
-export default function SessionScreen() {
+function SessionScreen() {
   const params = useLocalSearchParams<{ kind?: Kind; id?: string; tip?: string }>();
   const kind: Kind = params.kind ?? 'lesson';
   const theme = useTheme();
@@ -94,6 +95,7 @@ export default function SessionScreen() {
   }, []);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [saving, setSaving] = useState(false);
+  const [pressed, setPressed] = useState<{ n: number; at: number }>();
   const cardsByIndex = useRef<Record<number, string[]>>({});
 
   useEffect(() => {
@@ -228,6 +230,7 @@ export default function SessionScreen() {
     onEnter: () => (phase === 'feedback' && result ? advance(result.verdict) : check()),
     onNumber: (n) => {
       if (phase !== 'answer' || !exercise) return;
+      if (exercise.kind === 'match') return setPressed({ n, at: Date.now() });
       if (exercise.kind === 'choice' || exercise.kind === 'listen_choose') {
         const option = exercise.options[n - 1];
         if (option) setValue(option.id);
@@ -269,7 +272,9 @@ export default function SessionScreen() {
         >
           <Ionicons name="close" size={28} color={theme.muted} />
         </Pressable>
-        <ProgressBar value={phase === 'tip' ? 0 : progress(session)} label={t('lesson.progress')} />
+        <View style={styles.bar}>
+          <ProgressBar value={phase === 'tip' ? 0 : progress(session)} label={t('lesson.progress')} />
+        </View>
       </View>
 
       <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
@@ -288,6 +293,7 @@ export default function SessionScreen() {
               onSkip={() => setSession((s) => skip(s))}
               result={result ?? undefined}
               autoPlay={settings.listening}
+              pressed={pressed}
             />
           ) : null}
         </View>
@@ -342,7 +348,17 @@ export default function SessionScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1 },
-  header: { flexDirection: 'row', alignItems: 'center', gap: space.md, paddingHorizontal: space.lg, paddingBottom: space.sm },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.md,
+    paddingHorizontal: space.lg,
+    paddingBottom: space.sm,
+    width: '100%',
+    maxWidth: CONTENT_WIDTH + 2 * space.lg,
+    alignSelf: 'center',
+  },
+  bar: { flex: 1, flexDirection: 'row' },
   close: { width: TOUCH, height: TOUCH, alignItems: 'center', justifyContent: 'center', marginLeft: -space.sm },
   scroll: { flexGrow: 1, padding: space.lg, paddingBottom: space.xxl },
   column: { width: '100%', maxWidth: CONTENT_WIDTH, alignSelf: 'center' },
@@ -350,3 +366,5 @@ const styles = StyleSheet.create({
   sheetWrap: { width: '100%', maxWidth: CONTENT_WIDTH + 2 * space.lg, alignSelf: 'center' },
   empty: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: space.lg, padding: space.xl },
 });
+
+export default whenReady(SessionScreen);

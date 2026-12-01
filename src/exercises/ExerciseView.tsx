@@ -25,6 +25,8 @@ interface Props {
   /** Set once the answer was checked; inputs are locked and the right option is marked. */
   result?: CheckResult;
   autoPlay: boolean;
+  /** Latest number key press, forwarded to exercises that handle keys themselves. */
+  pressed?: { n: number; at: number };
 }
 
 export function instructionKey(exercise: Resolved): string {
@@ -62,7 +64,7 @@ function ContextChip({ exercise, bundle }: { exercise: Resolved; bundle: CourseB
   );
 }
 
-export function ExerciseView({ exercise, bundle, value, onChange, onSubmit, onMatchDone, onSkip, result, autoPlay }: Props) {
+export function ExerciseView({ exercise, bundle, value, onChange, onSubmit, onMatchDone, onSkip, result, autoPlay, pressed }: Props) {
   const theme = useTheme();
   const { t } = useTranslation();
   const locked = !!result;
@@ -124,7 +126,7 @@ export function ExerciseView({ exercise, bundle, value, onChange, onSubmit, onMa
       );
       break;
     case 'match':
-      body = <Match pairs={exercise.pairs} onDone={onMatchDone} />;
+      body = <Match pairs={exercise.pairs} onDone={onMatchDone} pressed={pressed} />;
       break;
     case 'listen_type':
       body = (

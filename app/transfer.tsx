@@ -15,6 +15,7 @@ import { Scanner } from '@/platform/Scanner';
 import { store } from '@/state/store';
 import type { Snapshot } from '@/storage/types';
 import { space, TOUCH, useTheme } from '@/theme';
+import { whenReady } from '@/state/whenReady';
 
 type Mode = 'menu' | 'send' | 'receive';
 
@@ -139,7 +140,7 @@ function Receive({ onDone }: { onDone: () => void }) {
   );
 }
 
-export default function TransferScreen() {
+function TransferScreen() {
   const theme = useTheme();
   const { t } = useTranslation();
   const [mode, setMode] = useState<Mode>('menu');
@@ -195,3 +196,5 @@ const styles = StyleSheet.create({
   center: { alignItems: 'center', gap: space.lg },
   progress: { alignSelf: 'stretch', alignItems: 'center', gap: space.sm, flexDirection: 'column', minHeight: 48 },
 });
+
+export default whenReady(TransferScreen);

@@ -1,0 +1,12 @@
+{
+  "plugins": [
+    "expo-router",
+    "expo-sqlite",
+    "expo-audio",
+    "expo-status-bar",
+    "expo-sharing",
+    "expo-localization",
+    "expo-font",
+    "expo-splash-screen"
+  ]
+}

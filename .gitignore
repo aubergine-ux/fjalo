@@ -1,0 +1,61 @@
+# dependencies
+node_modules/
+
+# expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# native projects are generated with `expo prebuild`
+/android/
+/ios/
+
+# build output
+build/
+*.apk
+*.aab
+*.ipa
+*.tsbuildinfo
+coverage/
+
+# generated at build time
+/assets/audio/generated/
+/src/content/generated/
+
+# signing, never commit
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+credentials.json
+
+# env
+.env
+.env.*
+!.env.example
+
+# local tooling and notes
+CLAUDE.md
+.claude/
+notes/
+*.local.md
+
+# editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*

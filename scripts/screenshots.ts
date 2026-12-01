@@ -231,9 +231,8 @@ async function hero(browser: Browser) {
   const video = await page.video()!.path();
   await context.close();
   const out = path.join(ROOT, 'docs/images/hero.gif');
-  const skip = String(Math.max(0, (fs.statSync(video).size, 0)));
   execFileSync('ffmpeg', [
-    '-loglevel', 'error', '-y', '-sseof', `-${seconds}`, '-i', video, '-ss', skip,
+    '-loglevel', 'error', '-y', '-sseof', `-${seconds}`, '-i', video, '-ss', '3.4',
     '-vf', 'fps=12,scale=320:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer:bayer_scale=4',
     out,
   ]);

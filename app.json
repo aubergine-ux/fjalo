@@ -7,6 +7,7 @@
     "expo-sharing",
     "expo-localization",
     "expo-font",
-    "expo-splash-screen"
+    "expo-splash-screen",
+    "expo-speech-recognition"
   ]
 }

@@ -150,7 +150,7 @@ The name blends *fjalë* and *slovo*, the Albanian and Slovak words for "word". 
 | Platform | How | Status |
 | :-- | :-- | :-- |
 | **Web** | [armd.one/fjalo](https://armd.one/fjalo/). Use "Install" or "Add to Home Screen" to keep it offline | Live |
-| **Android** | APK from [GitHub Releases](https://github.com/aubergine-ux/fjalo/releases) | Available |
+| **Android** | Signed APK from [GitHub Releases](https://github.com/aubergine-ux/fjalo/releases) | First release in preparation |
 | **Google Play, IzzyOnDroid** | | Planned |
 | **iOS** | | Planned, see [docs/RELEASING.md](docs/RELEASING.md#ios) |
 

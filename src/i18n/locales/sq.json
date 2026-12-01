@@ -110,7 +110,8 @@
     "listening": "Po dëgjoj…",
     "stopListening": "Ndalo dëgjimin",
     "micDenied": "Fjalo ka nevojë për mikrofonin për ushtrimet e të folurit.",
-    "cantSpeak": "Nuk mund të flas tani"
+    "cantSpeak": "Nuk mund të flas tani",
+    "listenTap": "Prek atë që dëgjon"
   },
   "context": {
     "formal": "me mirësjellje",

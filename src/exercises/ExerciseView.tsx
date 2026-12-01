@@ -38,7 +38,7 @@ export function instructionKey(exercise: Resolved): string {
     case 'match':
       return 'exercise.match';
     case 'listen_type':
-      return 'exercise.listenType';
+      return exercise.tiles.length ? 'exercise.listenTap' : 'exercise.listenType';
     case 'listen_choose':
       return 'exercise.listenChoose';
     case 'fill_blank':
@@ -134,15 +134,19 @@ export function ExerciseView({ exercise, bundle, value, onChange, onSubmit, onMa
           <View style={styles.center}>
             <AudioButtons audio={exercise.audio} size="large" />
           </View>
-          <TypeInput
-            value={value}
-            onChange={onChange}
-            onSubmit={onSubmit}
-            disabled={locked}
-            keys={keys}
-            lang={exercise.answer.lang}
-            placeholder={t(`exercise.typeIn.${exercise.answer.lang}`)}
-          />
+          {exercise.tiles.length ? (
+            <TilesInput tiles={exercise.tiles} onChange={onChange} disabled={locked} />
+          ) : (
+            <TypeInput
+              value={value}
+              onChange={onChange}
+              onSubmit={onSubmit}
+              disabled={locked}
+              keys={keys}
+              lang={exercise.answer.lang}
+              placeholder={t(`exercise.typeIn.${exercise.answer.lang}`)}
+            />
+          )}
         </>
       );
       break;

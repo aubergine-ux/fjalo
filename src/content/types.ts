@@ -57,7 +57,7 @@ export type ExerciseSpec =
   | { type: 'translate'; item: string; direction: Direction; input: 'tiles' | 'type'; distractors?: string[]; dialect?: Dialect }
   | { type: 'choice'; item: string; direction: Direction; options: string[]; dialect?: Dialect }
   | { type: 'match'; words: string[] }
-  | { type: 'listen_type'; item: string; dialect?: Dialect }
+  | { type: 'listen_type'; item: string; input?: 'tiles' | 'type'; dialect?: Dialect }
   | { type: 'listen_choose'; item: string; options: string[]; dialect?: Dialect }
   | { type: 'fill_blank'; item: string; blank: string; options?: string[]; tag?: string; explain?: string }
   | { type: 'choose_ending'; item: string; blank: string; options: string[]; tag: string; explain: string }

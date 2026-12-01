@@ -1,6 +1,6 @@
 # Plays the first Albanian lesson from a fresh install: grammar tip, every exercise
 # type in the lesson, one deliberate mistake that has to come back at the end,
-# and the completion screen. Typing leaves out diacritics on purpose.
+# and the completion screen. The first lessons are tap-only, so nothing is typed.
 appId: io.github.aubergineux.fjalo
 ---
 - runFlow: onboard-sq.yaml
@@ -61,65 +61,47 @@ appId: io.github.aubergineux.fjalo
 - tapOn: "good evening"
 - runFlow: check.yaml
 
-# Translate by typing, without diacritics
+# Word tiles into English
 - assertVisible:
     id: "ex:translate:sq.s.greet-001"
 - tapOn:
-    id: answer-input
-- inputText: "miredita"
-- hideKeyboard
+    id: tile-good
 - tapOn:
-    id: check-button
-- assertVisible:
-    id: feedback-spelling
-- tapOn:
-    id: continue-button
+    id: tile-day
+- runFlow: check.yaml
 
-# Listen and type, using the special-letter keys
+# Listen and tap
 - assertVisible:
     id: "ex:listen_type:sq.s.greet-002"
 - tapOn:
-    id: answer-input
-- inputText: "mir"
+    id: audio-play
 - tapOn:
-    id: "key-ë"
-- inputText: "m"
+    id: "tile-mirëmëngjes"
+- runFlow: check.yaml
+
+# Word tiles into Albanian
 - tapOn:
-    id: "key-ë"
-- inputText: "ngjes"
+    id: "tile-mirëmbrëma"
 - runFlow: check.yaml
 
 - tapOn:
-    id: answer-input
-- inputText: "mirembrema"
+    id: "tile-përshëndetje"
 - runFlow: check.yaml
 
-- tapOn:
-    id: answer-input
-- inputText: "pershendetje"
-- runFlow: check.yaml
-
-# Word tiles
 - assertVisible:
     id: "ex:translate:sq.s.greet-005"
 - tapOn:
-    id: tile-po
+    id: tile-yes
 - tapOn:
-    id: tile-faleminderit
+    id: tile-thank
+- tapOn:
+    id: tile-you
 - runFlow: check.yaml
 
-# Speaking appears only when the device recognizes Albanian offline
-- runFlow:
-    when:
-      visible:
-        id: speak-skip
-    commands:
-      - tapOn:
-          id: speak-skip
-
 - tapOn:
-    id: answer-input
-- inputText: "jo faleminderit"
+    id: tile-jo
+- tapOn:
+    id: tile-faleminderit
 - runFlow: check.yaml
 
 # The missed exercise returns at the end

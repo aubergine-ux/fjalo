@@ -3,6 +3,8 @@ import { mulberry32, shuffle, tokens } from './text';
 
 export const MIN_EXERCISES = 5;
 export const MAX_EXERCISES = 15;
+/** Number of lessons at the start of a course that never ask the learner to type. */
+export const TAP_ONLY_LESSONS = 4;
 
 export interface PlanInput {
   /** Stable seed text, normally the lesson id, so builds are reproducible. */
@@ -14,6 +16,11 @@ export interface PlanInput {
   extra: ExerciseSpec[];
   /** Other words the learner already knows, used as wrong options. */
   pool: Word[];
+  /**
+   * False for a course's first lessons: beginners answer by tapping (tiles, choices, pairs)
+   * and are not asked to type until they have seen how the language is spelled.
+   */
+  typing?: boolean;
 }
 
 function hash(text: string): number {
@@ -71,6 +78,14 @@ export function planLesson(input: PlanInput): ExerciseSpec[] {
   sentences.forEach((s, i) => {
     const length = tokens(s.text).length;
     const mode = SENTENCE_CYCLE[(i + (hash(input.seed) % SENTENCE_CYCLE.length)) % SENTENCE_CYCLE.length];
+    if (input.typing === false) {
+      const kind = i % 4;
+      if (kind === 0) practice.push({ type: 'translate', item: s.id, direction: 'to-en', input: 'tiles' });
+      else if (kind === 1) practice.push({ type: 'listen_type', item: s.id, input: 'tiles' });
+      else if (kind === 2) practice.push({ type: 'translate', item: s.id, direction: 'to-target', input: 'tiles' });
+      else practice.push(length >= 3 ? { type: 'reorder', item: s.id } : { type: 'listen_type', item: s.id, input: 'tiles' });
+      return;
+    }
     if (length < 2) {
       practice.push(
         i % 2 === 0

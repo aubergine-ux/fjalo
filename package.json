@@ -16,10 +16,14 @@
     "content:report": "tsx scripts/review-report.ts",
     "audio": "tsx scripts/generate-audio.ts",
     "postinstall": "npm run content:build",
-    "web:build": "expo export --platform web --output-dir dist && tsx scripts/finish-web.ts",
+    "web:build": "npm run content:build && expo export --platform web --output-dir dist && tsx scripts/finish-web.ts",
     "test:web": "playwright test",
     "audio:import": "tsx scripts/import-recordings.ts",
-    "screenshots": "tsx scripts/screenshots.ts"
+    "screenshots": "tsx scripts/screenshots.ts",
+    "prestart": "npm run content:build",
+    "preandroid": "npm run content:build",
+    "preios": "npm run content:build",
+    "preweb": "npm run content:build"
   },
   "dependencies": {
     "@expo/metro-runtime": "~58.0.17",

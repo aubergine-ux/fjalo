@@ -24,6 +24,21 @@ export function loadBundle(course: 'sq' | 'sk'): Bundle {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
+/**
+ * A lesson with an exercise where the learner types a target-language sentence
+ * that contains diacritics. Earlier lessons of a course are tap-only.
+ */
+export function typingExercise(bundle: Bundle): { lesson: string; item: string } {
+  for (const [lesson, l] of Object.entries(bundle.lessons)) {
+    for (const e of l.exercises) {
+      const text = bundle.sentences[e.item]?.text ?? '';
+      const typed = e.type === 'translate' && e.input === 'type' && e.direction === 'to-target';
+      if (typed && text.normalize('NFD') !== text.normalize('NFC')) return { lesson, item: e.item };
+    }
+  }
+  throw new Error('no typing exercise with diacritics');
+}
+
 const strip = (s: string) => s.replace(/^[.,!?;:"“”„()…–—]+|[.,!?;:"“”„()…–—]+$/g, '');
 
 export async function onboard(page: Page, course: 'sq' | 'sk'): Promise<void> {
@@ -51,6 +66,8 @@ async function tapTiles(page: Page, sentence: string, lowerFirst: boolean): Prom
 }
 
 export interface SolveOptions {
+  /** Stop, without answering, at the first exercise for which this returns true. */
+  stopAt?: (exercise: { kind: string; id: string; typed: boolean; toEnglish: boolean }) => boolean;
   /** Answer the first exercise of this kind wrongly once, to exercise the retry queue. */
   failOnce?: boolean;
 }
@@ -96,6 +113,7 @@ export async function solveSession(page: Page, bundle: Bundle, options: SolveOpt
       await page.getByTestId('speak-skip').click();
       continue;
     }
+    if (options.stopAt?.({ kind, id, typed: hasInput, toEnglish })) return answered;
 
     if (hasOptions) {
       const spec = bundle.lessons && Object.values(bundle.lessons).flatMap((l) => l.exercises).find(

@@ -17,7 +17,7 @@ import type {
   Word,
 } from '../../src/content/types';
 import { audioName } from '../../src/content/audioName';
-import { planLesson } from '../../src/engine/plan';
+import { planLesson, TAP_ONLY_LESSONS } from '../../src/engine/plan';
 
 export { audioName };
 import { normalize, tokens } from '../../src/engine/text';
@@ -235,6 +235,7 @@ export function loadCourse(course: CourseId, contentDir = CONTENT_DIR): LoadedCo
           sentences,
           extra: list(l.exercises),
           pool: seenWords.slice(-30),
+          typing: Object.keys(bundle.lessons).length >= TAP_ONLY_LESSONS,
         });
         bundle.lessons[l.id] = { id: l.id, skill: skill.id, exercises } satisfies Lesson;
         skill.lessons.push(l.id);

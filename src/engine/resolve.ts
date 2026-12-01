@@ -54,7 +54,7 @@ export type Resolved =
       correct: string;
     })
   | (Base & { kind: 'match'; pairs: { id: string; target: string; en: string; audio?: string }[] })
-  | (Base & { kind: 'listen_type'; audio: string; en: string; answer: AnswerSpec })
+  | (Base & { kind: 'listen_type'; audio: string; en: string; answer: AnswerSpec; tiles: string[] })
   | (Base & { kind: 'listen_choose'; audio: string; options: Option[]; correct: string })
   | (Base & {
       kind: 'fill_blank';
@@ -333,8 +333,15 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
     case 'choice':
       return asChoice(spec.direction, spec.options);
     case 'listen_type':
-      if (!audio) return asTranslate('to-target', 'type', [], true);
-      return { ...base, kind: 'listen_type', audio, en, answer: targetAnswer(ctx, item, form) };
+      if (!audio) return asTranslate('to-target', spec.input ?? 'type', [], true);
+      return {
+        ...base,
+        kind: 'listen_type',
+        audio,
+        en,
+        answer: targetAnswer(ctx, item, form),
+        tiles: spec.input === 'tiles' ? tilesFor(form.text, lessonPool(ctx, item.id, false), rand, bundle.names) : [],
+      };
     case 'listen_choose': {
       if (!audio) return asChoice('to-en', spec.options, true);
       const all = spec.options.includes(item.id) ? spec.options : [item.id, ...spec.options];

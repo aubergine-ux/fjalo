@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { COURSES, loadBundle, onboard } from './helpers';
+import { COURSES, loadBundle, onboard, solveSession, typingExercise } from './helpers';
 
 test('a lesson can be played with the keyboard alone', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name.startsWith('mobile'), 'physical keyboards are a desktop feature');
@@ -37,35 +37,16 @@ test('a lesson can be played with the keyboard alone', async ({ page }, testInfo
 test('diacritic shortcuts work while typing', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name.startsWith('mobile'), 'physical keyboards are a desktop feature');
   test.skip(!COURSES.includes('sq'), 'uses the Albanian course');
+  const bundle = loadBundle('sq');
+  const target = typingExercise(bundle);
   await onboard(page, 'sq');
-  await page.getByTestId('node-sq.sk.hello').click();
-  await page.getByTestId('skill-start').click();
-  await page.getByTestId('tip-start').click();
-  for (let i = 0; i < 30; i++) {
-    const exercise = page.locator('[data-testid^="ex:"]');
-    await expect(exercise).toBeVisible();
-    const kind = ((await exercise.getAttribute('data-testid')) ?? '').split(':')[1];
-    const input = page.getByTestId('answer-input');
-    if ((await input.count()) && !/English/.test((await page.getByTestId('instruction').textContent()) ?? '')) {
-      await input.click();
-      await page.keyboard.type('mire:dita c,aj');
-      await expect(input).toHaveValue('mirëdita çaj');
-      await page.getByTestId('key-ë').click();
-      await expect(input).toHaveValue('mirëdita çajë');
-      return;
-    }
-    if (kind === 'match') {
-      const lefts = await page.locator('[data-testid^="match-l-"]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(8)));
-      for (const pair of lefts) {
-        await page.getByTestId(`match-l-${pair}`).click();
-        await page.getByTestId(`match-r-${pair}`).click();
-      }
-      await expect(page.getByTestId(`match-l-${lefts[0]}`)).toBeHidden();
-    } else {
-      await page.keyboard.press('1');
-      await page.keyboard.press('Enter');
-      await page.keyboard.press('Enter');
-    }
-  }
-  throw new Error('no typing exercise found');
+  await page.goto(`./session?kind=lesson&id=${target.lesson}`);
+  await solveSession(page, bundle, { stopAt: (e) => e.id === target.item && e.typed && !e.toEnglish });
+
+  const input = page.getByTestId('answer-input');
+  await input.click();
+  await page.keyboard.type('mire:dita c,aj');
+  await expect(input).toHaveValue('mirëdita çaj');
+  await page.getByTestId('key-ë').click();
+  await expect(input).toHaveValue('mirëdita çajë');
 });

@@ -1,0 +1,40 @@
+Fjalo teaches two languages and tries to teach them well: Albanian and Slovak, for English speakers, from the first hello to a solid A2 level.
+
+The name blends fjalë and slovo, the Albanian and Slovak words for "word".
+
+SHORT LESSONS, REAL GRAMMAR
+• Five-minute lessons: translate, listen, match, build sentences, choose the right ending, speak
+• Grammar tip cards with colour-coded endings, so you see the pattern instead of memorising tables
+• Albanian: noun gender, definite endings (libër → libri), cases step by step, present, past and future
+• Slovak: three genders, six cases introduced one at a time, verb aspect pairs, the rhythmic rule
+• Declension and conjugation tables always one tap away
+
+ANSWER CHECKING THAT IS FAIR
+• Forgot a diacritic? Your answer counts, and the right spelling is shown
+• Small typos are forgiven, every sensible alternative is accepted
+• Wrong answers come with a reason: "Use the accusative here: knihu, not kniha"
+• Special letters (ë ç á č ď ľ š ž …) sit above your keyboard
+
+REVIEW THAT ADAPTS TO YOU
+• Spaced repetition with FSRS: hard words return sooner, easy ones wait
+• Daily review, a "weak words" mode, and a word list showing how well you know each word
+• Missed exercises come back at the end of the lesson until you get them
+
+ALBANIAN, NORTH AND SOUTH
+• Learn Standard Albanian, or choose northern Gheg as spoken in Kosovo (beta)
+• Both forms are always accepted; the differences are taught as patterns
+
+MOTIVATION WITHOUT PRESSURE
+• XP, daily goals from casual to intense, streaks with streak freezes
+• Unit trophies and achievements
+• A home screen widget with your streak and today's goal
+• Friendly reminders at a time you choose
+• Meet Kami, a young chamois who is at home in the Tatras and the Albanian Alps
+
+PRIVATE BY DESIGN
+• Works fully offline: courses, audio and progress are on your device
+• No account, no ads, no analytics. The app does not even ask for internet access
+• Back up or move your progress with a file or QR codes
+
+OPEN SOURCE
+Fjalo is free software. Lessons are drafts until a native speaker has reviewed them, and the app shows you how much has been reviewed. Native speakers are very welcome to help: https://github.com/aubergine-ux/fjalo

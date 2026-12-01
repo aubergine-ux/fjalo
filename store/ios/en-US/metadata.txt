@@ -1,0 +1,6 @@
+Name: Fjalo: Albanian & Slovak
+Subtitle: Short daily lessons, offline
+Keywords: albanian,slovak,shqip,slovenčina,learn,language,lessons,vocabulary,grammar,flashcards,offline,kosovo
+Category: Education
+Support URL: https://github.com/aubergine-ux/fjalo/issues
+Privacy policy URL: https://github.com/aubergine-ux/fjalo/blob/main/PRIVACY.md

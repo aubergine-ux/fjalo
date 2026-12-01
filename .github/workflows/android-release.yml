@@ -2,7 +2,8 @@ name: Android release
 
 on:
   push:
-    tags: ['v*']
+    # Test builds are uploaded by hand and are not rebuilt here.
+    tags: ['v*', '!v*-test*']
   workflow_dispatch:
 
 permissions:

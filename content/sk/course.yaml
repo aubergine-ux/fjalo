@@ -1,0 +1,89 @@
+id: sk
+version: 1
+name: Slovak
+special_keys: [á, ä, č, ď, é, í, ľ, ĺ, ň, ó, ô, ŕ, š, ť, ú, ý, ž]
+# Proper names used in sentences. They keep their capital letter on word tiles.
+names: [Jana, Peter, Slovensko, Slovenska, Slovensku, Anglicko, Anglicka, Amerika, Ameriky, Albánsko, Albánska, Bratislava, Bratislavy, Bratislave, Košice, Košíc, Košiciach, Dunčo]
+
+units:
+  - id: sk.u.greetings
+    dir: 01-greetings
+    title: Greetings
+    description: Say hello, ask how someone is, and introduce yourself.
+  - id: sk.u.numbers
+    dir: 02-numbers
+    title: Numbers
+    description: Count to a hundred, say your age, ask for prices and tell the time.
+  - id: sk.u.family
+    dir: 03-family
+    title: Family
+    description: Talk about your family, say what you have, and describe people.
+  - id: sk.u.food
+    dir: 04-food
+    title: Food
+    description: Order food and drink, say what you like, and ask for the bill.
+  - id: sk.u.travel
+    dir: 05-travel
+    title: Travel basics
+    description: Find your way around town, say where you are going, and buy a ticket.
+  - id: sk.u.routine
+    dir: 06-daily-routine
+    title: Daily routine
+    description: Describe your day and week, and talk about yesterday and tomorrow.
+
+# Every tag used on a word, sentence or drill must be listed here.
+tags:
+  - greeting
+  - politeness
+  - question
+  - statement
+  - negation
+  - formal
+  - informal
+  - verb.byt
+  - verb.mat
+  - verb.present
+  - verb.imperative
+  - reflexive
+  - pronoun.personal
+  - possessive
+  - noun.masc
+  - noun.fem
+  - noun.neut
+  - adjective.agreement
+  - case.nominative
+  - case.genitive
+  - case.accusative
+  - preposition.z
+  - adverb
+  - conjunction
+  - country
+  - language
+  - numeral
+  - number.agreement
+  - age
+  - price
+  - time
+  - family
+  - food
+  - drink
+  - likes
+  - place
+  - transport
+  - direction
+  - day
+  - routine
+  - rhythmic
+  - case.locative
+  - case.instrumental
+  - case.dative
+  - preposition.s
+  - preposition.v
+  - preposition.na
+  - preposition.do
+  - preposition.k
+  - verb.chciet
+  - verb.ist
+  - verb.past
+  - verb.future
+  - aspect

@@ -1,0 +1,298 @@
+- id: sk.r.pronouns
+  title: Personal pronouns
+  group: Pronouns
+  head: [Person, Slovak, English]
+  rows:
+    - [1st singular, ja, I]
+    - [2nd singular, ty, you]
+    - [3rd singular masculine, on, he]
+    - [3rd singular feminine, ona, she]
+    - [3rd singular neuter, ono, it]
+    - [1st plural, my, we]
+    - [2nd plural or polite, vy, you]
+    - [3rd plural (men or mixed), oni, they]
+    - [3rd plural (others), ony, they]
+
+- id: sk.r.byt-present
+  title: "byť (to be), present"
+  group: Verbs
+  note: The negative is formed with a separate nie.
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, som, nie som]
+    - [ty, si, nie si]
+    - [on / ona / ono, je, nie je]
+    - [my, sme, nie sme]
+    - [vy, ste, nie ste]
+    - [oni / ony, sú, nie sú]
+
+- id: sk.r.mat-present
+  title: "mať (to have), present"
+  group: Verbs
+  note: With sa it means "to be doing" (Ako sa máš?).
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, mám, nemám]
+    - [ty, máš, nemáš]
+    - [on / ona / ono, má, nemá]
+    - [my, máme, nemáme]
+    - [vy, máte, nemáte]
+    - [oni / ony, majú, nemajú]
+
+- id: sk.r.hovorit-present
+  title: "hovoriť (to speak), present"
+  group: Verbs
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, hovorím, nehovorím]
+    - [ty, hovoríš, nehovoríš]
+    - [on / ona / ono, hovorí, nehovorí]
+    - [my, hovoríme, nehovoríme]
+    - [vy, hovoríte, nehovoríte]
+    - [oni / ony, hovoria, nehovoria]
+
+- id: sk.r.adjective-nominative
+  title: Adjective endings, nominative singular
+  group: Adjectives
+  head: [Gender, Ending, Example]
+  rows:
+    - [masculine, -ý, dobrý deň]
+    - [feminine, -á, dobrá noc]
+    - [neuter, -é, dobré ráno]
+
+- id: sk.r.cases
+  title: The six cases
+  group: Nouns
+  note: Each case has a typical job. The question words help to find it.
+  head: [Case, Question, Typical use]
+  rows:
+    - [nominative, kto? čo?, the subject]
+    - [genitive, koho? čoho?, "after z, do, bez; of something"]
+    - [dative, komu? čomu?, "after k; the receiver"]
+    - [accusative, koho? čo?, the object]
+    - [locative, o kom? o čom?, "after v, na, pri, o; a place"]
+    - [instrumental, kým? čím?, "after s; the means"]
+
+- id: sk.r.noun-chlap
+  title: "chlap (man): masculine, people"
+  group: Nouns
+  note: The model for masculine nouns that name people.
+  head: [Case, Singular]
+  rows:
+    - [nominative, chlap]
+    - [genitive, chlapa]
+    - [dative, chlapovi]
+    - [accusative, chlapa]
+    - [locative, o chlapovi]
+    - [instrumental, chlapom]
+
+- id: sk.r.noun-dub
+  title: "dub (oak): masculine, things"
+  group: Nouns
+  note: The model for masculine nouns that name things and end in a hard consonant.
+  head: [Case, Singular]
+  rows:
+    - [nominative, dub]
+    - [genitive, duba]
+    - [dative, dubu]
+    - [accusative, dub]
+    - [locative, o dube]
+    - [instrumental, dubom]
+
+- id: sk.r.noun-zena
+  title: "žena (woman): feminine, hard"
+  group: Nouns
+  note: The model for feminine nouns in -a after a hard consonant.
+  head: [Case, Singular]
+  rows:
+    - [nominative, žena]
+    - [genitive, ženy]
+    - [dative, žene]
+    - [accusative, ženu]
+    - [locative, o žene]
+    - [instrumental, ženou]
+
+- id: sk.r.noun-ulica
+  title: "ulica (street): feminine, soft"
+  group: Nouns
+  note: The model for feminine nouns in -a after a soft consonant.
+  head: [Case, Singular]
+  rows:
+    - [nominative, ulica]
+    - [genitive, ulice]
+    - [dative, ulici]
+    - [accusative, ulicu]
+    - [locative, o ulici]
+    - [instrumental, ulicou]
+
+- id: sk.r.noun-mesto
+  title: "mesto (town): neuter"
+  group: Nouns
+  note: The model for neuter nouns in -o.
+  head: [Case, Singular]
+  rows:
+    - [nominative, mesto]
+    - [genitive, mesta]
+    - [dative, mestu]
+    - [accusative, mesto]
+    - [locative, o meste]
+    - [instrumental, mestom]
+
+- id: sk.r.adjective-rhythm
+  title: Adjective endings and the rhythmic rule
+  group: Adjectives
+  note: After a long syllable the ending is short.
+  head: [Gender, After a short syllable, After a long syllable]
+  rows:
+    - [masculine, dobrý, krásny]
+    - [feminine, dobrá, krásna]
+    - [neuter, dobré, krásne]
+
+- id: sk.r.possessives
+  title: Possessives
+  group: Pronouns
+  note: Jeho, jej and ich never change.
+  head: [Owner, Masculine, Feminine, Neuter]
+  rows:
+    - [my, môj, moja, moje]
+    - [your, tvoj, tvoja, tvoje]
+    - [his, jeho, jeho, jeho]
+    - [her, jej, jej, jej]
+    - [our, náš, naša, naše]
+    - [your (polite or plural), váš, vaša, vaše]
+    - [their, ich, ich, ich]
+
+- id: sk.r.chciet-present
+  title: "chcieť (to want), present"
+  group: Verbs
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, chcem, nechcem]
+    - [ty, chceš, nechceš]
+    - [on / ona / ono, chce, nechce]
+    - [my, chceme, nechceme]
+    - [vy, chcete, nechcete]
+    - [oni / ony, chcú, nechcú]
+
+- id: sk.r.ist-present
+  title: "ísť (to go), present"
+  group: Verbs
+  note: In the negative the i turns into j.
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, idem, nejdem]
+    - [ty, ideš, nejdeš]
+    - [on / ona / ono, ide, nejde]
+    - [my, ideme, nejdeme]
+    - [vy, idete, nejdete]
+    - [oni / ony, idú, nejdú]
+
+- id: sk.r.robit-present
+  title: "robiť (to do), present"
+  group: Verbs
+  head: [Person, Form, Negative]
+  rows:
+    - [ja, robím, nerobím]
+    - [ty, robíš, nerobíš]
+    - [on / ona / ono, robí, nerobí]
+    - [my, robíme, nerobíme]
+    - [vy, robíte, nerobíte]
+    - [oni / ony, robia, nerobia]
+
+- id: sk.r.jest-pit-present
+  title: "jesť (to eat) and piť (to drink), present"
+  group: Verbs
+  head: [Person, jesť, piť]
+  rows:
+    - [ja, jem, pijem]
+    - [ty, ješ, piješ]
+    - [on / ona / ono, je, pije]
+    - [my, jeme, pijeme]
+    - [vy, jete, pijete]
+    - [oni / ony, jedia, pijú]
+
+- id: sk.r.past
+  title: "Past tense: robiť"
+  group: Verbs
+  note: Ja, ty, my and vy add the present of byť. The third person does not.
+  head: [Person, A man, A woman]
+  rows:
+    - [ja, robil som, robila som]
+    - [ty, robil si, robila si]
+    - [on / ona, robil, robila]
+    - [ono, robilo, robilo]
+    - [my, robili sme, robili sme]
+    - [vy, robili ste, robili ste]
+    - [oni / ony, robili, robili]
+
+- id: sk.r.past-irregular
+  title: Past forms to remember
+  group: Verbs
+  head: [Verb, A man, A woman, Several]
+  rows:
+    - [byť (to be), bol, bola, boli]
+    - [mať (to have), mal, mala, mali]
+    - [ísť (to go), išiel, išla, išli]
+    - [jesť (to eat), jedol, jedla, jedli]
+    - [piť (to drink), pil, pila, pili]
+    - [čítať (to read), čítal, čítala, čítali]
+    - [spať (to sleep), spal, spala, spali]
+
+- id: sk.r.future
+  title: "Future: byť and budem + infinitive"
+  group: Verbs
+  note: Only imperfective verbs use budem. A perfective verb forms the future by itself.
+  head: [Person, byť, pracovať]
+  rows:
+    - [ja, budem, budem pracovať]
+    - [ty, budeš, budeš pracovať]
+    - [on / ona / ono, bude, bude pracovať]
+    - [my, budeme, budeme pracovať]
+    - [vy, budete, budete pracovať]
+    - [oni / ony, budú, budú pracovať]
+
+- id: sk.r.aspect-pairs
+  title: Aspect pairs
+  group: Verbs
+  note: The imperfective verb shows an action in progress or repeated. The perfective one shows a single finished action.
+  head: [Imperfective, Perfective, Meaning]
+  rows:
+    - [robiť, urobiť, to do]
+    - [písať, napísať, to write]
+    - [kupovať, kúpiť, to buy]
+    - [čítať, prečítať, to read]
+    - [jesť, zjesť, to eat]
+    - [piť, vypiť, to drink]
+    - [učiť sa, naučiť sa, to learn]
+    - [vidieť, uvidieť, to see]
+
+- id: sk.r.numbers
+  title: Numbers
+  group: Numbers
+  note: Tens and ones are written as one word (dvadsaťjeden, tridsaťpäť).
+  head: [Number, Slovak, Number, Slovak]
+  rows:
+    - ["0", nula, "11", jedenásť]
+    - ["1", jeden / jedna / jedno, "12", dvanásť]
+    - ["2", dva / dve, "13", trinásť]
+    - ["3", tri, "14", štrnásť]
+    - ["4", štyri, "15", pätnásť]
+    - ["5", päť, "16", šestnásť]
+    - ["6", šesť, "17", sedemnásť]
+    - ["7", sedem, "18", osemnásť]
+    - ["8", osem, "19", devätnásť]
+    - ["9", deväť, "20", dvadsať]
+    - ["10", desať, "30", tridsať]
+    - ["40", štyridsať, "50", päťdesiat]
+    - ["60", šesťdesiat, "70", sedemdesiat]
+    - ["80", osemdesiat, "90", deväťdesiat]
+    - ["100", sto, "21", dvadsaťjeden]
+
+- id: sk.r.counting
+  title: Counting things
+  group: Numbers
+  head: [How many, Noun form, Year, Euro, Hour]
+  rows:
+    - ["1", singular, jeden rok, jedno euro, jedna hodina]
+    - ["2 to 4", plural, dva roky, dve eurá, dve hodiny]
+    - ["5 and more", genitive plural, päť rokov, päť eur, päť hodín]

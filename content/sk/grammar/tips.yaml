@@ -1,0 +1,373 @@
+# Mark the part of a word you want highlighted with braces: dobr{ý}.
+- id: sk.g.sounds
+  title: The sounds of Slovak
+  blocks:
+    - p: Slovak is spelled the way it sounds, and the stress is always on the first syllable. Two marks above letters do most of the work.
+    - table:
+        head: [Mark, What it does, Example]
+        rows:
+          - ["{´} dĺžeň", "makes the sound long: á é í ó ú ý, and also ĺ ŕ", "{á}no (yes)"]
+          - ["{ˇ} mäkčeň", "makes the consonant soft or hushing: č š ž ď ť ň ľ", "{ď}akujem (thank you)"]
+    - table:
+        head: [Letter, Sounds like, Example]
+        rows:
+          - ["{č}", "ch in \"church\"", "ve{č}er (evening)"]
+          - ["{š}", "sh in \"ship\"", "{š}tudent (student)"]
+          - ["{ž}", "s in \"measure\"", "{ž}ena (woman)"]
+          - ["{ď} {ť} {ň} {ľ}", "d, t, n, l with the tongue flat on the palate, like \"dy\", \"ty\", \"ny\", \"ly\"", "de{ň} (day)"]
+          - ["{ch}", "ch in Scottish \"loch\"; it counts as one letter", "tro{ch}u (a little)"]
+          - ["{c}", "ts in \"cats\"", "no{c} (night)"]
+          - ["{j}", "y in \"yes\"", "aho{j} (hi)"]
+          - ["{ô}", "uo, as in \"quote\" without the q", "st{ô}l (table)"]
+          - ["{ä}", "a plain e", "m{ä}so (meat)"]
+    - p: "Before e, i and í, the letters d, t and n are soft even without a mark: {de}ň sounds like \"dyen\" and {ni}e like \"nyieh\"."
+    - p: Leaving out the marks when you type is accepted here, but the correct spelling is always shown so you can learn it.
+
+- id: sk.g.ty-vy
+  title: Two ways to say "you"
+  blocks:
+    - p: "Use {ty} with one person you know well: a friend, a relative, a child. Use {vy} with strangers and older people, and whenever you speak to more than one person."
+    - p: The verb ending changes with it.
+    - example: "Ako sa m{áš}?"
+      en: How are you? (to a friend)
+    - example: "Ako sa m{áte}?"
+      en: How are you? (polite, or to several people)
+    - p: "Slovak asks \"how do you have yourself?\". The little word {sa} belongs to the verb and always sits in second place in the sentence: Mám {sa} dobre. Ako {sa} máš?"
+    - p: The pronoun itself is usually left out, because the verb ending already shows who is meant. A small label next to each sentence tells you which form is expected.
+
+- id: sk.g.byt
+  title: "Byť: to be"
+  blocks:
+    - p: The verb "to be" is irregular, as in English.
+    - table:
+        head: [Person, Form, Meaning]
+        rows:
+          - [ja, "{som}", I am]
+          - [ty, "{si}", you are]
+          - [on / ona / ono, "{je}", he / she / it is]
+          - [my, "{sme}", we are]
+          - [vy, "{ste}", you are (polite or plural)]
+          - [oni / ony, "{sú}", they are]
+    - example: "{Som} Jana."
+      en: I am Jana.
+    - example: "On {je} učiteľ."
+      en: He is a teacher.
+    - p: "Slovak has no words for \"a\" or \"the\": on je učiteľ is \"he is a teacher\"."
+    - p: "To say what something is not, put {nie} in front: ona {nie je} učiteľka. Other verbs get the prefix ne- instead: {ne}rozumiem."
+    - p: "For your name, Slovak says \"I call myself\": Volám {sa} Jana."
+
+- id: sk.g.z-genitive
+  title: "From: z and your first case"
+  blocks:
+    - p: "Slovak nouns change their ending depending on their job in the sentence. These endings are called cases. There are six, and you will meet them one at a time."
+    - p: "The preposition {z} (from) is followed by the genitive case."
+    - table:
+        head: [Basic form, After z, Meaning]
+        rows:
+          - ["Slovensk{o}", "zo Slovensk{a}", from Slovakia]
+          - ["Anglick{o}", "z Anglick{a}", from England]
+          - ["Albánsk{o}", "z Albánsk{a}", from Albania]
+          - ["Amerik{a}", "z Amerik{y}", from America]
+    - p: "Neuter nouns in {-o} change it to {-a}. Feminine nouns in {-a} change it to {-y}."
+    - p: "Before s, z, š and ž the preposition becomes {zo}, simply because z Slovenska would be hard to say."
+    - example: "Odkiaľ si? Som {zo} Slovensk{a}."
+      en: Where are you from? I am from Slovakia.
+
+- id: sk.g.dobry
+  title: "Three genders, three endings"
+  blocks:
+    - p: "Every Slovak noun is masculine, feminine or neuter, and an adjective takes a matching ending. You have already been using all three."
+    - table:
+        head: [Gender, Typical noun ending, Good…]
+        rows:
+          - [masculine, a consonant, "dobr{ý} deň, dobr{ý} večer"]
+          - [feminine, "-a, or a soft consonant", "dobr{á} učiteľka, dobr{á} noc"]
+          - [neuter, "-o, -e", "dobr{é} ráno, dobr{é} meno"]
+    - p: "The ending of the noun usually tells you its gender: učiteľ and študent are masculine, učiteľk{a} is feminine, men{o} and rán{o} are neuter."
+    - p: "A wish is short for \"I wish you…\", so it is in the accusative case. For feminine nouns the adjective changes from {-á} to {-ú}:"
+    - example: "Dobr{ú} noc!"
+      en: Good night!
+    - example: "To je dobr{á} noc."
+      en: It is a good night.
+
+- id: sk.g.counting
+  title: "One, a few, many"
+  blocks:
+    - p: "Slovak counts in three steps. The noun after a number changes depending on how many there are."
+    - table:
+        head: [How many, Noun form, Example]
+        rows:
+          - ["1", "singular", "jeden rok, jedno euro"]
+          - ["2, 3, 4", "plural", "dva rok{y}, dve eur{á}"]
+          - ["5 and more", "genitive plural", "päť rok{ov}, päť eur"]
+    - p: "The step from four to five is the one to remember. It is the same for hours, euros, years and everything else."
+    - p: "One and two also change with gender: {jeden} rok, {jedna} hodina, {jedno} euro; {dva} roky, but {dve} hodiny and {dve} eurá."
+    - p: "For age, Slovak uses mať (to have), not byť."
+    - example: "Koľko máš rokov? Mám dvadsať rok{ov}."
+      en: How old are you? I am twenty.
+    - example: "Peter má tri rok{y}."
+      en: Peter is three.
+
+- id: sk.g.time
+  title: Telling the time
+  blocks:
+    - p: "Hodina means both \"hour\" and \"o'clock\". It follows the counting steps, and the verb changes with it."
+    - table:
+        head: [Time, Slovak]
+        rows:
+          - ["1:00", "{Je} jedna hodin{a}."]
+          - ["2:00, 3:00, 4:00", "{Sú} dve hodin{y}."]
+          - ["5:00 and later", "{Je} päť hod{ín}."]
+    - p: "With two, three and four the verb is plural (sú). From five up, the hours are counted as one amount, so the verb goes back to je."
+    - example: "Koľko je hodín?"
+      en: What time is it?
+    - example: "Je osem hodín ráno."
+      en: It is eight in the morning.
+
+- id: sk.g.moj
+  title: "My and your"
+  blocks:
+    - p: "Môj (my) and tvoj (your) take the gender of the thing that is owned, like an adjective."
+    - table:
+        head: [Gender, My, Your, Example]
+        rows:
+          - [masculine, "m{ôj}", "tv{oj}", "môj brat"]
+          - [feminine, "moj{a}", "tvoj{a}", "moja sestra"]
+          - [neuter, "moj{e}", "tvoj{e}", "moje meno"]
+    - p: "It does not matter who is speaking. A man and a woman both say moja sestra, because sestra is feminine."
+    - p: "Náš (our) works the same way: náš, naš{a}, naš{e}. Jeho (his) and jej (her) never change."
+    - example: "To je moj{a} mama a to je m{ôj} otec."
+      en: This is my mum and this is my father.
+
+- id: sk.g.accusative-people
+  title: "The accusative: who you have"
+  blocks:
+    - p: "The person or thing a verb acts on is its object. In Slovak the object is in the accusative case, and for many nouns that means a new ending."
+    - table:
+        head: [Basic form, After mám, Meaning]
+        rows:
+          - ["sestr{a}", "mám sestr{u}", I have a sister]
+          - ["mam{a}", "mám mam{u}", I have a mum]
+          - [brat, "mám brat{a}", I have a brother]
+          - [syn, "mám syn{a}", I have a son]
+          - [dieťa, "mám dieťa", I have a child]
+    - p: "Feminine nouns change {-a} to {-u}."
+    - p: "Masculine nouns for people and animals add {-a}. Some lose a vowel on the way: otec, otc{a}; pes, ps{a}."
+    - p: "Neuter nouns do not change at all."
+    - example: "Nemám sestr{u}, ale mám brat{a}."
+      en: I do not have a sister, but I have a brother.
+
+- id: sk.g.rhythm
+  title: The rhythmic rule
+  blocks:
+    - p: "Slovak does not like two long syllables in a row. When the stem of a word already ends in a long syllable, the ending that follows is shortened."
+    - table:
+        head: [Short stem, Long stem]
+        rows:
+          - ["dobr{ý}", "krásn{y}"]
+          - ["dobr{á}", "krásn{a}"]
+          - ["dobr{é}", "krásn{e}"]
+    - p: "A syllable is long when it has á, é, í, ó, ú, ý, ĺ, ŕ, or a double vowel such as ia, ie, iu and ô."
+    - p: "The same rule works in verbs. Volám has a long ending, but čítam and bývam do not, because čít- and býv- are already long."
+    - example: "Moja sestra je krásn{a} a dobr{á}."
+      en: My sister is beautiful and good.
+
+- id: sk.g.accusative-things
+  title: "The accusative: what you eat and drink"
+  blocks:
+    - p: "Food and drink are objects of jem and pijem, so they are in the accusative. You already know the feminine ending from mám sestru."
+    - table:
+        head: [Gender, Basic form, Accusative]
+        rows:
+          - [feminine, "káv{a}, ryb{a}", "pijem káv{u}, jem ryb{u}"]
+          - ["masculine, thing", "čaj, chlieb", "pijem čaj, jem chlieb"]
+          - [neuter, "mlieko, mäso", "pijem mlieko, jem mäso"]
+    - p: "Only feminine nouns change here. Masculine nouns add -a only when they name a person or an animal (brata, psa). Things stay as they are."
+    - p: "Prosím si, dám si and chcem also take the accusative."
+    - example: "Prosím si káv{u} a vod{u}."
+      en: I would like a coffee and a water.
+
+- id: sk.g.rad
+  title: Three ways to like
+  blocks:
+    - p: "Slovak has no single verb for \"to like\". It depends on what you like."
+    - table:
+        head: [Slovak, Use it for, Example]
+        rows:
+          - ["mám rád / rada", "things and people you like in general", "Mám rád kávu."]
+          - ["chutí mi", "food and drink you find tasty", "Polievka mi chutí."]
+          - ["páči sa mi", "anything that pleases you", "Slovensko sa mi páči."]
+    - p: "With mám rád, a man says r{ád} and a woman says rad{a}. What you like is the object, in the accusative."
+    - p: "With chutí mi and páči sa mi it is the other way round: the thing you like is the subject, and you are the one it pleases (mi, \"to me\"). The noun stays in its basic form."
+    - example: "Mám rad{a} čaj. Čaj mi chutí."
+      en: I like tea. Tea tastes good to me.
+
+- id: sk.g.instrumental
+  title: "With: s and the instrumental"
+  blocks:
+    - p: "The preposition {s} (with) is followed by the instrumental case."
+    - table:
+        head: [Gender, Basic form, With]
+        rows:
+          - ["masculine, neuter", "cukor, mlieko", "s cukr{om}, s mliek{om}"]
+          - [feminine, "ryža, sestra", "s ryž{ou}, so sestr{ou}"]
+    - p: "Masculine and neuter nouns take {-om}. Feminine nouns take {-ou}."
+    - p: "Before s, z, š and ž the preposition becomes {so}: so syrom, so šalátom."
+    - p: "The opposite, bez (without), takes the genitive: bez cukr{u}, bez mliek{a}."
+    - example: "Prosím si kávu s mliek{om}, ale bez cukr{u}."
+      en: I would like a coffee with milk but without sugar.
+
+- id: sk.g.locative
+  title: "Where: v and the locative"
+  blocks:
+    - p: "To say where something is, use {v} (in) with the locative case. The locative is only ever used after a preposition."
+    - table:
+        head: [Basic form, Where?, Meaning]
+        rows:
+          - [mesto, "v mest{e}", in town]
+          - [obchod, "v obchod{e}", in the shop]
+          - [banka, "v bank{e}", at the bank]
+          - [škola, "v škol{e}", at school]
+          - [Bratislava, "v Bratislav{e}", in Bratislava]
+    - p: "Most nouns end in {-e} in the locative."
+    - p: "Kde? (where) asks for a place. The answer uses the locative."
+    - example: "Kde bývaš? Bývam v Bratislav{e}."
+      en: Where do you live? I live in Bratislava.
+
+- id: sk.g.soft
+  title: Soft consonants and soft endings
+  blocks:
+    - p: "Slovak consonants are either hard or soft, and soft ones change the endings that follow them."
+    - p: "The soft consonants are {c}, {č}, {dz}, {dž}, {j}, {š}, {ž} and the ones with a mäkčeň: {ď}, {ť}, {ň}, {ľ}."
+    - table:
+        head: [Stem ends in, Basic form, Locative]
+        rows:
+          - [a hard consonant, "banka, škola", "v bank{e}, v škol{e}"]
+          - [a soft consonant, "stanica, práca, ulica", "na stanic{i}, v prác{i}, na ulic{i}"]
+    - p: "The spelling rule that goes with it: after a soft consonant write {i}, never y. After a hard consonant write {y}: do škol{y}, but do prác{e} and zo stanic{e}."
+    - p: "Some places take {na} instead of v: na stanici, na pošte, na námestí, na letisku. They have to be learned with the noun."
+    - example: "Mama je v prác{i} a brat je v škol{e}."
+      en: Mum is at work and my brother is at school.
+
+- id: sk.g.do-genitive
+  title: "Where to: do, na and going by"
+  blocks:
+    - p: "Kde? asks where something is. {Kam?} asks where someone is going, and the answer needs a different case."
+    - p: "{Do} (to, into) takes the genitive, the case you met with z."
+    - table:
+        head: [Basic form, Where to?, Meaning]
+        rows:
+          - ["mest{o}", "do mest{a}", to town]
+          - ["škol{a}", "do škol{y}", to school]
+          - ["prác{a}", "do prác{e}", to work]
+          - [obchod, "do obchod{u}", to the shop]
+    - p: "Places that use na keep it for movement, but then with the accusative: som na stanic{i}, idem na stanic{u}."
+    - p: "The means of transport is in the instrumental with no preposition at all."
+    - example: "Idem vlak{om} do Bratislav{y}."
+      en: I am going to Bratislava by train.
+    - example: "Ideme aut{om} na letisko."
+      en: We are going to the airport by car.
+
+- id: sk.g.dative
+  title: "Towards: k and the dative"
+  blocks:
+    - p: "{K} means \"towards\" or \"up to\" something, without going inside. It takes the dative, the last of the six cases."
+    - table:
+        head: [Basic form, Towards, Meaning]
+        rows:
+          - [hotel, "k hotel{u}", towards the hotel]
+          - [most, "k most{u}", towards the bridge]
+          - [stanica, "k stanic{i}", towards the station]
+          - [banka, "k bank{e}", towards the bank]
+    - p: "Masculine nouns for things add {-u}. Feminine nouns take {-e}, or {-i} after a soft consonant, the same forms as in the locative."
+    - p: "Before k and g it becomes {ku}: ku kostolu."
+    - p: "The dative is also the case of the person who receives something. You have used it already: chutí {mi}, páči sa {mi} (to me)."
+    - example: "Choďte rovno k most{u} a potom doprava."
+      en: Go straight to the bridge and then right.
+
+- id: sk.g.reflexive
+  title: "Verbs with sa"
+  blocks:
+    - p: "Many everyday verbs come with the little word {sa}. Often it means the action is done to yourself."
+    - table:
+        head: [Verb, Meaning]
+        rows:
+          - ["umývam {sa}", I wash (myself)]
+          - ["obliekam {sa}", I get dressed]
+          - ["učím {sa}", I learn]
+          - ["volám {sa}", my name is]
+    - p: "Sa can never start a sentence. It always takes the second place, after the first word or phrase, wherever the verb happens to be."
+    - example: "Umývam {sa}."
+      en: I wash.
+    - example: "Ráno {sa} umývam."
+      en: In the morning I wash.
+    - example: "Každý deň {sa} učím po slovensky."
+      en: Every day I study Slovak.
+
+- id: sk.g.past
+  title: The past tense
+  blocks:
+    - p: "The past tense is built from a form ending in {-l}. It agrees with the subject like an adjective: it shows whether a man, a woman or several people did it."
+    - table:
+        head: [Who, Was, Worked]
+        rows:
+          - [a man, "bo{l}", "pracova{l}"]
+          - [a woman, "bol{a}", "pracoval{a}"]
+          - [a neuter noun, "bol{o}", "pracoval{o}"]
+          - [several, "bol{i}", "pracoval{i}"]
+    - p: "\"I\", \"you\" and \"we\" add the present of byť as a helper. \"He\", \"she\" and \"they\" do not."
+    - table:
+        head: [Person, A man, A woman]
+        rows:
+          - [ja, "bol {som}", "bola {som}"]
+          - [ty, "bol {si}", "bola {si}"]
+          - [on / ona, bol, bola]
+          - [my, "boli {sme}", "boli {sme}"]
+    - p: "The helper takes the second place in the sentence, like sa."
+    - example: "Včera {som} bola doma."
+      en: I was at home yesterday. (a woman)
+    - p: "Two common verbs are irregular: jem, jed{ol}, jed{la}; idem, iš{iel}, iš{la}."
+
+- id: sk.g.aspect
+  title: "Aspect: doing and finishing"
+  blocks:
+    - p: "Most Slovak verbs come in pairs. One verb of the pair shows an action in progress or repeated. The other shows one action seen as a finished whole."
+    - table:
+        head: [In progress, Finished, Meaning]
+        rows:
+          - [robiť, "{u}robiť", to do]
+          - [písať, "{na}písať", to write]
+          - [kupovať, kúpiť, to buy]
+          - [čítať, "{pre}čítať", to read]
+    - p: "The first kind is called imperfective and the second perfective. Often the perfective verb simply has a prefix."
+    - p: "In the past, the choice says whether the result was reached."
+    - example: "Písal som list."
+      en: I was writing a letter.
+    - example: "{Na}písal som list."
+      en: I wrote a letter. (It is finished.)
+    - p: "A perfective verb has no present. A finished action cannot be happening now, so its present-looking form means the future."
+    - example: "Píšem list."
+      en: I am writing a letter.
+    - example: "{Na}píšem list."
+      en: I will write a letter.
+
+- id: sk.g.future
+  title: The future
+  blocks:
+    - p: "The future of byť has its own forms."
+    - table:
+        head: [Person, Form, Meaning]
+        rows:
+          - [ja, "bud{em}", I will be]
+          - [ty, "bud{eš}", you will be]
+          - [on / ona, "bud{e}", he / she will be]
+          - [my, "bud{eme}", we will be]
+          - [vy, "bud{ete}", you will be]
+          - [oni / ony, "bud{ú}", they will be]
+    - p: "For an imperfective verb, an action in progress or repeated, put the infinitive after it. The infinitive ends in {-ť}."
+    - example: "Zajtra budem pracova{ť}."
+      en: I will work tomorrow.
+    - p: "A perfective verb never takes budem. Its own present-looking form is already the future."
+    - example: "Zajtra kúpim lístok."
+      en: I will buy a ticket tomorrow.
+    - p: "The negative is one word: nebudem."

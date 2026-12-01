@@ -1,0 +1,623 @@
+# Hello
+- id: sk.s.greet-001
+  text: Dobrý deň!
+  en: Good day!
+  accept_en: [Hello!, Good afternoon!]
+  tags: [greeting, formal]
+
+- id: sk.s.greet-002
+  text: Dobré ráno!
+  en: Good morning!
+  tags: [greeting]
+
+- id: sk.s.greet-003
+  text: Dobrý večer!
+  en: Good evening!
+  tags: [greeting]
+
+- id: sk.s.greet-004
+  text: Ahoj!
+  en: Hi!
+  accept: [Čau!]
+  accept_en: [Hello!, Bye!]
+  tags: [greeting, informal]
+
+- id: sk.s.greet-005
+  text: Áno, ďakujem.
+  en: Yes, thank you.
+  accept_en: ["Yes, thanks."]
+  tags: [politeness]
+
+- id: sk.s.greet-006
+  text: Nie, ďakujem.
+  en: No, thank you.
+  accept_en: ["No, thanks."]
+  tags: [politeness, negation]
+
+- id: sk.s.greet-007
+  text: Dovidenia!
+  en: Goodbye!
+  accept_en: [Bye!, See you!]
+  tags: [greeting]
+
+- id: sk.s.greet-008
+  text: Dobrú noc!
+  en: Good night!
+  tags: [greeting, case.accusative]
+
+- id: sk.s.greet-009
+  text: Áno, prosím.
+  en: Yes, please.
+  tags: [politeness]
+
+- id: sk.s.greet-010
+  text: Prepáč!
+  en: Sorry!
+  context: informal
+  accept: [Pardon!]
+  accept_en: [Excuse me!, I am sorry!]
+  feedback:
+    - when: [prepáčte]
+      say: "Prepáčte is the polite form. To a friend, say prepáč."
+  tags: [politeness, informal]
+
+- id: sk.s.greet-011
+  text: Dovidenia a dobrú noc!
+  en: Goodbye and good night!
+  accept_en: [Bye and good night!]
+  tags: [greeting, conjunction]
+
+- id: sk.s.greet-012
+  text: Dobré ráno a ďakujem!
+  en: Good morning and thank you!
+  accept_en: [Good morning and thanks!]
+  tags: [greeting, conjunction]
+
+- id: sk.s.greet-013
+  text: Prepáčte!
+  en: Excuse me!
+  context: formal
+  accept: [Pardon!]
+  accept_en: [Sorry!, I am sorry!]
+  feedback:
+    - when: [prepáč]
+      say: "Prepáč is for one person you know well. The polite form is prepáčte."
+  tags: [politeness, formal]
+
+# How are you?
+- id: sk.s.greet-020
+  text: Ako sa máš?
+  en: How are you?
+  context: informal
+  accept: [Ako sa ty máš?]
+  feedback:
+    - when: [máte]
+      say: "Máte goes with vy, the polite or plural \"you\". To a friend, say máš."
+  tags: [question, verb.mat, reflexive, informal]
+
+- id: sk.s.greet-021
+  text: Mám sa dobre.
+  en: I am well.
+  accept: [Ja sa mám dobre., Dobre sa mám.]
+  accept_en: [I am fine., I am good., I am doing well., I am OK., I am okay.]
+  feedback:
+    - when: [som]
+      say: "Slovak does not use som here. \"I am well\" is mám sa dobre, literally \"I have myself well\"."
+  tags: [statement, verb.mat, reflexive]
+
+- id: sk.s.greet-022
+  text: Mám sa veľmi dobre.
+  en: I am very well.
+  accept: [Ja sa mám veľmi dobre., Veľmi dobre sa mám.]
+  accept_en: [I am very good., I am doing very well., I am really well.]
+  tags: [statement, verb.mat, reflexive]
+
+- id: sk.s.greet-023
+  text: Ďakujem, dobre.
+  en: Fine, thank you.
+  accept: ["Dobre, ďakujem."]
+  accept_en: ["Fine, thanks.", "Well, thank you.", "Good, thank you.", "Good, thanks.", "Thank you, fine.", "Thanks, fine.", "Thank you, well.", "Thanks, good."]
+  tags: [statement, politeness]
+
+- id: sk.s.greet-024
+  text: Veľmi dobre, ďakujem.
+  en: Very well, thank you.
+  accept: ["Ďakujem, veľmi dobre."]
+  accept_en: ["Very well, thanks.", "Very good, thank you.", "Very good, thanks."]
+  tags: [statement, politeness]
+
+- id: sk.s.greet-025
+  text: Ďakujem pekne!
+  en: Thank you very much!
+  accept: [Pekne ďakujem!, Veľmi pekne ďakujem!, Ďakujem veľmi pekne!]
+  accept_en: [Thanks a lot!, Thank you so much!, Many thanks!, Thanks very much!]
+  tags: [politeness]
+
+- id: sk.s.greet-026
+  text: A ty?
+  en: And you?
+  context: informal
+  accept_en: [What about you?, How about you?]
+  feedback:
+    - when: [vy]
+      say: "Vy is the polite or plural \"you\". To a friend, say ty."
+  tags: [question, informal, pronoun.personal]
+
+- id: sk.s.greet-027
+  text: Ahoj, ako sa máš?
+  en: Hi, how are you?
+  context: informal
+  accept: ["Čau, ako sa máš?"]
+  accept_en: ["Hello, how are you?"]
+  tags: [greeting, question, verb.mat, informal]
+
+- id: sk.s.greet-028
+  text: Ako sa máte?
+  en: How are you?
+  context: formal
+  accept: [Ako sa vy máte?]
+  feedback:
+    - when: [máš]
+      say: "Máš goes with ty, for one person you know well. The polite form is máte."
+  tags: [question, verb.mat, reflexive, formal]
+
+- id: sk.s.greet-029
+  text: Nemám sa dobre.
+  en: I am not well.
+  accept: [Ja sa nemám dobre.]
+  accept_en: [I am not fine., I am not good., I am not doing well., I am not OK.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nemám."
+  tags: [statement, negation, verb.mat, reflexive]
+
+- id: sk.s.greet-030
+  text: Mám sa zle.
+  en: I am doing badly.
+  accept: [Ja sa mám zle., Zle sa mám.]
+  accept_en: [I am not doing well., I am unwell., I am doing bad., I feel bad.]
+  tags: [statement, verb.mat, reflexive]
+
+- id: sk.s.greet-031
+  text: Aj ja sa mám dobre.
+  en: I am well too.
+  accept: [Tiež sa mám dobre., Aj ja sa mám fajn., Ja sa mám tiež dobre.]
+  accept_en: [I am also well., I am fine too., I am also fine., I am good too., I am also good., I too am well.]
+  tags: [statement, verb.mat, reflexive]
+
+- id: sk.s.greet-032
+  text: A vy?
+  en: And you?
+  context: formal
+  accept_en: [What about you?, How about you?]
+  feedback:
+    - when: [ty]
+      say: "Ty is for one person you know well. The polite form is vy."
+  tags: [question, formal, pronoun.personal]
+
+- id: sk.s.greet-033
+  text: Dobre, a vy?
+  en: Fine, and you?
+  context: formal
+  accept_en: ["Good, and you?", "Well, and you?", "Fine, what about you?"]
+  tags: [question, formal]
+
+- id: sk.s.greet-034
+  text: Mám sa dobre, a ty?
+  en: I am well, and you?
+  context: informal
+  accept: ["Ja sa mám dobre, a ty?", "Dobre sa mám, a ty?"]
+  accept_en: ["I am fine, and you?", "I am good, and you?", "I am well, what about you?"]
+  tags: [question, informal, verb.mat, reflexive]
+
+- id: sk.s.greet-035
+  text: Dobrý deň, ako sa máte?
+  en: Good day, how are you?
+  context: formal
+  accept_en: ["Hello, how are you?", "Good afternoon, how are you?"]
+  tags: [greeting, question, verb.mat, formal]
+
+# Introductions
+- id: sk.s.greet-040
+  text: Ako sa voláš?
+  en: What is your name?
+  context: informal
+  accept: [Ako sa ty voláš?]
+  accept_en: [What are you called?]
+  feedback:
+    - when: [voláte]
+      say: "Voláte goes with vy, the polite form. To a friend, say voláš."
+  tags: [question, verb.present, reflexive, informal]
+
+- id: sk.s.greet-041
+  text: Ako sa voláte?
+  en: What is your name?
+  context: formal
+  accept: [Ako sa vy voláte?]
+  accept_en: [What are you called?]
+  feedback:
+    - when: [voláš]
+      say: "Voláš goes with ty. The polite form is voláte."
+  tags: [question, verb.present, reflexive, formal]
+
+- id: sk.s.greet-042
+  text: Volám sa Jana.
+  en: My name is Jana.
+  accept: [Ja sa volám Jana., Moje meno je Jana.]
+  accept_en: [I am called Jana.]
+  tags: [statement, verb.present, reflexive]
+
+- id: sk.s.greet-043
+  text: Moje meno je Peter.
+  en: My name is Peter.
+  accept: [Volám sa Peter., Ja sa volám Peter.]
+  accept_en: [I am called Peter.]
+  feedback:
+    - when: [môj, moja]
+      say: "Meno is neuter, so \"my\" is moje, not {given}."
+  tags: [statement, possessive, noun.neut, verb.byt]
+
+- id: sk.s.greet-045
+  text: Som Jana.
+  en: I am Jana.
+  accept: [Ja som Jana.]
+  tags: [statement, verb.byt]
+
+- id: sk.s.greet-046
+  text: Ty si Peter?
+  en: Are you Peter?
+  context: informal
+  accept: [Si Peter?, Si ty Peter?]
+  accept_en: [You are Peter?]
+  tags: [question, verb.byt, informal]
+
+- id: sk.s.greet-047
+  text: Áno, som Peter.
+  en: Yes, I am Peter.
+  accept: ["Áno, ja som Peter."]
+  tags: [statement, verb.byt]
+
+- id: sk.s.greet-048
+  text: Nie, volám sa Jana.
+  en: No, my name is Jana.
+  accept: ["Nie, ja sa volám Jana.", "Nie, moje meno je Jana."]
+  accept_en: ["No, I am called Jana."]
+  tags: [statement, negation, verb.present, reflexive]
+
+- id: sk.s.greet-050
+  text: Odkiaľ si?
+  en: Where are you from?
+  context: informal
+  accept: [Odkiaľ si ty?, Odkiaľ pochádzaš?]
+  feedback:
+    - when: [ste]
+      say: "Ste goes with vy, the polite form. To a friend, say si."
+  tags: [question, verb.byt, informal]
+
+- id: sk.s.greet-051
+  text: Odkiaľ ste?
+  en: Where are you from?
+  context: formal
+  accept: [Odkiaľ ste vy?, Odkiaľ pochádzate?]
+  feedback:
+    - when: [si]
+      say: "Si goes with ty. The polite form is ste."
+  tags: [question, verb.byt, formal]
+
+- id: sk.s.greet-052
+  text: Som zo Slovenska.
+  en: I am from Slovakia.
+  accept: [Ja som zo Slovenska.]
+  feedback:
+    - when: [Slovensko]
+      say: "After z the noun is in the genitive: Slovenska, not {given}."
+    - when: [z]
+      say: "Before s and z, the preposition z becomes zo: zo Slovenska."
+  tags: [statement, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-053
+  text: Som z Anglicka.
+  en: I am from England.
+  accept: [Ja som z Anglicka.]
+  feedback:
+    - when: [Anglicko]
+      say: "After z the noun is in the genitive: Anglicka, not {given}."
+  tags: [statement, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-054
+  text: Nie, som z Ameriky.
+  en: No, I am from America.
+  accept: ["Nie, ja som z Ameriky."]
+  feedback:
+    - when: [Amerika]
+      say: "After z the noun is in the genitive. Feminine -a becomes -y: Ameriky, not {given}."
+  tags: [statement, negation, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-055
+  text: Jana je zo Slovenska.
+  en: Jana is from Slovakia.
+  feedback:
+    - when: [Slovensko]
+      say: "After z the noun is in the genitive: Slovenska, not {given}."
+    - when: [z]
+      say: "Before s and z, the preposition z becomes zo: zo Slovenska."
+  tags: [statement, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-056
+  text: Teší ma.
+  en: Nice to meet you.
+  accept: [Rád ťa spoznávam., Rada ťa spoznávam., Rád vás spoznávam., Rada vás spoznávam.]
+  accept_en: [Pleased to meet you., Glad to meet you., It is nice to meet you., Nice meeting you.]
+  tags: [politeness]
+
+- id: sk.s.greet-057
+  text: Si z Anglicka?
+  en: Are you from England?
+  context: informal
+  accept: [Ty si z Anglicka?, Si ty z Anglicka?]
+  accept_en: [You are from England?]
+  tags: [question, preposition.z, case.genitive, informal, country]
+
+- id: sk.s.greet-058
+  text: Peter je z Albánska.
+  en: Peter is from Albania.
+  feedback:
+    - when: [Albánsko]
+      say: "After z the noun is in the genitive: Albánska, not {given}."
+  tags: [statement, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-060
+  text: On je učiteľ.
+  en: He is a teacher.
+  accept: [Je učiteľ.]
+  tags: [statement, verb.byt, noun.masc]
+
+- id: sk.s.greet-061
+  text: Ona je učiteľka.
+  en: She is a teacher.
+  accept: [Je učiteľka.]
+  feedback:
+    - when: [učiteľ]
+      say: "For a woman, use the feminine form učiteľka."
+  tags: [statement, verb.byt, noun.fem]
+
+- id: sk.s.greet-062
+  text: Som študent.
+  en: I am a student.
+  accept: [Ja som študent., Som študentka., Ja som študentka.]
+  tags: [statement, verb.byt, noun.masc]
+
+- id: sk.s.greet-063
+  text: Ona je študentka.
+  en: She is a student.
+  accept: [Je študentka.]
+  feedback:
+    - when: [študent]
+      say: "For a woman, use the feminine form študentka."
+  tags: [statement, verb.byt, noun.fem]
+
+- id: sk.s.greet-064
+  text: On je zo Slovenska.
+  en: He is from Slovakia.
+  accept: [Je zo Slovenska.]
+  feedback:
+    - when: [Slovensko]
+      say: "After z the noun is in the genitive: Slovenska, not {given}."
+  tags: [statement, verb.byt, preposition.z, case.genitive, country]
+
+- id: sk.s.greet-065
+  text: Ona nie je učiteľka.
+  en: She is not a teacher.
+  accept: [Nie je učiteľka.]
+  feedback:
+    - say: "The verb byť is negated with a separate nie: nie je, nie som."
+  tags: [statement, negation, verb.byt, noun.fem]
+
+- id: sk.s.greet-066
+  text: Si študent?
+  en: Are you a student?
+  context: informal
+  accept: [Ty si študent?, Si študentka?, Ty si študentka?]
+  accept_en: [You are a student?]
+  tags: [question, verb.byt, informal]
+
+- id: sk.s.greet-067
+  text: Peter je študent a Jana je učiteľka.
+  en: Peter is a student and Jana is a teacher.
+  tags: [statement, verb.byt, conjunction]
+
+# Good: one word, three endings
+- id: sk.s.greet-090
+  text: To je dobrý učiteľ.
+  en: That is a good teacher.
+  accept_en: [This is a good teacher., He is a good teacher., It is a good teacher.]
+  feedback:
+    - when: [dobrá, dobré]
+      say: "Učiteľ is masculine, so the adjective ends in -ý: dobrý, not {given}."
+  tags: [statement, adjective.agreement, noun.masc]
+
+- id: sk.s.greet-091
+  text: To je dobrá učiteľka.
+  en: That is a good teacher.
+  context: female
+  accept_en: [This is a good teacher., She is a good teacher., It is a good teacher.]
+  feedback:
+    - when: [dobrý, dobré]
+      say: "Učiteľka is feminine, so the adjective ends in -á: dobrá, not {given}."
+  tags: [statement, adjective.agreement, noun.fem]
+
+- id: sk.s.greet-092
+  text: To je dobré meno.
+  en: That is a good name.
+  accept_en: [This is a good name., It is a good name.]
+  feedback:
+    - when: [dobrý, dobrá]
+      say: "Meno is neuter, so the adjective ends in -é: dobré, not {given}."
+  tags: [statement, adjective.agreement, noun.neut]
+
+- id: sk.s.greet-093
+  text: Peter je dobrý študent.
+  en: Peter is a good student.
+  feedback:
+    - when: [dobrá, dobré]
+      say: "Študent is masculine, so the adjective ends in -ý: dobrý, not {given}."
+  tags: [statement, adjective.agreement, noun.masc]
+
+- id: sk.s.greet-094
+  text: Jana je dobrá študentka.
+  en: Jana is a good student.
+  feedback:
+    - when: [dobrý, dobré]
+      say: "Študentka is feminine, so the adjective ends in -á: dobrá, not {given}."
+  tags: [statement, adjective.agreement, noun.fem]
+
+- id: sk.s.greet-095
+  text: To je dobrý deň.
+  en: It is a good day.
+  accept: [Je to dobrý deň.]
+  accept_en: [This is a good day., That is a good day.]
+  tags: [statement, adjective.agreement, noun.masc]
+
+- id: sk.s.greet-096
+  text: To je dobrý večer.
+  en: It is a good evening.
+  accept: [Je to dobrý večer.]
+  accept_en: [This is a good evening., That is a good evening.]
+  tags: [statement, adjective.agreement, noun.masc]
+
+- id: sk.s.greet-097
+  text: To je dobré ráno.
+  en: It is a good morning.
+  accept: [Je to dobré ráno.]
+  accept_en: [This is a good morning., That is a good morning.]
+  tags: [statement, adjective.agreement, noun.neut]
+
+- id: sk.s.greet-098
+  text: To je dobrá noc.
+  en: It is a good night.
+  accept: [Je to dobrá noc.]
+  accept_en: [This is a good night., That is a good night.]
+  feedback:
+    - when: [dobrú]
+      say: "Dobrú noc is the wish. As the subject of a sentence, noc keeps the basic form: dobrá noc."
+  tags: [statement, adjective.agreement, noun.fem]
+
+# Getting by
+- id: sk.s.greet-070
+  text: Hovoríš po slovensky?
+  en: Do you speak Slovak?
+  context: informal
+  accept: [Ty hovoríš po slovensky?, Hovoríš ty po slovensky?]
+  feedback:
+    - when: [hovoríte]
+      say: "Hovoríte goes with vy, the polite form. To a friend, say hovoríš."
+  tags: [question, verb.present, informal, language]
+
+- id: sk.s.greet-071
+  text: Hovorím trochu po slovensky.
+  en: I speak a little Slovak.
+  accept: [Trochu hovorím po slovensky., Ja hovorím trochu po slovensky., Hovorím po slovensky trochu.]
+  accept_en: [I speak Slovak a little., I speak some Slovak., I speak a bit of Slovak.]
+  tags: [statement, verb.present, language]
+
+- id: sk.s.greet-072
+  text: Hovoríš po anglicky?
+  en: Do you speak English?
+  context: informal
+  accept: [Ty hovoríš po anglicky?, Hovoríš ty po anglicky?]
+  feedback:
+    - when: [hovoríte]
+      say: "Hovoríte goes with vy, the polite form. To a friend, say hovoríš."
+  tags: [question, verb.present, informal, language]
+
+- id: sk.s.greet-073
+  text: Áno, hovorím po anglicky.
+  en: Yes, I speak English.
+  accept: ["Áno, ja hovorím po anglicky."]
+  tags: [statement, verb.present, language]
+
+- id: sk.s.greet-074
+  text: Hovorím po slovensky a po anglicky.
+  en: I speak Slovak and English.
+  accept: [Ja hovorím po slovensky a po anglicky., Hovorím po slovensky aj po anglicky.]
+  tags: [statement, verb.present, language, conjunction]
+
+- id: sk.s.greet-075
+  text: Nehovorím po slovensky.
+  en: I do not speak Slovak.
+  accept: [Ja nehovorím po slovensky.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nehovorím."
+  tags: [statement, negation, verb.present, language]
+
+- id: sk.s.greet-076
+  text: Hovorím veľmi dobre po anglicky.
+  en: I speak English very well.
+  accept: [Hovorím po anglicky veľmi dobre., Veľmi dobre hovorím po anglicky., Ja hovorím veľmi dobre po anglicky.]
+  tags: [statement, verb.present, language]
+
+- id: sk.s.greet-077
+  text: Hovoríš veľmi dobre po slovensky.
+  en: You speak Slovak very well.
+  context: informal
+  accept: [Hovoríš po slovensky veľmi dobre., Veľmi dobre hovoríš po slovensky., Ty hovoríš veľmi dobre po slovensky.]
+  tags: [statement, verb.present, language, informal]
+
+- id: sk.s.greet-080
+  text: Nerozumiem.
+  en: I do not understand.
+  accept: [Ja nerozumiem.]
+  tags: [statement, negation, verb.present]
+
+- id: sk.s.greet-081
+  text: Neviem.
+  en: I do not know.
+  accept: [Ja neviem.]
+  tags: [statement, negation, verb.present]
+
+- id: sk.s.greet-082
+  text: Hovoríte po anglicky?
+  en: Do you speak English?
+  context: formal
+  accept: [Vy hovoríte po anglicky?, Hovoríte vy po anglicky?]
+  feedback:
+    - when: [hovoríš]
+      say: "Hovoríš goes with ty. The polite form is hovoríte."
+  tags: [question, verb.present, formal, language]
+
+- id: sk.s.greet-083
+  text: Prepáčte, hovoríte po anglicky?
+  en: Excuse me, do you speak English?
+  context: formal
+  accept_en: ["Sorry, do you speak English?"]
+  tags: [question, politeness, verb.present, formal, language]
+
+- id: sk.s.greet-084
+  text: Hovorte pomalšie, prosím.
+  en: Please speak more slowly.
+  context: formal
+  accept: ["Prosím, hovorte pomalšie.", "Hovorte, prosím, pomalšie."]
+  accept_en: ["Speak more slowly, please.", "Please speak slower.", "Speak slower, please."]
+  tags: [politeness, verb.imperative, formal, adverb]
+
+- id: sk.s.greet-085
+  text: Rozumiem trochu po slovensky.
+  en: I understand a little Slovak.
+  accept: [Trochu rozumiem po slovensky., Ja rozumiem trochu po slovensky.]
+  accept_en: [I understand some Slovak., I understand Slovak a little., I understand a bit of Slovak.]
+  tags: [statement, verb.present, language]
+
+- id: sk.s.greet-086
+  text: Áno, rozumiem.
+  en: Yes, I understand.
+  accept: ["Áno, ja rozumiem."]
+  tags: [statement, verb.present]
+
+- id: sk.s.greet-087
+  text: Prepáčte, nerozumiem.
+  en: Excuse me, I do not understand.
+  context: formal
+  accept: ["Prepáčte, ja nerozumiem."]
+  accept_en: ["Sorry, I do not understand.", "I am sorry, I do not understand."]
+  tags: [statement, politeness, negation, verb.present, formal]

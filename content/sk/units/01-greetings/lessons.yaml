@@ -1,0 +1,156 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.hello
+    title: Hello
+    icon: hand
+    tip: sk.g.sounds
+    lessons:
+      - id: sk.l.hello-1
+        words: [sk.w.ahoj, sk.w.dobry-den, sk.w.dobre-rano, sk.w.dobry-vecer, sk.w.ano, sk.w.nie, sk.w.dakujem]
+        sentences: [sk.s.greet-001, sk.s.greet-002, sk.s.greet-003, sk.s.greet-004, sk.s.greet-005, sk.s.greet-006]
+      - id: sk.l.hello-2
+        words: [sk.w.dovidenia, sk.w.dobru-noc, sk.w.prosim, sk.w.prepac, sk.w.prepacte, sk.w.a]
+        sentences: [sk.s.greet-007, sk.s.greet-008, sk.s.greet-009, sk.s.greet-010, sk.s.greet-011, sk.s.greet-012, sk.s.greet-013]
+
+  - id: sk.sk.how-are-you
+    title: How are you?
+    icon: chat
+    tip: sk.g.ty-vy
+    lessons:
+      - id: sk.l.how-1
+        words: [sk.w.ako, sk.w.mas, sk.w.mam, sk.w.sa, sk.w.dobre, sk.w.velmi, sk.w.ty]
+        sentences: [sk.s.greet-020, sk.s.greet-021, sk.s.greet-022, sk.s.greet-023, sk.s.greet-024, sk.s.greet-026, sk.s.greet-027]
+      - id: sk.l.how-2
+        words: [sk.w.mate, sk.w.vy, sk.w.zle, sk.w.aj, sk.w.ja, sk.w.pekne]
+        sentences: [sk.s.greet-028, sk.s.greet-029, sk.s.greet-030, sk.s.greet-031, sk.s.greet-032, sk.s.greet-033, sk.s.greet-034, sk.s.greet-035, sk.s.greet-025]
+        exercises:
+          - type: fill_blank
+            item: sk.s.greet-035
+            blank: máte
+            options: [máš, mám]
+            tag: verb.mat
+            explain: "Dobrý deň is a polite greeting, so the verb goes with vy: máte."
+
+  - id: sk.sk.introductions
+    title: Introductions
+    icon: person
+    tip: sk.g.byt
+    lessons:
+      - id: sk.l.intro-1
+        words: [sk.w.volam, sk.w.volas, sk.w.volate, sk.w.som, sk.w.si, sk.w.je, sk.w.meno, sk.w.moje]
+        sentences: [sk.s.greet-040, sk.s.greet-041, sk.s.greet-042, sk.s.greet-043, sk.s.greet-045, sk.s.greet-046, sk.s.greet-047, sk.s.greet-048]
+      - id: sk.l.intro-2
+        words: [sk.w.on, sk.w.ona, sk.w.ucitel, sk.w.ucitelka, sk.w.student, sk.w.studentka]
+        sentences: [sk.s.greet-060, sk.s.greet-061, sk.s.greet-062, sk.s.greet-063, sk.s.greet-065, sk.s.greet-066, sk.s.greet-067]
+        exercises:
+          - type: fill_blank
+            item: sk.s.greet-060
+            blank: je
+            options: [som, si]
+            tag: verb.byt
+            explain: "On (he) takes je: ja som, ty si, on je."
+          - type: choose_ending
+            item: sk.s.greet-061
+            blank: učiteľka
+            options: [učiteľ, učiteľku]
+            tag: noun.fem
+            explain: "Ona is feminine, so the noun takes the feminine form: učiteľka."
+
+  - id: sk.sk.where-from
+    title: Where from?
+    icon: map
+    tip: sk.g.z-genitive
+    lessons:
+      - id: sk.l.from-1
+        words: [sk.w.odkial, sk.w.z, sk.w.slovensko, sk.w.anglicko, sk.w.amerika, sk.w.albansko, sk.w.tesi-ma]
+        sentences: [sk.s.greet-050, sk.s.greet-051, sk.s.greet-052, sk.s.greet-053, sk.s.greet-054, sk.s.greet-056]
+        exercises:
+          - type: choose_ending
+            item: sk.s.greet-052
+            blank: Slovenska
+            options: [Slovensko, Slovensku]
+            tag: case.genitive
+            explain: "After z the noun is in the genitive. Neuter -o becomes -a: zo Slovenska."
+      - id: sk.l.from-2
+        sentences: [sk.s.greet-055, sk.s.greet-057, sk.s.greet-058, sk.s.greet-064, sk.s.greet-053, sk.s.greet-054]
+        exercises:
+          - type: choose_ending
+            item: sk.s.greet-054
+            blank: Ameriky
+            options: [Amerika, Ameriku]
+            tag: case.genitive
+            explain: "After z the noun is in the genitive. Feminine -a becomes -y: z Ameriky."
+          - type: choose_ending
+            item: sk.s.greet-058
+            blank: Albánska
+            options: [Albánsko, Albánsku]
+            tag: case.genitive
+            explain: "After z the noun is in the genitive. Neuter -o becomes -a: z Albánska."
+          - type: fill_blank
+            item: sk.s.greet-055
+            blank: zo
+            options: [z, za]
+            tag: preposition.z
+            explain: "Before s and z the preposition gets an extra vowel so it can be pronounced: zo Slovenska."
+
+  - id: sk.sk.good
+    title: Good day, good night
+    icon: sun
+    tip: sk.g.dobry
+    lessons:
+      - id: sk.l.good-1
+        words: [sk.w.dobry, sk.w.to, sk.w.den, sk.w.rano, sk.w.vecer, sk.w.noc]
+        sentences: [sk.s.greet-090, sk.s.greet-091, sk.s.greet-092, sk.s.greet-095, sk.s.greet-097, sk.s.greet-098]
+        exercises:
+          - type: choose_ending
+            item: sk.s.greet-091
+            blank: dobrá
+            options: [dobrý, dobré]
+            tag: adjective.agreement
+            explain: "Učiteľka is feminine, so the adjective ends in -á: dobrá učiteľka."
+          - type: choose_ending
+            item: sk.s.greet-092
+            blank: dobré
+            options: [dobrý, dobrá]
+            tag: adjective.agreement
+            explain: "Meno is neuter, so the adjective ends in -é: dobré meno."
+      - id: sk.l.good-2
+        sentences: [sk.s.greet-093, sk.s.greet-094, sk.s.greet-096, sk.s.greet-008, sk.s.greet-001, sk.s.greet-002]
+        exercises:
+          - type: choose_ending
+            item: sk.s.greet-093
+            blank: dobrý
+            options: [dobrá, dobré]
+            tag: adjective.agreement
+            explain: "Študent is masculine, so the adjective ends in -ý: dobrý študent."
+          - type: choose_ending
+            item: sk.s.greet-008
+            blank: Dobrú
+            options: [Dobrá, Dobrý]
+            tag: case.accusative
+            explain: "A wish is short for \"I wish you a good night\", so it is in the accusative. Feminine -á becomes -ú: dobrú noc."
+          - type: choose_ending
+            item: sk.s.greet-002
+            blank: Dobré
+            options: [Dobrý, Dobrá]
+            tag: adjective.agreement
+            explain: "Ráno is neuter, so the adjective ends in -é: dobré ráno."
+
+  - id: sk.sk.getting-by
+    title: Getting by
+    icon: language
+    lessons:
+      - id: sk.l.getby-1
+        words: [sk.w.hovorim, sk.w.hovoris, sk.w.po-slovensky, sk.w.po-anglicky, sk.w.trochu]
+        sentences: [sk.s.greet-070, sk.s.greet-071, sk.s.greet-072, sk.s.greet-073, sk.s.greet-074, sk.s.greet-075, sk.s.greet-076, sk.s.greet-077]
+        exercises:
+          - type: fill_blank
+            item: sk.s.greet-073
+            blank: hovorím
+            options: [hovoríš, hovoríte]
+            tag: verb.present
+            explain: "Ja takes -m: ja hovorím, ty hovoríš, vy hovoríte."
+      - id: sk.l.getby-2
+        words: [sk.w.rozumiem, sk.w.neviem, sk.w.hovorite, sk.w.pomalsie]
+        sentences: [sk.s.greet-080, sk.s.greet-081, sk.s.greet-082, sk.s.greet-083, sk.s.greet-084, sk.s.greet-085, sk.s.greet-086, sk.s.greet-087]

@@ -1,0 +1,415 @@
+# Hello
+- id: sk.w.ahoj
+  text: ahoj
+  en: [hi, hello, bye]
+  pos: interjection
+  tags: [greeting, informal]
+  note: Used with friends, both when meeting and when leaving.
+
+- id: sk.w.dobry-den
+  text: dobrý deň
+  en: [good day, hello, good afternoon]
+  pos: phrase
+  tags: [greeting, formal]
+  note: The standard polite greeting during the day.
+
+- id: sk.w.dobre-rano
+  text: dobré ráno
+  en: [good morning]
+  pos: phrase
+  tags: [greeting]
+
+- id: sk.w.dobry-vecer
+  text: dobrý večer
+  en: [good evening]
+  pos: phrase
+  tags: [greeting]
+
+- id: sk.w.ano
+  text: áno
+  en: ["yes"]
+  pos: particle
+  tags: [statement]
+
+- id: sk.w.nie
+  text: nie
+  en: ["no", not]
+  pos: particle
+  tags: [negation]
+
+- id: sk.w.dakujem
+  text: ďakujem
+  en: [thank you, thanks]
+  pos: interjection
+  tags: [politeness]
+
+- id: sk.w.dovidenia
+  text: dovidenia
+  en: [goodbye, bye]
+  pos: interjection
+  tags: [greeting]
+
+- id: sk.w.dobru-noc
+  text: dobrú noc
+  en: [good night]
+  pos: phrase
+  tags: [greeting]
+
+- id: sk.w.prosim
+  text: prosím
+  en: [please, you are welcome]
+  pos: interjection
+  tags: [politeness]
+  note: Also the answer to ďakujem.
+
+- id: sk.w.prepac
+  text: prepáč
+  en: [sorry, excuse me]
+  pos: interjection
+  tags: [politeness, informal]
+
+- id: sk.w.prepacte
+  text: prepáčte
+  en: [excuse me (formal), sorry (formal)]
+  pos: interjection
+  tags: [politeness, formal]
+
+- id: sk.w.a
+  text: a
+  en: [and]
+  pos: conjunction
+  tags: [conjunction]
+
+# How are you?
+- id: sk.w.ako
+  text: ako
+  en: [how]
+  pos: adverb
+  tags: [question]
+
+- id: sk.w.mas
+  text: máš
+  en: [you have]
+  pos: verb
+  tags: [verb.mat, informal]
+  note: With sa it asks how someone is doing (Ako sa máš?).
+
+- id: sk.w.mam
+  text: mám
+  en: [I have]
+  pos: verb
+  forms: { neg: nemám }
+  tags: [verb.mat]
+
+- id: sk.w.sa
+  text: sa
+  en: [oneself]
+  pos: pronoun
+  tags: [reflexive]
+  note: Reflexive word. It never comes first in the sentence; it takes the second position.
+
+- id: sk.w.dobre
+  text: dobre
+  en: [well, fine]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.velmi
+  text: veľmi
+  en: [very]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.ja
+  text: ja
+  en: [I]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sk.w.ty
+  text: ty
+  en: [you]
+  pos: pronoun
+  tags: [pronoun.personal, informal]
+  note: One person you know well.
+
+- id: sk.w.mate
+  text: máte
+  en: [you have (formal)]
+  pos: verb
+  tags: [verb.mat, formal]
+
+- id: sk.w.vy
+  text: vy
+  en: [you (formal)]
+  pos: pronoun
+  tags: [pronoun.personal, formal]
+  note: Polite "you", and also "you all".
+
+- id: sk.w.zle
+  text: zle
+  en: [badly, bad]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.aj
+  text: aj
+  en: [also, too]
+  pos: conjunction
+  tags: [conjunction]
+
+- id: sk.w.pekne
+  text: pekne
+  en: [nicely]
+  pos: adverb
+  tags: [adverb]
+  note: Ďakujem pekne is a warm "thank you very much".
+
+# Introductions
+- id: sk.w.volam
+  text: volám sa
+  en: [my name is, I am called]
+  pos: phrase
+  tags: [verb.present, reflexive]
+
+- id: sk.w.volas
+  text: voláš sa
+  en: [your name is, you are called]
+  pos: phrase
+  forms: { question: sa voláš }
+  tags: [verb.present, reflexive, informal]
+
+- id: sk.w.volate
+  text: voláte sa
+  en: [your name is (formal)]
+  pos: phrase
+  forms: { question: sa voláte }
+  tags: [verb.present, reflexive, formal]
+
+- id: sk.w.som
+  text: som
+  en: [I am]
+  pos: verb
+  tags: [verb.byt]
+
+- id: sk.w.si
+  text: si
+  en: [you are]
+  pos: verb
+  tags: [verb.byt, informal]
+
+- id: sk.w.je
+  text: je
+  en: [is]
+  pos: verb
+  tags: [verb.byt]
+
+- id: sk.w.meno
+  text: meno
+  en: [name]
+  pos: noun
+  gender: n
+  tags: [noun.neut]
+
+- id: sk.w.moje
+  text: moje
+  en: [my]
+  pos: determiner
+  tags: [possessive]
+  note: The form used with neuter nouns (moje meno).
+
+- id: sk.w.odkial
+  text: odkiaľ
+  en: [where from]
+  pos: adverb
+  tags: [question]
+
+- id: sk.w.z
+  text: z
+  en: [from]
+  pos: preposition
+  forms: { before_cluster: zo }
+  tags: [preposition.z]
+  note: Followed by the genitive. Becomes zo before s, z, š, ž and some clusters.
+
+- id: sk.w.slovensko
+  text: Slovensko
+  en: [Slovakia]
+  pos: noun
+  gender: n
+  forms: { gen_sg: Slovenska }
+  tags: [noun.neut, country]
+
+- id: sk.w.anglicko
+  text: Anglicko
+  en: [England]
+  pos: noun
+  gender: n
+  forms: { gen_sg: Anglicka }
+  tags: [noun.neut, country]
+
+- id: sk.w.amerika
+  text: Amerika
+  en: [America]
+  pos: noun
+  gender: f
+  forms: { gen_sg: Ameriky }
+  tags: [noun.fem, country]
+
+- id: sk.w.albansko
+  text: Albánsko
+  en: [Albania]
+  pos: noun
+  gender: n
+  forms: { gen_sg: Albánska }
+  tags: [noun.neut, country]
+
+- id: sk.w.tesi-ma
+  text: teší ma
+  en: [nice to meet you, pleased to meet you]
+  pos: phrase
+  tags: [politeness]
+
+- id: sk.w.on
+  text: on
+  en: [he]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sk.w.ona
+  text: ona
+  en: [she]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sk.w.ucitel
+  text: učiteľ
+  en: [teacher]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+  note: A male teacher.
+
+- id: sk.w.ucitelka
+  text: učiteľka
+  en: [teacher (woman)]
+  pos: noun
+  gender: f
+  tags: [noun.fem]
+
+- id: sk.w.student
+  text: študent
+  en: [student]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+  note: A male student.
+
+- id: sk.w.studentka
+  text: študentka
+  en: [student (woman)]
+  pos: noun
+  gender: f
+  tags: [noun.fem]
+
+# Good: one word, three endings
+- id: sk.w.dobry
+  text: dobrý
+  en: [good]
+  pos: adjective
+  forms: { f: dobrá, n: dobré, f_acc: dobrú }
+  tags: [adjective.agreement]
+
+- id: sk.w.to
+  text: to
+  en: [that, this, it]
+  pos: pronoun
+  tags: [pronoun.personal]
+  note: To je means "this is" or "that is" for any gender.
+
+- id: sk.w.den
+  text: deň
+  en: [day]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+
+- id: sk.w.rano
+  text: ráno
+  en: [morning]
+  pos: noun
+  gender: n
+  tags: [noun.neut]
+
+- id: sk.w.vecer
+  text: večer
+  en: [evening]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+
+- id: sk.w.noc
+  text: noc
+  en: [night]
+  pos: noun
+  gender: f
+  tags: [noun.fem]
+
+# Getting by
+- id: sk.w.hovorim
+  text: hovorím
+  en: [I speak]
+  pos: verb
+  forms: { neg: nehovorím }
+  tags: [verb.present]
+
+- id: sk.w.hovoris
+  text: hovoríš
+  en: [you speak]
+  pos: verb
+  tags: [verb.present, informal]
+
+- id: sk.w.po-slovensky
+  text: po slovensky
+  en: [Slovak, in Slovak]
+  pos: phrase
+  tags: [language, adverb]
+  note: Languages are adverbs after hovoriť, literally "in the Slovak way".
+
+- id: sk.w.po-anglicky
+  text: po anglicky
+  en: [English, in English]
+  pos: phrase
+  tags: [language, adverb]
+
+- id: sk.w.trochu
+  text: trochu
+  en: [a little, a bit]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.rozumiem
+  text: rozumiem
+  en: [I understand]
+  pos: verb
+  forms: { neg: nerozumiem }
+  tags: [verb.present]
+
+- id: sk.w.neviem
+  text: neviem
+  en: [I do not know]
+  pos: verb
+  tags: [verb.present, negation]
+
+- id: sk.w.hovorite
+  text: hovoríte
+  en: [you speak (formal)]
+  pos: verb
+  forms: { imperative: hovorte }
+  tags: [verb.present, formal]
+
+- id: sk.w.pomalsie
+  text: pomalšie
+  en: [more slowly, slower]
+  pos: adverb
+  tags: [adverb]

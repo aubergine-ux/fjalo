@@ -53,7 +53,13 @@ export default function SessionScreen() {
   const [speechOk, setSpeechOk] = useState<boolean | null>(null);
   const tip = params.tip ? bundle.tips[params.tip] : undefined;
   const [phase, setPhase] = useState<'tip' | 'answer' | 'feedback'>(tip ? 'tip' : 'answer');
-  const [value, setValue] = useState('');
+  const [value, setValueState] = useState('');
+  // Enter can arrive before the last keystroke has re-rendered, so checking reads the newest text from a ref.
+  const latestValue = useRef('');
+  const setValue = useCallback((next: string) => {
+    latestValue.current = next;
+    setValueState(next);
+  }, []);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [saving, setSaving] = useState(false);
   const cardsByIndex = useRef<Record<number, string[]>>({});
@@ -116,7 +122,7 @@ export default function SessionScreen() {
       setSession(next);
       if (isFinished(next)) finish(next);
     },
-    [finish, session],
+    [finish, session, setValue],
   );
 
   // Speaking exercises are dropped when the device cannot recognize the language.
@@ -131,8 +137,9 @@ export default function SessionScreen() {
   }, [session]);
 
   const check = useCallback(() => {
-    if (!exercise || phase !== 'answer' || !value.trim()) return;
-    const r = evaluate(exercise, value);
+    const answerText = latestValue.current;
+    if (!exercise || phase !== 'answer' || !answerText.trim()) return;
+    const r = evaluate(exercise, answerText);
     setResult(r);
     setPhase('feedback');
     if (r.correct) {
@@ -142,7 +149,7 @@ export default function SessionScreen() {
       hapticError();
       playEffect('wrong');
     }
-  }, [exercise, phase, value]);
+  }, [exercise, phase]);
 
   const quit = useCallback(() => {
     const leave = () => router.back();

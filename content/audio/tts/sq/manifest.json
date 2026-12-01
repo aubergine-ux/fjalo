@@ -1,0 +1,612 @@
+{
+ "sq_s_greet_001": {
+  "text": "Mirëdita!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_002": {
+  "text": "Mirëmëngjes!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_003": {
+  "text": "Mirëmbrëma!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_004": {
+  "text": "Përshëndetje!",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_005": {
+  "text": "Po, faleminderit.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_006": {
+  "text": "Jo, faleminderit.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_007": {
+  "text": "Mirupafshim!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_008": {
+  "text": "Natën e mirë!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_009": {
+  "text": "Po, ju lutem.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_010": {
+  "text": "Më fal!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_011": {
+  "text": "Mirupafshim dhe natën e mirë!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_012": {
+  "text": "Mirëmëngjes dhe faleminderit!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_013": {
+  "text": "Jo, më fal.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_020": {
+  "text": "Si je?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_021": {
+  "text": "Jam mirë.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_022": {
+  "text": "Jam shumë mirë.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_023": {
+  "text": "Unë jam mirë, faleminderit.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_024": {
+  "text": "Shumë mirë, faleminderit.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_025": {
+  "text": "Faleminderit shumë!",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_026": {
+  "text": "Po ti?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_027": {
+  "text": "Mirëdita, si je?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_028": {
+  "text": "Si jeni?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_029": {
+  "text": "Nuk jam mirë.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_030": {
+  "text": "Jo keq.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_031": {
+  "text": "Edhe unë jam mirë.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_032": {
+  "text": "Po ju?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_033": {
+  "text": "Mirë, po ju?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_034": {
+  "text": "Jam mirë, po ti?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_035": {
+  "text": "Mirëmbrëma, si jeni?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_040": {
+  "text": "Si quhesh?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_041": {
+  "text": "Si quheni?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_042": {
+  "text": "Unë quhem Ana.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_043": {
+  "text": "Emri im është Ben.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_044": {
+  "text": "Si e ke emrin?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_045": {
+  "text": "Unë jam Ana.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_046": {
+  "text": "Ti je Ben?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_047": {
+  "text": "Po, unë jam Ben.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_048": {
+  "text": "Jo, unë quhem Ana.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_050": {
+  "text": "Nga je?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_051": {
+  "text": "Nga jeni?",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_052": {
+  "text": "Jam nga Shqipëria.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_053": {
+  "text": "Unë jam nga Anglia.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_054": {
+  "text": "Jo, jam nga Amerika.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_055": {
+  "text": "Ana është nga Kosova.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_056": {
+  "text": "Gëzohem që u njohëm.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_057": {
+  "text": "Ti je nga Anglia?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_060": {
+  "text": "Ai është mësues.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_061": {
+  "text": "Ajo është mësuese.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_062": {
+  "text": "Unë jam student.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_063": {
+  "text": "Ajo është studente.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_064": {
+  "text": "Ai është nga Shqipëria.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_065": {
+  "text": "Ajo nuk është mësuese.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_066": {
+  "text": "Ti je student?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_067": {
+  "text": "Ben është student dhe Ana është mësuese.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_070": {
+  "text": "Flet shqip?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_071": {
+  "text": "Flas pak shqip.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_072": {
+  "text": "Flet anglisht?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_073": {
+  "text": "Po, flas anglisht.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_074": {
+  "text": "Unë flas shqip dhe anglisht.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_075": {
+  "text": "Nuk flas shqip.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_076": {
+  "text": "Flas shumë pak shqip.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_077": {
+  "text": "Ti flet shqip shumë mirë.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_080": {
+  "text": "Nuk kuptoj.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_081": {
+  "text": "Nuk e di.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_082": {
+  "text": "Flisni anglisht?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_083": {
+  "text": "Më falni, flisni anglisht?",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_084": {
+  "text": "Flisni më ngadalë, ju lutem.",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_085": {
+  "text": "Kuptoj pak shqip.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_086": {
+  "text": "Po, kuptoj.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_s_greet_087": {
+  "text": "Më falni, nuk kuptoj.",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_ai": {
+  "text": "ai",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_ajo": {
+  "text": "ajo",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_amerike": {
+  "text": "Amerikë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_angli": {
+  "text": "Angli",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_anglisht": {
+  "text": "anglisht",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_dhe": {
+  "text": "dhe",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_di": {
+  "text": "di",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_edhe": {
+  "text": "edhe",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_emer": {
+  "text": "emër",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_eshte": {
+  "text": "është",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_faleminderit": {
+  "text": "faleminderit",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_flas": {
+  "text": "flas",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_flet": {
+  "text": "flet",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_flisni": {
+  "text": "flisni",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_gezohem": {
+  "text": "gëzohem",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_im": {
+  "text": "im",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_jam": {
+  "text": "jam",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_je": {
+  "text": "je",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_jeni": {
+  "text": "jeni",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_jo": {
+  "text": "jo",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_ju": {
+  "text": "ju",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_ju_lutem": {
+  "text": "ju lutem",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_keq": {
+  "text": "keq",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_kosove": {
+  "text": "Kosovë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_kuptoj": {
+  "text": "kuptoj",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_me_fal": {
+  "text": "më fal",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_me_falni": {
+  "text": "më falni",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_mesues": {
+  "text": "mësues",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_mesuese": {
+  "text": "mësuese",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_mire": {
+  "text": "mirë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_miredita": {
+  "text": "mirëdita",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_mirembrema": {
+  "text": "mirëmbrëma",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_miremengjes": {
+  "text": "mirëmëngjes",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_mirupafshim": {
+  "text": "mirupafshim",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_naten_e_mire": {
+  "text": "natën e mirë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_nga": {
+  "text": "nga",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_ngadale": {
+  "text": "ngadalë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_nuk": {
+  "text": "nuk",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_pak": {
+  "text": "pak",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_pershendetje": {
+  "text": "përshëndetje",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_po": {
+  "text": "po",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_quhem": {
+  "text": "quhem",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_quheni": {
+  "text": "quheni",
+  "voice": "sq-AL-IlirNeural",
+  "provider": "edge"
+ },
+ "sq_w_quhesh": {
+  "text": "quhesh",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_shqip": {
+  "text": "shqip",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_shqiperi": {
+  "text": "Shqipëri",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_shume": {
+  "text": "shumë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_si": {
+  "text": "si",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_student": {
+  "text": "student",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_studente": {
+  "text": "studente",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_ti": {
+  "text": "ti",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ },
+ "sq_w_une": {
+  "text": "unë",
+  "voice": "sq-AL-AnilaNeural",
+  "provider": "edge"
+ }
+}

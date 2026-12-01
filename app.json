@@ -7,7 +7,9 @@
     "orientation": "default",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/images/icon.png",
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "bundleIdentifier": "io.github.aubergineux.fjalo",
       "supportsTablet": true,
@@ -23,7 +25,10 @@
         "monochromeImage": "./assets/images/adaptive-monochrome.png",
         "backgroundColor": "#6C3BAA"
       },
-      "permissions": ["android.permission.RECORD_AUDIO", "android.permission.POST_NOTIFICATIONS"],
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
       "blockedPermissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE",
@@ -70,7 +75,8 @@
           "icon": "./assets/images/notification.png",
           "color": "#6C3BAA"
         }
-      ]
+      ],
+      "./plugins/withFjaloAndroid"
     ]
   }
 }

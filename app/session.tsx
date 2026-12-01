@@ -20,6 +20,7 @@ import { resolveExercise } from '@/engine/resolve';
 import { ExerciseView } from '@/exercises/ExerciseView';
 import { playEffect, stopItem } from '@/platform/audio';
 import { hapticError, hapticSuccess } from '@/platform/haptics';
+import { HAS_KEYBOARD } from '@/platform/keyboard';
 import { useLessonKeys } from '@/platform/keys';
 import { speechAvailable } from '@/platform/speech';
 import { useAppState } from '@/state/hooks';
@@ -325,7 +326,7 @@ function SessionScreen() {
               label={t('lesson.check')}
               onPress={check}
               disabled={!value.trim()}
-              shortcut={Platform.OS === 'web' ? 'Enter' : undefined}
+              shortcut={HAS_KEYBOARD ? 'Enter' : undefined}
             />
           </View>
         </View>
@@ -338,7 +339,7 @@ function SessionScreen() {
             details={details}
             bottomInset={insets.bottom}
             onContinue={() => advance(result.verdict)}
-            shortcut={Platform.OS === 'web' ? 'Enter' : undefined}
+            shortcut={HAS_KEYBOARD ? 'Enter' : undefined}
           />
         </View>
       )}

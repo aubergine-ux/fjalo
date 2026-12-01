@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Redirect, Tabs } from 'expo-router';
-import { useWindowDimensions, View } from 'react-native';
+import { Platform, useWindowDimensions, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { SideNav, SidePanel } from '@/components/WideLayout';
 import { useAppState } from '@/state/hooks';
@@ -33,7 +33,12 @@ function TabsLayout() {
             tabBarPosition: wide ? 'left' : 'bottom',
             tabBarActiveTintColor: theme.primary,
             tabBarInactiveTintColor: theme.muted,
-            tabBarStyle: { backgroundColor: theme.surface, borderTopColor: theme.border },
+            tabBarStyle: {
+              backgroundColor: theme.surface,
+              borderTopColor: theme.border,
+              // Browsers have no system inset below the bar, so give the labels room.
+              ...(Platform.OS === 'web' && !wide ? { height: 64, paddingBottom: 8, paddingTop: 6 } : {}),
+            },
             tabBarLabelStyle: { fontSize: 12, fontWeight: '600' },
             tabBarIcon: ({ color, size }) => <Ionicons name={ICONS[route.name] ?? 'ellipse'} size={size} color={color as string} />,
             sceneStyle: { backgroundColor: theme.bg },

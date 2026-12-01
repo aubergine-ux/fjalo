@@ -1,8 +1,9 @@
 import { Ionicons } from '@expo/vector-icons';
-import { Platform, Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { T } from '../components/Text';
 import { playItem } from '../platform/audio';
 import { hapticTap } from '../platform/haptics';
+import { HAS_KEYBOARD } from '../platform/keyboard';
 import { radius, space, useTheme } from '../theme';
 
 export interface OptionItem {
@@ -47,7 +48,7 @@ export function Options({ options, value, onChange, disabled, reveal, horizontal
             }}
             style={[styles.option, horizontal && styles.chip, { borderColor: border, backgroundColor: bg }]}
           >
-            {Platform.OS === 'web' && (
+            {HAS_KEYBOARD && (
               <View style={[styles.number, { borderColor: selected ? theme.primary : theme.border }]}>
                 <T variant="small" muted={!selected} color={selected ? theme.primary : undefined} bold>
                   {i + 1}

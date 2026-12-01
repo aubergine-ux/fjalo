@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Platform, Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSequence, withTiming } from 'react-native-reanimated';
 import { useTranslation } from 'react-i18next';
 import { useMotion } from '../components/motion';
@@ -7,6 +7,7 @@ import { T } from '../components/Text';
 import { shuffle } from '../engine/text';
 import { playEffect, playItem } from '../platform/audio';
 import { hapticError, hapticSuccess, hapticTap } from '../platform/haptics';
+import { HAS_KEYBOARD } from '../platform/keyboard';
 import { radius, space, useTheme } from '../theme';
 
 export interface Pair {
@@ -50,7 +51,7 @@ function Card({ label, state, onPress, testID, number }: CardProps) {
         onPress={onPress}
         style={[styles.card, { borderColor: border, backgroundColor: bg, opacity: state === 'done' ? 0.55 : 1 }]}
       >
-        {Platform.OS === 'web' && (
+        {HAS_KEYBOARD && (
           <T variant="small" muted style={styles.number}>
             {number}
           </T>

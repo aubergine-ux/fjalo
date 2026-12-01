@@ -1,10 +1,13 @@
 import { useRef, useState, type ElementRef } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { Platform, StyleSheet, TextInput, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { KeyRow } from '../components/KeyRow';
 import { applyDiacriticShortcuts } from '../engine/shortcuts';
 import { useAppState } from '../state/hooks';
 import { font, radius, space, useTheme } from '../theme';
+
+/** Only the browser rewrites text as you type (diacritic shortcuts), so only there React owns the field's value. */
+const CONTROLLED = Platform.OS === 'web';
 
 interface Props {
   value: string;
@@ -31,13 +34,14 @@ export function TypeInput({ value, onChange, onSubmit, disabled, keys, lang, pla
     const end = Math.min(selection.end, value.length);
     const next = value.slice(0, start) + char + value.slice(end);
     onChange(next);
+    if (!CONTROLLED) input.current?.setNativeProps({ text: next });
     const caret = start + char.length;
     setSelection({ start: caret, end: caret });
     input.current?.focus();
   };
 
   const change = (text: string) => {
-    onChange(lang === 'en' ? text : applyDiacriticShortcuts(text, value, lang, mode));
+    onChange(lang === 'en' || !CONTROLLED ? text : applyDiacriticShortcuts(text, value, lang, mode));
   };
 
   return (
@@ -46,7 +50,8 @@ export function TypeInput({ value, onChange, onSubmit, disabled, keys, lang, pla
         ref={input}
         testID="answer-input"
         accessibilityLabel={placeholder ?? t('exercise.typeAnswer')}
-        value={value}
+        // On phones the field keeps its own text, which stays reliable even when a slow device lags behind fast typing.
+        {...(CONTROLLED ? { value } : { defaultValue: value })}
         onChangeText={change}
         onSelectionChange={(e) => setSelection(e.nativeEvent.selection)}
         onSubmitEditing={onSubmit}

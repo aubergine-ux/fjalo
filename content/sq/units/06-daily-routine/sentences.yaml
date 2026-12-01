@@ -1,0 +1,522 @@
+# Days of the week
+- id: sq.s.day-001
+  text: "Sot është e hënë."
+  en: "Today is Monday."
+  accept_en: ["It is Monday today."]
+  tags: [statement, day]
+
+- id: sq.s.day-002
+  text: "Nesër është e martë."
+  en: "Tomorrow is Tuesday."
+  accept_en: ["It is Tuesday tomorrow."]
+  tags: [statement, day]
+
+- id: sq.s.day-003
+  text: "Sot është e enjte."
+  en: "Today is Thursday."
+  accept_en: ["It is Thursday today."]
+  tags: [statement, day]
+
+- id: sq.s.day-004
+  text: "Nesër është e mërkurë."
+  en: "Tomorrow is Wednesday."
+  accept_en: ["It is Wednesday tomorrow."]
+  tags: [statement, day]
+
+- id: sq.s.day-005
+  text: "Sot është e premte."
+  en: "Today is Friday."
+  accept_en: ["It is Friday today."]
+  tags: [statement, day]
+
+- id: sq.s.day-006
+  text: "Çfarë dite është sot?"
+  en: "What day is it today?"
+  accept: ["Ç'ditë është sot?", "Çfarë dite është?"]
+  accept_en: ["What day is today?", "What day is it?"]
+  tags: [question, day]
+
+- id: sq.s.day-007
+  text: "Dita është e bukur."
+  en: "The day is beautiful."
+  accept_en: ["It is a beautiful day.", "The day is nice."]
+  tags: [statement, day, adjective.agreement]
+
+- id: sq.s.day-008
+  text: "E hënë, e martë, e mërkurë."
+  en: "Monday, Tuesday, Wednesday."
+  tags: [day]
+
+- id: sq.s.day-010
+  text: "Dje ishte e diel."
+  en: "Yesterday was Sunday."
+  accept_en: ["It was Sunday yesterday."]
+  feedback:
+    - when: ["është"]
+      say: "Dje is in the past, so the verb is ishte."
+  tags: [statement, day, verb.imperfect]
+
+- id: sq.s.day-011
+  text: "Sot është e shtunë."
+  en: "Today is Saturday."
+  accept_en: ["It is Saturday today."]
+  tags: [statement, day]
+
+- id: sq.s.day-012
+  text: "Nesër është e diel."
+  en: "Tomorrow is Sunday."
+  accept_en: ["It is Sunday tomorrow."]
+  tags: [statement, day]
+
+- id: sq.s.day-013
+  text: "Më pëlqen fundjava."
+  en: "I like the weekend."
+  accept: ["Fundjava më pëlqen."]
+  accept_en: ["I like weekends."]
+  tags: [statement, verb.pelqen, day]
+
+- id: sq.s.day-014
+  text: "Të shtunën shkoj në treg."
+  en: "On Saturday I go to the market."
+  accept: ["Shkoj në treg të shtunën.", "Të shtunën unë shkoj në treg."]
+  accept_en: ["I go to the market on Saturday.", "On Saturdays I go to the market.", "I go to the market on Saturdays.", "On Saturday I am going to the market."]
+  feedback:
+    - when: ["shtunë"]
+      say: "\"On Saturday\" is të shtunën."
+  tags: [statement, day, verb.present]
+
+- id: sq.s.day-015
+  text: "Të dielën nuk shkoj në punë."
+  en: "On Sunday I do not go to work."
+  accept: ["Nuk shkoj në punë të dielën.", "Të dielën s'shkoj në punë."]
+  accept_en: ["I do not go to work on Sunday.", "On Sundays I do not go to work.", "I do not go to work on Sundays.", "On Sunday I am not going to work."]
+  feedback:
+    - when: ["diel"]
+      say: "\"On Sunday\" is të dielën."
+  tags: [statement, day, negation]
+
+- id: sq.s.day-016
+  text: "Në mbrëmje ha darkë me familjen."
+  en: "In the evening I eat dinner with my family."
+  accept: ["Në mbrëmje ha darkë me familjen time.", "Ha darkë me familjen në mbrëmje."]
+  accept_en: ["In the evening I have dinner with my family.", "In the evening I eat dinner with the family.", "I eat dinner with my family in the evening.", "I have dinner with my family in the evening."]
+  feedback:
+    - when: ["familja", "familje"]
+      say: "After me the noun here is definite and in the accusative: me familjen."
+  tags: [statement, day, preposition.me, definite.accusative]
+
+- id: sq.s.day-017
+  text: "Pasdite pi një kafe."
+  en: "In the afternoon I drink a coffee."
+  accept: ["Pasdite unë pi një kafe.", "Pi një kafe pasdite."]
+  accept_en: ["In the afternoon I have a coffee.", "I drink a coffee in the afternoon.", "I have a coffee in the afternoon."]
+  tags: [statement, day, verb.present]
+
+
+# My day
+- id: sq.s.day-020
+  text: "Zgjohem herët."
+  en: "I wake up early."
+  accept: ["Unë zgjohem herët."]
+  accept_en: ["I get up early."]
+  tags: [statement, verb.reflexive, routine]
+
+- id: sq.s.day-021
+  text: "Zgjohem në orën shtatë."
+  en: "I wake up at seven o'clock."
+  accept: ["Unë zgjohem në orën shtatë."]
+  accept_en: ["I wake up at seven.", "I get up at seven o'clock.", "I get up at seven.", "I wake up at 7 o'clock."]
+  tags: [statement, verb.reflexive, routine, time]
+
+- id: sq.s.day-022
+  text: "Lahem dhe vishem."
+  en: "I wash and get dressed."
+  accept_en: ["I wash and I get dressed.", "I wash myself and get dressed.", "I get washed and dressed."]
+  tags: [statement, verb.reflexive, routine]
+
+- id: sq.s.day-023
+  text: "Punoj në një bankë."
+  en: "I work in a bank."
+  accept: ["Unë punoj në një bankë.", "Punoj në bankë."]
+  accept_en: ["I work at a bank."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-024
+  text: "Fle vonë."
+  en: "I go to sleep late."
+  accept: ["Unë fle vonë."]
+  accept_en: ["I sleep late.", "I go to bed late."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-025
+  text: "Sot punoj nga shtëpia."
+  en: "Today I am working from home."
+  accept: ["Punoj nga shtëpia sot.", "Sot unë punoj nga shtëpia."]
+  accept_en: ["I am working from home today.", "Today I work from home.", "I work from home today."]
+  feedback:
+    - when: ["shtëpi"]
+      say: "After nga the noun is in the definite nominative: nga shtëpia."
+  tags: [statement, verb.present, preposition.nga]
+
+- id: sq.s.day-026
+  text: "Të shtunën zgjohem vonë."
+  en: "On Saturday I wake up late."
+  accept: ["Zgjohem vonë të shtunën."]
+  accept_en: ["I wake up late on Saturday.", "On Saturdays I wake up late.", "On Saturday I get up late.", "I get up late on Saturday.", "I wake up late on Saturdays."]
+  tags: [statement, verb.reflexive, day]
+
+- id: sq.s.day-027
+  text: "Punoj shumë."
+  en: "I work a lot."
+  accept: ["Unë punoj shumë."]
+  accept_en: ["I work hard.", "I work very much."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-030
+  text: "Kur zgjohesh?"
+  en: "When do you wake up?"
+  context: informal
+  accept: ["Kur zgjohesh ti?"]
+  accept_en: ["When do you get up?", "What time do you wake up?"]
+  feedback:
+    - when: ["zgjohem"]
+      say: "Zgjohem is \"I wake up\". For ti, the ending is -esh: zgjohesh."
+  tags: [question, verb.reflexive, informal]
+
+- id: sq.s.day-031
+  text: "Çdo ditë zgjohem në orën gjashtë."
+  en: "Every day I wake up at six o'clock."
+  accept: ["Zgjohem në orën gjashtë çdo ditë."]
+  accept_en: ["I wake up at six o'clock every day.", "Every day I wake up at six.", "I wake up at six every day.", "Every day I get up at six o'clock.", "Every day I get up at six."]
+  tags: [statement, verb.reflexive, frequency, time]
+
+- id: sq.s.day-032
+  text: "Filloj punën në orën nëntë."
+  en: "I start work at nine o'clock."
+  accept: ["E filloj punën në orën nëntë.", "Punën e filloj në orën nëntë."]
+  accept_en: ["I start work at nine.", "I begin work at nine o'clock.", "I start working at nine o'clock.", "I start working at nine."]
+  feedback:
+    - when: ["puna", "punë"]
+      say: "Work is what you start, so it is the object: punën, not {given}."
+  tags: [statement, verb.present, definite.accusative, time]
+
+- id: sq.s.day-033
+  text: "Mbaroj punën në orën pesë."
+  en: "I finish work at five o'clock."
+  accept: ["E mbaroj punën në orën pesë."]
+  accept_en: ["I finish work at five.", "I finish working at five o'clock."]
+  feedback:
+    - when: ["puna", "punë"]
+      say: "Work is what you finish, so it is the object: punën, not {given}."
+  tags: [statement, verb.present, definite.accusative, time]
+
+- id: sq.s.day-034
+  text: "Kthehem në shtëpi në orën gjashtë."
+  en: "I come home at six o'clock."
+  accept_en: ["I return home at six o'clock.", "I get home at six o'clock.", "I come home at six.", "I return home at six.", "I come back home at six o'clock.", "I get home at six."]
+  tags: [statement, verb.reflexive, routine, time]
+
+- id: sq.s.day-035
+  text: "Në mbrëmje gatuaj darkën."
+  en: "In the evening I cook dinner."
+  accept: ["Gatuaj darkën në mbrëmje.", "Në mbrëmje e gatuaj darkën.", "Në mbrëmje gatuaj darkë."]
+  accept_en: ["I cook dinner in the evening.", "In the evening I make dinner.", "I make dinner in the evening."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-036
+  text: "Pastaj lexoj një libër."
+  en: "Then I read a book."
+  accept_en: ["Afterwards I read a book.", "After that I read a book."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-037
+  text: "Çdo mbrëmje lexoj."
+  en: "Every evening I read."
+  accept: ["Lexoj çdo mbrëmje."]
+  accept_en: ["I read every evening."]
+  tags: [statement, verb.present, frequency]
+
+- id: sq.s.day-040
+  text: "Laj dhëmbët."
+  en: "I brush my teeth."
+  accept: ["Unë laj dhëmbët.", "I laj dhëmbët."]
+  accept_en: ["I wash my teeth.", "I am brushing my teeth.", "I clean my teeth."]
+  feedback:
+    - when: ["lahem"]
+      say: "Lahem means washing yourself. For washing something, use laj."
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-041
+  text: "Në mbrëmje jam i lodhur."
+  en: "In the evening I am tired."
+  context: male
+  accept: ["Jam i lodhur në mbrëmje."]
+  accept_en: ["I am tired in the evening."]
+  tags: [statement, adjective.agreement, day]
+
+- id: sq.s.day-042
+  text: "Jam shumë e lodhur."
+  en: "I am very tired."
+  context: female
+  accept: ["Unë jam shumë e lodhur."]
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.day-043
+  text: "Në mbrëmje pushoj."
+  en: "In the evening I rest."
+  accept: ["Pushoj në mbrëmje."]
+  accept_en: ["I rest in the evening.", "In the evening I relax.", "I relax in the evening."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-044
+  text: "Dëgjoj muzikë."
+  en: "I listen to music."
+  accept: ["Unë dëgjoj muzikë."]
+  accept_en: ["I am listening to music."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-045
+  text: "Shkoj në shtrat në orën njëmbëdhjetë."
+  en: "I go to bed at eleven o'clock."
+  accept_en: ["I go to bed at eleven.", "I go to bed at 11 o'clock."]
+  tags: [statement, verb.present, routine, time]
+
+- id: sq.s.day-046
+  text: "Pasdite dëgjoj muzikë dhe pushoj."
+  en: "In the afternoon I listen to music and rest."
+  accept_en: ["In the afternoon I listen to music and relax.", "I listen to music and rest in the afternoon."]
+  tags: [statement, verb.present, routine]
+
+- id: sq.s.day-047
+  text: "Lahem dhe laj dhëmbët."
+  en: "I wash and brush my teeth."
+  accept_en: ["I wash and I brush my teeth.", "I wash myself and brush my teeth."]
+  tags: [statement, verb.reflexive, routine]
+
+
+# Yesterday
+- id: sq.s.day-050
+  text: "Dje punova gjithë ditën."
+  en: "Yesterday I worked all day."
+  accept: ["Punova gjithë ditën dje.", "Dje unë punova gjithë ditën."]
+  accept_en: ["I worked all day yesterday.", "Yesterday I worked the whole day."]
+  feedback:
+    - when: ["punoj"]
+      say: "Dje tells you this is in the past: punova, not {given}."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-051
+  text: "Dje shkova në plazh."
+  en: "Yesterday I went to the beach."
+  accept: ["Shkova në plazh dje.", "Dje unë shkova në plazh."]
+  accept_en: ["I went to the beach yesterday."]
+  feedback:
+    - when: ["shkoj"]
+      say: "Dje tells you this is in the past: shkova, not {given}."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-052
+  text: "Mbrëmë lexova një libër."
+  en: "Last night I read a book."
+  accept: ["Lexova një libër mbrëmë."]
+  accept_en: ["I read a book last night.", "Yesterday evening I read a book."]
+  feedback:
+    - when: ["lexoj"]
+      say: "Mbrëmë tells you this is in the past: lexova, not {given}."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-053
+  text: "Mbrëmë gatova peshk."
+  en: "Last night I cooked fish."
+  accept: ["Gatova peshk mbrëmë."]
+  accept_en: ["I cooked fish last night.", "Yesterday evening I cooked fish."]
+  feedback:
+    - when: ["gatuaj"]
+      say: "In the past, gatuaj becomes gatova."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-054
+  text: "Dje isha në shtëpi."
+  en: "Yesterday I was at home."
+  accept: ["Isha në shtëpi dje.", "Dje unë isha në shtëpi."]
+  accept_en: ["I was at home yesterday.", "I was home yesterday.", "Yesterday I was home."]
+  feedback:
+    - when: ["jam"]
+      say: "Dje tells you this is in the past: isha, not {given}."
+  tags: [statement, verb.imperfect]
+
+- id: sq.s.day-055
+  text: "Javën e kaluar shkova në Tiranë."
+  en: "Last week I went to Tirana."
+  accept: ["Shkova në Tiranë javën e kaluar."]
+  accept_en: ["I went to Tirana last week."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-056
+  text: "Dje nuk punova."
+  en: "Yesterday I did not work."
+  accept: ["Nuk punova dje.", "Dje s'punova."]
+  accept_en: ["I did not work yesterday."]
+  tags: [statement, verb.aorist, negation]
+
+- id: sq.s.day-057
+  text: "Javën e kaluar isha me pushime."
+  en: "Last week I was on holiday."
+  accept: ["Isha me pushime javën e kaluar."]
+  accept_en: ["I was on holiday last week.", "Last week I was on vacation.", "I was on vacation last week."]
+  tags: [statement, verb.imperfect]
+
+- id: sq.s.day-060
+  text: "Çfarë bëre dje?"
+  en: "What did you do yesterday?"
+  context: informal
+  accept: ["Çfarë bëre ti dje?", "Ç'bëre dje?", "Dje çfarë bëre?"]
+  tags: [question, verb.aorist, informal]
+
+- id: sq.s.day-061
+  text: "Nuk bëra asgjë."
+  en: "I did not do anything."
+  accept: ["S'bëra asgjë.", "Unë nuk bëra asgjë."]
+  accept_en: ["I did nothing."]
+  tags: [statement, verb.aorist, negation]
+
+- id: sq.s.day-062
+  text: "Hëngra darkë me familjen."
+  en: "I ate dinner with my family."
+  accept: ["Hëngra darkë me familjen time."]
+  accept_en: ["I had dinner with my family.", "I ate dinner with the family.", "I had dinner with the family."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-063
+  text: "Piva një kafe me një shok."
+  en: "I drank a coffee with a friend."
+  accept_en: ["I had a coffee with a friend."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-064
+  text: "Erdha me autobus."
+  en: "I came by bus."
+  accept: ["Unë erdha me autobus."]
+  tags: [statement, verb.aorist, transport]
+
+- id: sq.s.day-065
+  text: "Ku shkove dje?"
+  en: "Where did you go yesterday?"
+  context: informal
+  accept: ["Ku shkove ti dje?", "Dje ku shkove?"]
+  feedback:
+    - when: ["shkova"]
+      say: "Shkova is \"I went\". For ti, the ending is -ove: shkove."
+  tags: [question, verb.aorist, informal]
+
+- id: sq.s.day-066
+  text: "Dje hëngra peshk dhe piva verë."
+  en: "Yesterday I ate fish and drank wine."
+  accept_en: ["I ate fish and drank wine yesterday.", "Yesterday I had fish and drank wine."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-067
+  text: "Erdha vonë në shtëpi."
+  en: "I came home late."
+  accept: ["Erdha në shtëpi vonë."]
+  accept_en: ["I got home late.", "I came back home late.", "I arrived home late."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-070
+  text: "Ana shkoi në punë."
+  en: "Ana went to work."
+  feedback:
+    - when: ["shkova"]
+      say: "Shkova is \"I went\". For Ana, the ending is -oi: shkoi."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-071
+  text: "Ben punoi gjithë ditën."
+  en: "Ben worked all day."
+  accept_en: ["Ben worked the whole day."]
+  feedback:
+    - when: ["punova"]
+      say: "Punova is \"I worked\". For Ben, the ending is -oi: punoi."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-072
+  text: "Ajo hëngri një mollë."
+  en: "She ate an apple."
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-073
+  text: "Ai piu dy kafe."
+  en: "He drank two coffees."
+  accept_en: ["He had two coffees."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-074
+  text: "Nëna ime erdhi dje."
+  en: "My mother came yesterday."
+  accept: ["Dje erdhi nëna ime.", "Nëna ime dje erdhi."]
+  accept_en: ["Yesterday my mother came.", "My mum came yesterday.", "My mom came yesterday."]
+  tags: [statement, verb.aorist]
+
+- id: sq.s.day-075
+  text: "Ai lexoi një libër."
+  en: "He read a book."
+  tags: [statement, verb.aorist]
+
+
+# Always, sometimes, never
+- id: sq.s.day-080
+  text: "Zakonisht zgjohem herët."
+  en: "I usually wake up early."
+  accept: ["Zgjohem herët zakonisht.", "Unë zakonisht zgjohem herët."]
+  accept_en: ["Usually I wake up early.", "I usually get up early.", "Usually I get up early."]
+  tags: [statement, frequency, verb.reflexive]
+
+- id: sq.s.day-081
+  text: "Ndonjëherë shkoj në punë më këmbë."
+  en: "Sometimes I walk to work."
+  accept: ["Shkoj ndonjëherë në punë më këmbë."]
+  accept_en: ["Sometimes I go to work on foot.", "I sometimes walk to work.", "I sometimes go to work on foot."]
+  tags: [statement, frequency, verb.present]
+
+- id: sq.s.day-082
+  text: "Nuk pi kurrë kafe."
+  en: "I never drink coffee."
+  accept: ["Unë nuk pi kurrë kafe.", "Kurrë nuk pi kafe.", "S'pi kurrë kafe."]
+  accept_en: ["I do not ever drink coffee."]
+  feedback:
+    - when: ["gjithmonë"]
+      say: "Gjithmonë means \"always\". With nuk, \"never\" is kurrë."
+  tags: [statement, frequency, negation]
+
+- id: sq.s.day-083
+  text: "Gjithmonë ha mëngjes."
+  en: "I always eat breakfast."
+  accept: ["Ha gjithmonë mëngjes.", "Unë gjithmonë ha mëngjes.", "Unë ha gjithmonë mëngjes."]
+  accept_en: ["I always have breakfast."]
+  tags: [statement, frequency, verb.present]
+
+- id: sq.s.day-084
+  text: "Dje punova, sot punoj, nesër do të punoj."
+  en: "Yesterday I worked, today I work, tomorrow I will work."
+  accept_en: ["Yesterday I worked, today I am working, tomorrow I will work.", "Yesterday I worked, today I am working and tomorrow I will work.", "Yesterday I worked, today I work and tomorrow I will work."]
+  tags: [statement, verb.aorist, verb.present, verb.future]
+
+- id: sq.s.day-085
+  text: "Dje shkova në treg dhe nesër do të shkoj në plazh."
+  en: "Yesterday I went to the market and tomorrow I will go to the beach."
+  accept_en: ["Yesterday I went to the market and tomorrow I am going to the beach.", "Yesterday I went to the market and tomorrow I am going to go to the beach."]
+  tags: [statement, verb.aorist, verb.future]
+
+- id: sq.s.day-086
+  text: "Do të vij më vonë."
+  en: "I will come later."
+  accept: ["Unë do të vij më vonë.", "Vij më vonë."]
+  accept_en: ["I am coming later.", "I will be there later."]
+  tags: [statement, verb.future]
+
+- id: sq.s.day-087
+  text: "Sot jam në punë, por nesër do të jem në shtëpi."
+  en: "Today I am at work, but tomorrow I will be at home."
+  accept_en: ["Today I am at work, but tomorrow I will be home.", "I am at work today, but tomorrow I will be at home.", "I am at work today, but I will be at home tomorrow."]
+  tags: [statement, verb.jam, verb.future]
+

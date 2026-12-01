@@ -1,0 +1,349 @@
+# Days of the week
+- id: sq.w.e-hene
+  text: "e hënë"
+  en: ["Monday"]
+  pos: noun
+  gender: f
+  forms: { on: "të hënën" }
+  tags: [noun.fem, day]
+  note: "Days are written without a capital letter. \"On Monday\" is të hënën."
+
+- id: sq.w.e-marte
+  text: "e martë"
+  en: ["Tuesday"]
+  pos: noun
+  gender: f
+  forms: { on: "të martën" }
+  tags: [noun.fem, day]
+
+- id: sq.w.e-merkure
+  text: "e mërkurë"
+  en: ["Wednesday"]
+  pos: noun
+  gender: f
+  forms: { on: "të mërkurën" }
+  tags: [noun.fem, day]
+
+- id: sq.w.e-enjte
+  text: "e enjte"
+  en: ["Thursday"]
+  pos: noun
+  gender: f
+  forms: { on: "të enjten" }
+  tags: [noun.fem, day]
+
+- id: sq.w.e-premte
+  text: "e premte"
+  en: ["Friday"]
+  pos: noun
+  gender: f
+  forms: { on: "të premten" }
+  tags: [noun.fem, day]
+
+- id: sq.w.dite
+  text: "ditë"
+  en: ["day"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "dita", def_acc: "ditën", abl: "dite" }
+  tags: [noun.fem, day]
+
+- id: sq.w.cfare
+  text: "çfarë"
+  en: ["what"]
+  pos: pronoun
+  tags: [question]
+
+- id: sq.w.e-shtune
+  text: "e shtunë"
+  en: ["Saturday"]
+  pos: noun
+  gender: f
+  forms: { on: "të shtunën" }
+  tags: [noun.fem, day]
+
+- id: sq.w.e-diel
+  text: "e diel"
+  en: ["Sunday"]
+  pos: noun
+  gender: f
+  forms: { on: "të dielën" }
+  tags: [noun.fem, day]
+
+- id: sq.w.fundjave
+  text: "fundjavë"
+  en: ["weekend"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "fundjava" }
+  tags: [noun.fem, day]
+
+- id: sq.w.dje
+  text: "dje"
+  en: ["yesterday"]
+  pos: adverb
+  tags: [adverb, day]
+
+- id: sq.w.pasdite
+  text: "pasdite"
+  en: ["afternoon", "in the afternoon"]
+  pos: noun
+  gender: f
+  tags: [noun.fem, day]
+
+- id: sq.w.mbremje
+  text: "mbrëmje"
+  en: ["evening"]
+  pos: noun
+  gender: f
+  tags: [noun.fem, day]
+  note: "Në mbrëmje is \"in the evening\"."
+
+- id: sq.w.ishte
+  text: "ishte"
+  en: ["was", "it was"]
+  pos: verb
+  tags: [verb.imperfect]
+
+
+# My day
+- id: sq.w.zgjohem
+  text: "zgjohem"
+  en: ["I wake up"]
+  pos: verb
+  tags: [verb.reflexive, routine]
+
+- id: sq.w.lahem
+  text: "lahem"
+  en: ["I wash", "I wash myself"]
+  pos: verb
+  tags: [verb.reflexive, routine]
+
+- id: sq.w.vishem
+  text: "vishem"
+  en: ["I get dressed"]
+  pos: verb
+  tags: [verb.reflexive, routine]
+
+- id: sq.w.punoj
+  text: "punoj"
+  en: ["I work"]
+  pos: verb
+  forms: { aor_1sg: "punova", aor_3sg: "punoi" }
+  tags: [verb.present, routine]
+
+- id: sq.w.fle
+  text: "fle"
+  en: ["I sleep", "I go to sleep"]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sq.w.heret
+  text: "herët"
+  en: ["early"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.vone
+  text: "vonë"
+  en: ["late"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.zgjohesh
+  text: "zgjohesh"
+  en: ["you wake up"]
+  pos: verb
+  tags: [verb.reflexive, informal]
+
+- id: sq.w.cdo
+  text: "çdo"
+  en: ["every", "each"]
+  pos: determiner
+  tags: [frequency]
+  note: "The noun after it stays in its basic form: çdo ditë."
+
+- id: sq.w.kthehem
+  text: "kthehem"
+  en: ["I return", "I come back"]
+  pos: verb
+  tags: [verb.reflexive, routine]
+
+- id: sq.w.filloj
+  text: "filloj"
+  en: ["I start", "I begin"]
+  pos: verb
+  forms: { aor_1sg: "fillova" }
+  tags: [verb.present, routine]
+
+- id: sq.w.mbaroj
+  text: "mbaroj"
+  en: ["I finish"]
+  pos: verb
+  forms: { aor_1sg: "mbarova" }
+  tags: [verb.present, routine]
+
+- id: sq.w.gatuaj
+  text: "gatuaj"
+  en: ["I cook"]
+  pos: verb
+  forms: { aor_1sg: "gatova" }
+  tags: [verb.present, routine]
+
+- id: sq.w.lexoj
+  text: "lexoj"
+  en: ["I read"]
+  pos: verb
+  forms: { aor_1sg: "lexova", aor_3sg: "lexoi" }
+  tags: [verb.present, routine]
+
+- id: sq.w.laj
+  text: "laj"
+  en: ["I wash"]
+  pos: verb
+  tags: [verb.present, routine]
+  note: "For washing something. For washing yourself, use lahem."
+
+- id: sq.w.dhemb
+  text: "dhëmb"
+  en: ["tooth"]
+  pos: noun
+  gender: m
+  forms: { pl: "dhëmbë", def_pl: "dhëmbët" }
+  tags: [noun.masc]
+
+- id: sq.w.shtrat
+  text: "shtrat"
+  en: ["bed"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "shtrati" }
+  tags: [noun.masc]
+
+- id: sq.w.i-lodhur
+  text: "i lodhur"
+  en: ["tired"]
+  pos: adjective
+  forms: { f: "e lodhur" }
+  tags: [adjective.agreement]
+
+- id: sq.w.pushoj
+  text: "pushoj"
+  en: ["I rest"]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sq.w.degjoj
+  text: "dëgjoj"
+  en: ["I listen", "I listen to"]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sq.w.muzike
+  text: "muzikë"
+  en: ["music"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "muzika" }
+  tags: [noun.fem]
+
+
+# Yesterday
+- id: sq.w.mbreme
+  text: "mbrëmë"
+  en: ["last night", "yesterday evening"]
+  pos: adverb
+  tags: [adverb, day]
+
+- id: sq.w.isha
+  text: "isha"
+  en: ["I was"]
+  pos: verb
+  tags: [verb.imperfect]
+
+- id: sq.w.i-kaluar
+  text: "i kaluar"
+  en: ["last", "past"]
+  pos: adjective
+  forms: { f: "e kaluar" }
+  tags: [adjective.agreement]
+  note: "Javën e kaluar is \"last week\"."
+
+- id: sq.w.gjithe
+  text: "gjithë"
+  en: ["all", "whole"]
+  pos: determiner
+  tags: [adverb]
+  note: "Gjithë ditën is \"all day\"."
+
+- id: sq.w.hengra
+  text: "hëngra"
+  en: ["I ate"]
+  pos: verb
+  forms: { aor_3sg: "hëngri" }
+  tags: [verb.aorist]
+  note: "The past of ha. It is irregular."
+
+- id: sq.w.piva
+  text: "piva"
+  en: ["I drank"]
+  pos: verb
+  forms: { aor_3sg: "piu" }
+  tags: [verb.aorist]
+  note: "The past of pi."
+
+- id: sq.w.erdha
+  text: "erdha"
+  en: ["I came"]
+  pos: verb
+  forms: { aor_3sg: "erdhi" }
+  tags: [verb.aorist]
+  note: "The past of vij. It is irregular."
+
+- id: sq.w.bej
+  text: "bëj"
+  en: ["I do", "I make"]
+  pos: verb
+  forms: { aor_1sg: "bëra", aor_2sg: "bëre" }
+  tags: [verb.present]
+
+- id: sq.w.asgje
+  text: "asgjë"
+  en: ["nothing", "anything"]
+  pos: pronoun
+  tags: [negation]
+  note: "Used together with nuk: nuk bëra asgjë."
+
+
+# Always, sometimes, never
+- id: sq.w.gjithmone
+  text: "gjithmonë"
+  en: ["always"]
+  pos: adverb
+  tags: [frequency]
+
+- id: sq.w.kurre
+  text: "kurrë"
+  en: ["never"]
+  pos: adverb
+  tags: [frequency, negation]
+  note: "Used together with nuk: nuk pi kurrë kafe."
+
+- id: sq.w.zakonisht
+  text: "zakonisht"
+  en: ["usually"]
+  pos: adverb
+  tags: [frequency]
+
+- id: sq.w.ndonjehere
+  text: "ndonjëherë"
+  en: ["sometimes"]
+  pos: adverb
+  tags: [frequency]
+
+- id: sq.w.me-vone
+  text: "më vonë"
+  en: ["later"]
+  pos: adverb
+  tags: [adverb]
+

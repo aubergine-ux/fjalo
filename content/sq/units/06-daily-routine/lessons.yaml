@@ -1,0 +1,104 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.days
+    title: "Days of the week"
+    icon: calendar
+    tip: sq.g.days
+    lessons:
+      - id: sq.l.day-1
+        words: [sq.w.e-hene, sq.w.e-marte, sq.w.e-merkure, sq.w.e-enjte, sq.w.e-premte, sq.w.dite, sq.w.cfare]
+        sentences: [sq.s.day-001, sq.s.day-002, sq.s.day-003, sq.s.day-004, sq.s.day-005, sq.s.day-006, sq.s.day-007, sq.s.day-008]
+      - id: sq.l.day-2
+        words: [sq.w.e-shtune, sq.w.e-diel, sq.w.fundjave, sq.w.dje, sq.w.pasdite, sq.w.mbremje, sq.w.ishte]
+        sentences: [sq.s.day-010, sq.s.day-011, sq.s.day-012, sq.s.day-013, sq.s.day-014, sq.s.day-015, sq.s.day-016, sq.s.day-017]
+
+  - id: sq.sk.my-day
+    title: "My day"
+    icon: bed
+    tip: sq.g.reflexive
+    lessons:
+      - id: sq.l.rout-1
+        words: [sq.w.zgjohem, sq.w.lahem, sq.w.vishem, sq.w.punoj, sq.w.fle, sq.w.heret, sq.w.vone]
+        sentences: [sq.s.day-020, sq.s.day-021, sq.s.day-022, sq.s.day-023, sq.s.day-024, sq.s.day-025, sq.s.day-026, sq.s.day-027]
+      - id: sq.l.rout-2
+        words: [sq.w.zgjohesh, sq.w.cdo, sq.w.kthehem, sq.w.filloj, sq.w.mbaroj, sq.w.gatuaj, sq.w.lexoj]
+        sentences: [sq.s.day-030, sq.s.day-031, sq.s.day-032, sq.s.day-033, sq.s.day-034, sq.s.day-035, sq.s.day-036, sq.s.day-037]
+      - id: sq.l.rout-3
+        words: [sq.w.laj, sq.w.dhemb, sq.w.shtrat, sq.w.i-lodhur, sq.w.pushoj, sq.w.degjoj, sq.w.muzike]
+        sentences: [sq.s.day-040, sq.s.day-041, sq.s.day-042, sq.s.day-043, sq.s.day-044, sq.s.day-045, sq.s.day-046, sq.s.day-047]
+      - id: sq.l.rout-4
+        sentences: [sq.s.day-030, sq.s.day-022, sq.s.day-032, sq.s.day-020, sq.s.day-034, sq.s.day-047]
+        exercises:
+          - type: choose_ending
+            item: sq.s.day-030
+            blank: "zgjohesh"
+            options: ["zgjohem", "zgjohet"]
+            tag: verb.reflexive
+            explain: "For ti the ending is -esh: unë zgjohem, ti zgjohesh, ai zgjohet."
+          - type: choose_ending
+            item: sq.s.day-022
+            blank: "vishem"
+            options: ["vishesh", "vesh"]
+            tag: verb.reflexive
+            explain: "Getting yourself dressed uses the -em form: vishem. Vesh means dressing someone else or putting something on."
+          - type: choose_ending
+            item: sq.s.day-032
+            blank: "punën"
+            options: ["puna", "punë"]
+            tag: definite.accusative
+            explain: "Work is the object of filloj, so it takes the definite accusative: punën."
+
+  - id: sq.sk.yesterday
+    title: "Yesterday"
+    icon: moon
+    tip: sq.g.aorist
+    lessons:
+      - id: sq.l.past-1
+        words: [sq.w.mbreme, sq.w.isha, sq.w.i-kaluar, sq.w.gjithe]
+        sentences: [sq.s.day-050, sq.s.day-051, sq.s.day-052, sq.s.day-053, sq.s.day-054, sq.s.day-055, sq.s.day-056, sq.s.day-057]
+      - id: sq.l.past-2
+        words: [sq.w.hengra, sq.w.piva, sq.w.erdha, sq.w.bej, sq.w.asgje]
+        sentences: [sq.s.day-060, sq.s.day-061, sq.s.day-062, sq.s.day-063, sq.s.day-064, sq.s.day-065, sq.s.day-066, sq.s.day-067]
+      - id: sq.l.past-3
+        sentences: [sq.s.day-070, sq.s.day-071, sq.s.day-072, sq.s.day-073, sq.s.day-074, sq.s.day-075]
+        exercises:
+          - type: choose_ending
+            item: sq.s.day-051
+            blank: "shkova"
+            options: ["shkoj", "shkoi"]
+            tag: verb.aorist
+            explain: "The past for unë ends in -ova: shkova. Shkoi is for ai or ajo."
+          - type: choose_ending
+            item: sq.s.day-070
+            blank: "shkoi"
+            options: ["shkova", "shkon"]
+            tag: verb.aorist
+            explain: "The past for ai or ajo ends in -oi: shkoi. Shkova is for unë."
+          - type: choose_ending
+            item: sq.s.day-050
+            blank: "punova"
+            options: ["punoj", "punoi"]
+            tag: verb.aorist
+            explain: "Dje puts the sentence in the past. For unë the ending is -ova: punova."
+
+  - id: sq.sk.how-often
+    title: "Always, sometimes, never"
+    icon: clock
+    lessons:
+      - id: sq.l.mix-1
+        words: [sq.w.gjithmone, sq.w.kurre, sq.w.zakonisht, sq.w.ndonjehere, sq.w.me-vone]
+        sentences: [sq.s.day-080, sq.s.day-081, sq.s.day-082, sq.s.day-083, sq.s.day-084, sq.s.day-085, sq.s.day-086, sq.s.day-087]
+        exercises:
+          - type: fill_blank
+            item: sq.s.day-082
+            blank: "kurrë"
+            options: ["gjithmonë", "shpesh"]
+            tag: frequency
+            explain: "Nuk together with kurrë means \"never\": nuk pi kurrë kafe."
+          - type: choose_ending
+            item: sq.s.day-085
+            blank: "shkova"
+            options: ["shkoj", "shkoi"]
+            tag: verb.aorist
+            explain: "Dje puts the first half in the past. For unë: shkova."

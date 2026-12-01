@@ -1,0 +1,3797 @@
+{
+ "sk_s_day_001": {
+  "text": "Dnes je pondelok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_002": {
+  "text": "Zajtra je utorok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_003": {
+  "text": "Dnes je streda.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_004": {
+  "text": "Zajtra je štvrtok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_005": {
+  "text": "Dnes je piatok.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_006": {
+  "text": "Zajtra je sobota.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_007": {
+  "text": "Dnes je nedeľa.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_008": {
+  "text": "Dnes nie je sobota.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_010": {
+  "text": "V pondelok pracujem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_011": {
+  "text": "V sobotu nepracujem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_012": {
+  "text": "V nedeľu mám voľno.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_013": {
+  "text": "Pracujem každý deň.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_014": {
+  "text": "Víkend je sobota a nedeľa.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_015": {
+  "text": "Týždeň má sedem dní.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_016": {
+  "text": "Vo štvrtok idem do Bratislavy.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_017": {
+  "text": "Pracuješ v piatok?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_020": {
+  "text": "Vstávam skoro.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_021": {
+  "text": "Ráno vstávam skoro.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_022": {
+  "text": "V sobotu vstávam neskoro.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_023": {
+  "text": "Ráno sa umývam.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_024": {
+  "text": "Potom sa obliekam.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_025": {
+  "text": "Každý deň raňajkujem.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_026": {
+  "text": "Vstávam, umývam sa a raňajkujem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_027": {
+  "text": "Kedy vstávaš?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_030": {
+  "text": "Obedujem v práci.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_031": {
+  "text": "Večeriam doma.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_032": {
+  "text": "Večer čítam knihu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_033": {
+  "text": "Učím sa po slovensky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_034": {
+  "text": "V noci spím.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_035": {
+  "text": "Večer som doma.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_036": {
+  "text": "Každý deň sa učím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_037": {
+  "text": "Čo čítaš?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_040": {
+  "text": "Včera som bol doma.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_041": {
+  "text": "Včera som bola v práci.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_042": {
+  "text": "Čo si robil včera?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_043": {
+  "text": "Včera som pracoval.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_044": {
+  "text": "Peter bol v škole.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_045": {
+  "text": "Jana bola doma.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_046": {
+  "text": "Čo robíš?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_047": {
+  "text": "Mal som voľno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_050": {
+  "text": "Včera som čítal knihu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_051": {
+  "text": "Spala som dobre.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_052": {
+  "text": "Jedol som rybu s ryžou.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_053": {
+  "text": "Pila som čaj.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_054": {
+  "text": "Išiel som do práce.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_055": {
+  "text": "Jana išla do školy.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_056": {
+  "text": "Peter jedol polievku.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_057": {
+  "text": "Včera sme boli v Bratislave.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_060": {
+  "text": "Píšem list.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_061": {
+  "text": "Zajtra napíšem list.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_062": {
+  "text": "Robím úlohu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_063": {
+  "text": "Urobím to zajtra.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_064": {
+  "text": "Kupujem chlieb.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_065": {
+  "text": "Kúpim chlieb a mlieko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_066": {
+  "text": "Čo kupuješ?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_067": {
+  "text": "Zajtra kúpim lístok.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_070": {
+  "text": "Písal som list.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_071": {
+  "text": "Napísal som list.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_072": {
+  "text": "Už som urobil úlohu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_073": {
+  "text": "Kúpil som lístok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_074": {
+  "text": "Jana kúpila chlieb.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_075": {
+  "text": "Celý deň som pracoval.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_076": {
+  "text": "Peter napísal list.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_077": {
+  "text": "Čo si kúpil?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_080": {
+  "text": "Zajtra budem doma.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_081": {
+  "text": "Zajtra budem pracovať.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_082": {
+  "text": "Čo budeš robiť zajtra?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_083": {
+  "text": "Večer budem čítať.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_084": {
+  "text": "V nedeľu budem spať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_085": {
+  "text": "Peter bude v škole.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_086": {
+  "text": "Zajtra bude pondelok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_day_087": {
+  "text": "Zajtra nebudem pracovať.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_001": {
+  "text": "To je moja rodina.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_002": {
+  "text": "To je moja matka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_003": {
+  "text": "To je môj otec.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_004": {
+  "text": "To je môj brat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_005": {
+  "text": "To je moja sestra.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_006": {
+  "text": "Môj brat je študent.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_007": {
+  "text": "Moja sestra je učiteľka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_008": {
+  "text": "Môj otec je učiteľ.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_010": {
+  "text": "Kto je to?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_011": {
+  "text": "To je môj syn.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_012": {
+  "text": "To je moja dcéra.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_013": {
+  "text": "To je môj manžel.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_014": {
+  "text": "To je moja manželka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_015": {
+  "text": "Je to tvoj brat?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_016": {
+  "text": "Je to tvoja mama?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_017": {
+  "text": "Áno, to je moja mama.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_020": {
+  "text": "Kto je ten muž?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_021": {
+  "text": "Ten muž je môj otec.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_022": {
+  "text": "Kto je tá žena?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_023": {
+  "text": "Tá žena je moja mama.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_024": {
+  "text": "Ten chlapec je môj syn.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_025": {
+  "text": "To dievča je moja dcéra.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_026": {
+  "text": "Tam je môj brat.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_027": {
+  "text": "Tu je moja sestra.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_030": {
+  "text": "Mám brata.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_031": {
+  "text": "Mám sestru.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_032": {
+  "text": "Mám brata a sestru.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_033": {
+  "text": "Nemám brata.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_034": {
+  "text": "Máš sestru?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_035": {
+  "text": "Máte syna?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_036": {
+  "text": "Máme dcéru.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_037": {
+  "text": "Majú syna a dcéru.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_038": {
+  "text": "Nemám sestru, ale mám brata.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_040": {
+  "text": "Peter má sestru.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_041": {
+  "text": "Jana má brata.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_042": {
+  "text": "Máme syna.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_043": {
+  "text": "Majú dieťa.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_044": {
+  "text": "Mám manžela.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_045": {
+  "text": "Má manželku.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_046": {
+  "text": "Mám jednu sestru.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_050": {
+  "text": "To je moja babka.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_051": {
+  "text": "Môj dedko má osemdesiat rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_052": {
+  "text": "Moja teta je zo Slovenska.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_053": {
+  "text": "Môj strýko je z Ameriky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_054": {
+  "text": "To je môj priateľ Peter.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_055": {
+  "text": "Jana je moja priateľka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_056": {
+  "text": "Moji rodičia sú zo Slovenska.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_057": {
+  "text": "Mám tetu a strýka.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_060": {
+  "text": "Môj brat sa volá Peter.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_061": {
+  "text": "Moja sestra sa volá Jana.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_062": {
+  "text": "Ako sa volá tvoj otec?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_063": {
+  "text": "To je naša rodina.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_064": {
+  "text": "To je jeho sestra.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_065": {
+  "text": "To je jej brat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_066": {
+  "text": "Máme psa a mačku.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_067": {
+  "text": "Jeho pes sa volá Dunčo.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_070": {
+  "text": "Môj brat je mladý.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_071": {
+  "text": "Môj dedko je starý.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_072": {
+  "text": "Moja sestra je krásna.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_073": {
+  "text": "Naša rodina je veľká.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_074": {
+  "text": "Jej dcéra je malá.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_075": {
+  "text": "Jeho manželka je milá.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_076": {
+  "text": "Tvoj pes je pekný.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_077": {
+  "text": "To je krásne meno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_078": {
+  "text": "Môj otec nie je starý.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_080": {
+  "text": "Môj syn je veľký.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_081": {
+  "text": "Moja dcéra je mladá.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_082": {
+  "text": "To je milé dieťa.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_083": {
+  "text": "Jana je milá a pekná.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_084": {
+  "text": "Peter je mladý a milý.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_085": {
+  "text": "Naša rodina je šťastná.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_086": {
+  "text": "Moja mama nie je smutná.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_fam_087": {
+  "text": "Som šťastný.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_001": {
+  "text": "To je dobrá káva.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_002": {
+  "text": "To je dobrý čaj.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_003": {
+  "text": "To je dobré víno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_004": {
+  "text": "Chlieb a voda.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_005": {
+  "text": "Mlieko je dobré.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_006": {
+  "text": "Pivo je lacné.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_007": {
+  "text": "Víno je drahé.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_008": {
+  "text": "Voda nie je drahá.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_010": {
+  "text": "Čo ješ?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_011": {
+  "text": "Jem chlieb.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_012": {
+  "text": "Čo piješ?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_013": {
+  "text": "Pijem vodu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_014": {
+  "text": "Pijem kávu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_015": {
+  "text": "Piješ kávu alebo čaj?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_016": {
+  "text": "Nejem mäso.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_017": {
+  "text": "Nepijem pivo.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_018": {
+  "text": "Jem mäso a pijem víno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_020": {
+  "text": "Jem rybu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_021": {
+  "text": "Jem polievku.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_022": {
+  "text": "Jem šalát.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_023": {
+  "text": "Jem ryžu a mäso.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_024": {
+  "text": "Jem zemiaky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_025": {
+  "text": "Jem jablko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_026": {
+  "text": "Ješ syr?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_027": {
+  "text": "Áno, jem syr a chlieb.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_030": {
+  "text": "Pijem mlieko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_031": {
+  "text": "Piješ víno?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_032": {
+  "text": "Jem polievku a chlieb.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_033": {
+  "text": "Nejem rybu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_034": {
+  "text": "Pijem čaj, nie kávu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_035": {
+  "text": "Peter pije pivo.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_036": {
+  "text": "Jana pije vodu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_040": {
+  "text": "Čo si dáte?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_041": {
+  "text": "Dám si kávu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_042": {
+  "text": "Prosím si čaj.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_043": {
+  "text": "Prosím si jedno pivo.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_044": {
+  "text": "Chcem vodu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_045": {
+  "text": "Chcete kávu alebo čaj?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_046": {
+  "text": "Ešte jedno pivo, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_047": {
+  "text": "Účet, prosím.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_048": {
+  "text": "Nechcem mäso.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_050": {
+  "text": "Som hladný.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_051": {
+  "text": "Som smädná.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_052": {
+  "text": "Čo je dnes na obed?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_053": {
+  "text": "Na obed je polievka a ryba.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_054": {
+  "text": "Na raňajky jem chlieb a syr.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_055": {
+  "text": "Na večeru chcem šalát.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_056": {
+  "text": "Čo chceš na večeru?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_057": {
+  "text": "Si hladný?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_060": {
+  "text": "Mám rád kávu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_061": {
+  "text": "Mám rada čaj.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_062": {
+  "text": "Máš rád víno?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_063": {
+  "text": "Nemám rád mlieko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_064": {
+  "text": "Chutí mi to.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_065": {
+  "text": "Polievka mi chutí.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_066": {
+  "text": "Páči sa mi to.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_067": {
+  "text": "Mám rada ovocie a zeleninu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_068": {
+  "text": "Slovensko sa mi páči.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_070": {
+  "text": "Prosím si kávu s mliekom.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_071": {
+  "text": "Dám si čaj s citrónom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_072": {
+  "text": "Pijem kávu s cukrom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_073": {
+  "text": "Jem chlieb s maslom.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_074": {
+  "text": "Chlieb so syrom, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_075": {
+  "text": "Pijem čaj bez cukru.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_076": {
+  "text": "Kávu bez mlieka, prosím.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_077": {
+  "text": "Prosím si džús.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_078": {
+  "text": "Dám si rybu s ryžou.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_080": {
+  "text": "Pijem čaj s mliekom.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_081": {
+  "text": "Jem mäso so šalátom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_082": {
+  "text": "Dám si polievku s chlebom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_083": {
+  "text": "Jem zemiaky s maslom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_084": {
+  "text": "Kávu s cukrom, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_food_085": {
+  "text": "Pijem čaj bez citróna.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_001": {
+  "text": "Dobrý deň!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_002": {
+  "text": "Dobré ráno!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_003": {
+  "text": "Dobrý večer!",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_004": {
+  "text": "Ahoj!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_005": {
+  "text": "Áno, ďakujem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_006": {
+  "text": "Nie, ďakujem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_007": {
+  "text": "Dovidenia!",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_008": {
+  "text": "Dobrú noc!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_009": {
+  "text": "Áno, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_010": {
+  "text": "Prepáč!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_011": {
+  "text": "Dovidenia a dobrú noc!",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_012": {
+  "text": "Dobré ráno a ďakujem!",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_013": {
+  "text": "Prepáčte!",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_020": {
+  "text": "Ako sa máš?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_021": {
+  "text": "Mám sa dobre.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_022": {
+  "text": "Mám sa veľmi dobre.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_023": {
+  "text": "Ďakujem, dobre.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_024": {
+  "text": "Veľmi dobre, ďakujem.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_025": {
+  "text": "Ďakujem pekne!",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_026": {
+  "text": "A ty?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_027": {
+  "text": "Ahoj, ako sa máš?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_028": {
+  "text": "Ako sa máte?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_029": {
+  "text": "Nemám sa dobre.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_030": {
+  "text": "Mám sa zle.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_031": {
+  "text": "Aj ja sa mám dobre.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_032": {
+  "text": "A vy?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_033": {
+  "text": "Dobre, a vy?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_034": {
+  "text": "Mám sa dobre, a ty?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_035": {
+  "text": "Dobrý deň, ako sa máte?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_040": {
+  "text": "Ako sa voláš?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_041": {
+  "text": "Ako sa voláte?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_042": {
+  "text": "Volám sa Jana.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_043": {
+  "text": "Moje meno je Peter.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_045": {
+  "text": "Som Jana.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_046": {
+  "text": "Ty si Peter?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_047": {
+  "text": "Áno, som Peter.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_048": {
+  "text": "Nie, volám sa Jana.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_050": {
+  "text": "Odkiaľ si?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_051": {
+  "text": "Odkiaľ ste?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_052": {
+  "text": "Som zo Slovenska.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_053": {
+  "text": "Som z Anglicka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_054": {
+  "text": "Nie, som z Ameriky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_055": {
+  "text": "Jana je zo Slovenska.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_056": {
+  "text": "Teší ma.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_057": {
+  "text": "Si z Anglicka?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_058": {
+  "text": "Peter je z Albánska.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_060": {
+  "text": "On je učiteľ.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_061": {
+  "text": "Ona je učiteľka.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_062": {
+  "text": "Som študent.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_063": {
+  "text": "Ona je študentka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_064": {
+  "text": "On je zo Slovenska.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_065": {
+  "text": "Ona nie je učiteľka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_066": {
+  "text": "Si študent?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_067": {
+  "text": "Peter je študent a Jana je učiteľka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_070": {
+  "text": "Hovoríš po slovensky?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_071": {
+  "text": "Hovorím trochu po slovensky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_072": {
+  "text": "Hovoríš po anglicky?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_073": {
+  "text": "Áno, hovorím po anglicky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_074": {
+  "text": "Hovorím po slovensky a po anglicky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_075": {
+  "text": "Nehovorím po slovensky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_076": {
+  "text": "Hovorím veľmi dobre po anglicky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_077": {
+  "text": "Hovoríš veľmi dobre po slovensky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_080": {
+  "text": "Nerozumiem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_081": {
+  "text": "Neviem.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_082": {
+  "text": "Hovoríte po anglicky?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_083": {
+  "text": "Prepáčte, hovoríte po anglicky?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_084": {
+  "text": "Hovorte pomalšie, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_085": {
+  "text": "Rozumiem trochu po slovensky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_086": {
+  "text": "Áno, rozumiem.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_087": {
+  "text": "Prepáčte, nerozumiem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_090": {
+  "text": "To je dobrý učiteľ.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_091": {
+  "text": "To je dobrá učiteľka.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_092": {
+  "text": "To je dobré meno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_093": {
+  "text": "Peter je dobrý študent.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_094": {
+  "text": "Jana je dobrá študentka.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_095": {
+  "text": "To je dobrý deň.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_096": {
+  "text": "To je dobrý večer.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_097": {
+  "text": "To je dobré ráno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_greet_098": {
+  "text": "To je dobrá noc.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_001": {
+  "text": "Jeden, dva, tri.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_002": {
+  "text": "Tri, štyri, päť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_003": {
+  "text": "Nula, jeden, dva.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_004": {
+  "text": "Dva a tri je päť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_005": {
+  "text": "Jeden a tri je štyri.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_006": {
+  "text": "Dva a dva je štyri.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_010": {
+  "text": "Šesť, sedem, osem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_011": {
+  "text": "Osem, deväť, desať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_012": {
+  "text": "Päť a päť je desať.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_013": {
+  "text": "Tri a štyri je sedem.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_014": {
+  "text": "Koľko je dva a štyri?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_015": {
+  "text": "Dva a štyri je šesť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_016": {
+  "text": "Päť a štyri je deväť.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_020": {
+  "text": "Desať a jeden je jedenásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_021": {
+  "text": "Desať a dva je dvanásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_022": {
+  "text": "Jedenásť, dvanásť, trinásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_023": {
+  "text": "Desať a päť je pätnásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_024": {
+  "text": "Desať a desať je dvadsať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_025": {
+  "text": "Trinásť, štrnásť, pätnásť.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_026": {
+  "text": "Koľko je sedem a sedem?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_027": {
+  "text": "Sedem a sedem je štrnásť.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_030": {
+  "text": "Šestnásť, sedemnásť, osemnásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_031": {
+  "text": "Devätnásť a jeden je dvadsať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_032": {
+  "text": "Dvadsať a desať je tridsať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_033": {
+  "text": "Tridsať a desať je štyridsať.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_034": {
+  "text": "Štyridsať a desať je päťdesiat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_035": {
+  "text": "Osem a osem je šestnásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_036": {
+  "text": "Deväť a deväť je osemnásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_037": {
+  "text": "Desať a sedem je sedemnásť.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_040": {
+  "text": "Päťdesiat a desať je šesťdesiat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_041": {
+  "text": "Sedemdesiat, osemdesiat, deväťdesiat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_042": {
+  "text": "Päťdesiat a päťdesiat je sto.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_043": {
+  "text": "Dvadsať a jeden je dvadsaťjeden.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_044": {
+  "text": "Deväťdesiat a desať je sto.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_045": {
+  "text": "Koľko je štyridsať a tridsať?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_046": {
+  "text": "Štyridsať a tridsať je sedemdesiat.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_047": {
+  "text": "Osemdesiat, deväťdesiat, sto.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_050": {
+  "text": "Koľko máš rokov?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_051": {
+  "text": "Koľko máte rokov?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_052": {
+  "text": "Mám dvadsať rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_053": {
+  "text": "Mám dvadsaťjeden rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_054": {
+  "text": "Peter má tri roky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_055": {
+  "text": "Jana má jeden rok.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_056": {
+  "text": "Ona má len štyri roky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_057": {
+  "text": "On má už päť rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_060": {
+  "text": "Mám tridsať rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_061": {
+  "text": "Má dva roky.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_062": {
+  "text": "Koľko má rokov?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_063": {
+  "text": "Učiteľ má štyridsať rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_064": {
+  "text": "Študentka má devätnásť rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_065": {
+  "text": "Mám osemnásť rokov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_070": {
+  "text": "Koľko to stojí?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_071": {
+  "text": "Stojí to päť eur.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_072": {
+  "text": "Stojí to dve eurá.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_073": {
+  "text": "Stojí to jedno euro.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_074": {
+  "text": "Stojí to tri eurá.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_075": {
+  "text": "To je drahé.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_076": {
+  "text": "To nie je drahé.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_077": {
+  "text": "To je lacné.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_078": {
+  "text": "Stojí to desať eur a päťdesiat centov.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_080": {
+  "text": "Spolu to stojí dvadsať eur.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_081": {
+  "text": "To je veľa.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_082": {
+  "text": "To je málo.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_083": {
+  "text": "Stojí to štyri eurá.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_084": {
+  "text": "Stojí to sto eur.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_085": {
+  "text": "To je veľmi drahé.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_086": {
+  "text": "To je veľmi lacné.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_087": {
+  "text": "Stojí to len jeden cent.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_090": {
+  "text": "Koľko je hodín?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_091": {
+  "text": "Je jedna hodina.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_092": {
+  "text": "Sú dve hodiny.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_093": {
+  "text": "Sú tri hodiny.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_094": {
+  "text": "Sú štyri hodiny.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_095": {
+  "text": "Je päť hodín.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_096": {
+  "text": "Je desať hodín.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_097": {
+  "text": "Teraz je sedem hodín.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_098": {
+  "text": "Je presne dvanásť hodín.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_num_099": {
+  "text": "Je osem hodín ráno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_001": {
+  "text": "Kde je stanica?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_002": {
+  "text": "Kde je hotel?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_003": {
+  "text": "Kde je banka?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_004": {
+  "text": "Tu je obchod.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_005": {
+  "text": "Tam je stanica.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_006": {
+  "text": "To je pekné mesto.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_007": {
+  "text": "To je malý hotel.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_008": {
+  "text": "Kde je tu obchod?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_010": {
+  "text": "Kde bývaš?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_011": {
+  "text": "Bývam v Bratislave.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_012": {
+  "text": "Bývam v Košiciach.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_013": {
+  "text": "Bývam v meste.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_014": {
+  "text": "Som v hoteli.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_015": {
+  "text": "Jana je v banke.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_016": {
+  "text": "Peter je v obchode.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_017": {
+  "text": "Môj brat býva v Košiciach.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_018": {
+  "text": "Bývam v byte.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_019": {
+  "text": "Bývame v dome.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_020": {
+  "text": "Som na stanici.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_021": {
+  "text": "Hotel je na námestí.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_022": {
+  "text": "Som na pošte.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_023": {
+  "text": "Peter je v škole.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_024": {
+  "text": "Mama je v práci.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_025": {
+  "text": "Banka je na námestí.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_026": {
+  "text": "Sestra je v škole a brat je v práci.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_027": {
+  "text": "Obchod je na námestí.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_030": {
+  "text": "Kam ideš?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_031": {
+  "text": "Idem do mesta.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_032": {
+  "text": "Idem do školy.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_033": {
+  "text": "Idem do práce.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_034": {
+  "text": "Idem domov.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_035": {
+  "text": "Ideme do obchodu.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_036": {
+  "text": "Ideš do banky?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_037": {
+  "text": "Idem do Bratislavy.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_038": {
+  "text": "Dnes nejdem do práce.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_040": {
+  "text": "Idem vlakom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_041": {
+  "text": "Idem autobusom do Košíc.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_042": {
+  "text": "Ideme autom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_043": {
+  "text": "Idem peši.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_044": {
+  "text": "Idem električkou do práce.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_045": {
+  "text": "Idem taxíkom na letisko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_046": {
+  "text": "Ideš vlakom alebo autobusom?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_047": {
+  "text": "Vlak ide do Bratislavy.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_050": {
+  "text": "Idem do hotela.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_051": {
+  "text": "Idem na stanicu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_052": {
+  "text": "Ideme na námestie.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_053": {
+  "text": "Autobus ide na letisko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_054": {
+  "text": "Idem do obchodu a do banky.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_055": {
+  "text": "Ideme do mesta autom.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_060": {
+  "text": "Choďte rovno.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_061": {
+  "text": "Choďte doprava.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_062": {
+  "text": "Choďte doľava.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_063": {
+  "text": "Je to ďaleko?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_064": {
+  "text": "Nie, je to blízko.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_065": {
+  "text": "Stanica je blízko.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_066": {
+  "text": "Letisko je ďaleko.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_067": {
+  "text": "Idem k stanici.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_068": {
+  "text": "Choďte rovno k hotelu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_070": {
+  "text": "Prepáčte, hľadám stanicu.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_071": {
+  "text": "Hľadám hotel.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_072": {
+  "text": "Viete, kde je banka?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_073": {
+  "text": "Choďte rovno a potom doprava.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_074": {
+  "text": "Hotel je pri stanici.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_075": {
+  "text": "Múzeum je pri kostole.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_076": {
+  "text": "Choďte k mostu a potom doľava.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_077": {
+  "text": "Kostol je na námestí.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_080": {
+  "text": "Prosím si lístok do Bratislavy.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_081": {
+  "text": "Jeden lístok do Košíc, prosím.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_082": {
+  "text": "Prosím si spiatočný lístok.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_083": {
+  "text": "Kedy odchádza vlak?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_084": {
+  "text": "Vlak odchádza zajtra ráno.",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_085": {
+  "text": "Kedy prichádza autobus?",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_086": {
+  "text": "Koľko stojí lístok?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_087": {
+  "text": "Lístok stojí osem eur.",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_s_trav_088": {
+  "text": "Kde je nástupište tri?",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_a": {
+  "text": "a",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ahoj": {
+  "text": "ahoj",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_aj": {
+  "text": "aj",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ako": {
+  "text": "ako",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_albansko": {
+  "text": "Albánsko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ale": {
+  "text": "ale",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_alebo": {
+  "text": "alebo",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_amerika": {
+  "text": "Amerika",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_anglicko": {
+  "text": "Anglicko",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ano": {
+  "text": "áno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_auto": {
+  "text": "auto",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_autobus": {
+  "text": "autobus",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_babka": {
+  "text": "babka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_banka": {
+  "text": "banka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_bez": {
+  "text": "bez",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_blizko": {
+  "text": "blízko",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_bol": {
+  "text": "bol",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_brat": {
+  "text": "brat",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_bratislava": {
+  "text": "Bratislava",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_bude": {
+  "text": "bude",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_budem": {
+  "text": "budem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_budes": {
+  "text": "budeš",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_byt": {
+  "text": "byt",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_byvam": {
+  "text": "bývam",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_byvas": {
+  "text": "bývaš",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_caj": {
+  "text": "čaj",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_cely": {
+  "text": "celý",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_cent": {
+  "text": "cent",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_chcem": {
+  "text": "chcem",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_chcete": {
+  "text": "chcete",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_chlapec": {
+  "text": "chlapec",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_chlieb": {
+  "text": "chlieb",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_chodte": {
+  "text": "choďte",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_chuti": {
+  "text": "chutí",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_cital": {
+  "text": "čítal",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_citam": {
+  "text": "čítam",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_citat": {
+  "text": "čítať",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_citron": {
+  "text": "citrón",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_co": {
+  "text": "čo",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_cukor": {
+  "text": "cukor",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dakujem": {
+  "text": "ďakujem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_daleko": {
+  "text": "ďaleko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dam_si": {
+  "text": "dám si",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dcera": {
+  "text": "dcéra",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dedko": {
+  "text": "dedko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_den": {
+  "text": "deň",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_desat": {
+  "text": "desať",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_devat": {
+  "text": "deväť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_devatdesiat": {
+  "text": "deväťdesiat",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_devatnast": {
+  "text": "devätnásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dieta": {
+  "text": "dieťa",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dievca": {
+  "text": "dievča",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dnes": {
+  "text": "dnes",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_do": {
+  "text": "do",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobre": {
+  "text": "dobre",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobre_rano": {
+  "text": "dobré ráno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobru_noc": {
+  "text": "dobrú noc",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobry": {
+  "text": "dobrý",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobry_den": {
+  "text": "dobrý deň",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dobry_vecer": {
+  "text": "dobrý večer",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dolava": {
+  "text": "doľava",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dom": {
+  "text": "dom",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_doma": {
+  "text": "doma",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_domov": {
+  "text": "domov",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_doprava": {
+  "text": "doprava",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dovidenia": {
+  "text": "dovidenia",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_drahy": {
+  "text": "drahý",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dva": {
+  "text": "dva",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_dvadsat": {
+  "text": "dvadsať",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dvadsatjeden": {
+  "text": "dvadsaťjeden",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dvanast": {
+  "text": "dvanásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_dzus": {
+  "text": "džús",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_elektricka": {
+  "text": "električka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_este": {
+  "text": "ešte",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_euro": {
+  "text": "euro",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hladam": {
+  "text": "hľadám",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hladny": {
+  "text": "hladný",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hodina": {
+  "text": "hodina",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hotel": {
+  "text": "hotel",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hovorim": {
+  "text": "hovorím",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hovoris": {
+  "text": "hovoríš",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_hovorite": {
+  "text": "hovoríte",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_idem": {
+  "text": "idem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ideme": {
+  "text": "ideme",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ides": {
+  "text": "ideš",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_isiel": {
+  "text": "išiel",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ja": {
+  "text": "ja",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_jablko": {
+  "text": "jablko",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_je": {
+  "text": "je",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_jeden": {
+  "text": "jeden",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_jedenast": {
+  "text": "jedenásť",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_jedol": {
+  "text": "jedol",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_jeho": {
+  "text": "jeho",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_jej": {
+  "text": "jej",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_jem": {
+  "text": "jem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_jes": {
+  "text": "ješ",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_k": {
+  "text": "k",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kam": {
+  "text": "kam",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kava": {
+  "text": "káva",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_kazdy": {
+  "text": "každý",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_kde": {
+  "text": "kde",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_kedy": {
+  "text": "kedy",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kniha": {
+  "text": "kniha",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_kolko": {
+  "text": "koľko",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kosice": {
+  "text": "Košice",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kostol": {
+  "text": "kostol",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_krasny": {
+  "text": "krásny",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kto": {
+  "text": "kto",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kupil": {
+  "text": "kúpil",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kupim": {
+  "text": "kúpim",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_kupujem": {
+  "text": "kupujem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_lacny": {
+  "text": "lacný",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_len": {
+  "text": "len",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_letisko": {
+  "text": "letisko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_list": {
+  "text": "list",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_listok": {
+  "text": "lístok",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ma_3sg": {
+  "text": "má",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_macka": {
+  "text": "mačka",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_maju": {
+  "text": "majú",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_mal": {
+  "text": "mal",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_malo": {
+  "text": "málo",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_maly": {
+  "text": "malý",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mam": {
+  "text": "mám",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_mama": {
+  "text": "mama",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mame": {
+  "text": "máme",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_manzel": {
+  "text": "manžel",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_manzelka": {
+  "text": "manželka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mas": {
+  "text": "máš",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_maslo": {
+  "text": "maslo",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_maso": {
+  "text": "mäso",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mate": {
+  "text": "máte",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_matka": {
+  "text": "matka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_meno": {
+  "text": "meno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mesto": {
+  "text": "mesto",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mi": {
+  "text": "mi",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mily": {
+  "text": "milý",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_mlady": {
+  "text": "mladý",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_mlieko": {
+  "text": "mlieko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_moj": {
+  "text": "môj",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_moje": {
+  "text": "moje",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_most": {
+  "text": "most",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_muz": {
+  "text": "muž",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_muzeum": {
+  "text": "múzeum",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_na": {
+  "text": "na",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_namestie": {
+  "text": "námestie",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_napisal": {
+  "text": "napísal",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_napisem": {
+  "text": "napíšem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_nas": {
+  "text": "náš",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_nastupiste": {
+  "text": "nástupište",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_nedela": {
+  "text": "nedeľa",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_neskoro": {
+  "text": "neskoro",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_neviem": {
+  "text": "neviem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_nie": {
+  "text": "nie",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_noc": {
+  "text": "noc",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_nula": {
+  "text": "nula",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_obchod": {
+  "text": "obchod",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_obed": {
+  "text": "obed",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_obedujem": {
+  "text": "obedujem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_obliekam_sa": {
+  "text": "obliekam sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_odchadza": {
+  "text": "odchádza",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_odkial": {
+  "text": "odkiaľ",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_on": {
+  "text": "on",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ona": {
+  "text": "ona",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_osem": {
+  "text": "osem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_osemdesiat": {
+  "text": "osemdesiat",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_osemnast": {
+  "text": "osemnásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_otec": {
+  "text": "otec",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ovocie": {
+  "text": "ovocie",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_paci_sa_mi": {
+  "text": "páči sa mi",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pat": {
+  "text": "päť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_patdesiat": {
+  "text": "päťdesiat",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_patnast": {
+  "text": "pätnásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pekne": {
+  "text": "pekne",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pekny": {
+  "text": "pekný",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pes": {
+  "text": "pes",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pesi": {
+  "text": "peši",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_piatok": {
+  "text": "piatok",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pijem": {
+  "text": "pijem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pijes": {
+  "text": "piješ",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pil": {
+  "text": "pil",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pisal": {
+  "text": "písal",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pisem": {
+  "text": "píšem",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pivo": {
+  "text": "pivo",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_po_anglicky": {
+  "text": "po anglicky",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_po_slovensky": {
+  "text": "po slovensky",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_polievka": {
+  "text": "polievka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pomalsie": {
+  "text": "pomalšie",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pondelok": {
+  "text": "pondelok",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_posta": {
+  "text": "pošta",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_potom": {
+  "text": "potom",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_praca": {
+  "text": "práca",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pracoval": {
+  "text": "pracoval",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pracovat": {
+  "text": "pracovať",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_pracujem": {
+  "text": "pracujem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_prepac": {
+  "text": "prepáč",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_prepacte": {
+  "text": "prepáčte",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_presne": {
+  "text": "presne",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_pri": {
+  "text": "pri",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_priatel": {
+  "text": "priateľ",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_priatelka": {
+  "text": "priateľka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_prichadza": {
+  "text": "prichádza",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_prosim": {
+  "text": "prosím",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_prosim_si": {
+  "text": "prosím si",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_rad": {
+  "text": "rád",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ranajkujem": {
+  "text": "raňajkujem",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ranajky": {
+  "text": "raňajky",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_rano": {
+  "text": "ráno",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_robil": {
+  "text": "robil",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_robim": {
+  "text": "robím",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_robit": {
+  "text": "robiť",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_rodicia": {
+  "text": "rodičia",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_rodina": {
+  "text": "rodina",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_rok": {
+  "text": "rok",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_rovno": {
+  "text": "rovno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_rozumiem": {
+  "text": "rozumiem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ryba": {
+  "text": "ryba",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ryza": {
+  "text": "ryža",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_s": {
+  "text": "s",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sa": {
+  "text": "sa",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_salat": {
+  "text": "šalát",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_sedem": {
+  "text": "sedem",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sedemdesiat": {
+  "text": "sedemdesiat",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sedemnast": {
+  "text": "sedemnásť",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_sest": {
+  "text": "šesť",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_sestdesiat": {
+  "text": "šesťdesiat",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sestnast": {
+  "text": "šestnásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sestra": {
+  "text": "sestra",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_si": {
+  "text": "si",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_skola": {
+  "text": "škola",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_skoro": {
+  "text": "skoro",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_slovensko": {
+  "text": "Slovensko",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_smadny": {
+  "text": "smädný",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sme": {
+  "text": "sme",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_smutny": {
+  "text": "smutný",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_sobota": {
+  "text": "sobota",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_som": {
+  "text": "som",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_spal": {
+  "text": "spal",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_spat": {
+  "text": "spať",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_spiatocny": {
+  "text": "spiatočný",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_spim": {
+  "text": "spím",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_spolu": {
+  "text": "spolu",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_stanica": {
+  "text": "stanica",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_stary": {
+  "text": "starý",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_stastny": {
+  "text": "šťastný",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_sto": {
+  "text": "sto",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_stoji": {
+  "text": "stojí",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_streda": {
+  "text": "streda",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_strnast": {
+  "text": "štrnásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_stryko": {
+  "text": "strýko",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_student": {
+  "text": "študent",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_studentka": {
+  "text": "študentka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_stvrtok": {
+  "text": "štvrtok",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_styri": {
+  "text": "štyri",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_styridsat": {
+  "text": "štyridsať",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_su": {
+  "text": "sú",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_syn": {
+  "text": "syn",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_syr": {
+  "text": "syr",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_tam": {
+  "text": "tam",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_taxik": {
+  "text": "taxík",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ten": {
+  "text": "ten",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_teraz": {
+  "text": "teraz",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_tesi_ma": {
+  "text": "teší ma",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_teta": {
+  "text": "teta",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_to": {
+  "text": "to",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_tri": {
+  "text": "tri",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_tridsat": {
+  "text": "tridsať",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_trinast": {
+  "text": "trinásť",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_trochu": {
+  "text": "trochu",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_tu": {
+  "text": "tu",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_tvoj": {
+  "text": "tvoj",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ty": {
+  "text": "ty",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_tyzden": {
+  "text": "týždeň",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ucet": {
+  "text": "účet",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ucim_sa": {
+  "text": "učím sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ucitel": {
+  "text": "učiteľ",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_ucitelka": {
+  "text": "učiteľka",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_ulica": {
+  "text": "ulica",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_uloha": {
+  "text": "úloha",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_umyvam_sa": {
+  "text": "umývam sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_urobil": {
+  "text": "urobil",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_urobim": {
+  "text": "urobím",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_utorok": {
+  "text": "utorok",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_uz": {
+  "text": "už",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_v": {
+  "text": "v",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vcera": {
+  "text": "včera",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_vecer": {
+  "text": "večer",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vecera": {
+  "text": "večera",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_veceriam": {
+  "text": "večeriam",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vela": {
+  "text": "veľa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_velky": {
+  "text": "veľký",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_velmi": {
+  "text": "veľmi",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_viete": {
+  "text": "viete",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vikend": {
+  "text": "víkend",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vino": {
+  "text": "víno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vlak": {
+  "text": "vlak",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_voda": {
+  "text": "voda",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vola_sa": {
+  "text": "volá sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_volam": {
+  "text": "volám sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_volas": {
+  "text": "voláš sa",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_volate": {
+  "text": "voláte sa",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_volno": {
+  "text": "voľno",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vstavam": {
+  "text": "vstávam",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_vy": {
+  "text": "vy",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_z": {
+  "text": "z",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_zajtra": {
+  "text": "zajtra",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_zelenina": {
+  "text": "zelenina",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_zemiaky": {
+  "text": "zemiaky",
+  "voice": "sk-SK-LukasNeural",
+  "provider": "edge"
+ },
+ "sk_w_zena": {
+  "text": "žena",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ },
+ "sk_w_zle": {
+  "text": "zle",
+  "voice": "sk-SK-ViktoriaNeural",
+  "provider": "edge"
+ }
+}

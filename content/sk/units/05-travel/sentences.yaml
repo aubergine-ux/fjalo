@@ -1,0 +1,660 @@
+# In town
+- id: sk.s.trav-001
+  text: Kde je stanica?
+  en: Where is the station?
+  accept_en: [Where is the train station?, Where is a station?]
+  tags: [question, place]
+
+- id: sk.s.trav-002
+  text: Kde je hotel?
+  en: Where is the hotel?
+  accept_en: [Where is a hotel?]
+  tags: [question, place]
+
+- id: sk.s.trav-003
+  text: Kde je banka?
+  en: Where is the bank?
+  accept_en: [Where is a bank?]
+  tags: [question, place]
+
+- id: sk.s.trav-004
+  text: Tu je obchod.
+  en: Here is a shop.
+  accept: [Obchod je tu.]
+  accept_en: [There is a shop here., The shop is here., Here is a store., Here is the shop.]
+  tags: [statement, place]
+
+- id: sk.s.trav-005
+  text: Tam je stanica.
+  en: The station is over there.
+  accept: [Stanica je tam.]
+  accept_en: [There is the station., The station is there., There is a station over there.]
+  tags: [statement, place]
+
+- id: sk.s.trav-006
+  text: To je pekné mesto.
+  en: This is a nice town.
+  accept: [Je to pekné mesto.]
+  accept_en: [That is a nice town., It is a nice town., This is a pretty town., This is a nice city., It is a nice city.]
+  feedback:
+    - when: [pekný, pekná]
+      say: "Mesto is neuter, so the adjective ends in -é: pekné mesto."
+  tags: [statement, place, adjective.agreement]
+
+- id: sk.s.trav-007
+  text: To je malý hotel.
+  en: This is a small hotel.
+  accept: [Je to malý hotel.]
+  accept_en: [That is a small hotel., It is a small hotel.]
+  tags: [statement, place, adjective.agreement]
+
+- id: sk.s.trav-008
+  text: Kde je tu obchod?
+  en: Where is there a shop here?
+  accept: [Kde je tu nejaký obchod?]
+  accept_en: [Where is a shop here?, Where is there a shop around here?, Where is a store here?, Where is the shop here?]
+  tags: [question, place]
+
+- id: sk.s.trav-010
+  text: Kde bývaš?
+  en: Where do you live?
+  context: informal
+  accept: [Kde ty bývaš?]
+  tags: [question, verb.present, informal]
+
+- id: sk.s.trav-011
+  text: Bývam v Bratislave.
+  en: I live in Bratislava.
+  accept: [Ja bývam v Bratislave.]
+  feedback:
+    - when: [Bratislava, Bratislavy]
+      say: "After v (in) the noun is in the locative: v Bratislave, not v {given}."
+  tags: [statement, verb.present, preposition.v, case.locative, place]
+
+- id: sk.s.trav-012
+  text: Bývam v Košiciach.
+  en: I live in Košice.
+  accept: [Ja bývam v Košiciach.]
+  feedback:
+    - when: [Košice, Košíc]
+      say: "Košice is a plural name. Its locative is Košiciach: v Košiciach."
+  tags: [statement, verb.present, preposition.v, case.locative, place]
+
+- id: sk.s.trav-013
+  text: Bývam v meste.
+  en: I live in a town.
+  accept: [Ja bývam v meste.]
+  accept_en: [I live in the town., I live in the city., I live in a city., I live in town.]
+  feedback:
+    - when: [mesto, mesta]
+      say: "After v (in) the noun is in the locative: v meste, not v {given}."
+  tags: [statement, verb.present, preposition.v, case.locative, place]
+
+- id: sk.s.trav-014
+  text: Som v hoteli.
+  en: I am at the hotel.
+  accept: [Ja som v hoteli.]
+  accept_en: [I am in the hotel., I am in a hotel., I am at a hotel.]
+  feedback:
+    - when: [hotel, hotela, hotele]
+      say: "After v the noun is in the locative. Hotel takes -i: v hoteli."
+  tags: [statement, verb.byt, preposition.v, case.locative, place]
+
+- id: sk.s.trav-015
+  text: Jana je v banke.
+  en: Jana is at the bank.
+  accept_en: [Jana is in the bank., Jana is in a bank.]
+  feedback:
+    - when: [banka, banku, banky]
+      say: "After v the noun is in the locative: v banke, not v {given}."
+  tags: [statement, verb.byt, preposition.v, case.locative, place]
+
+- id: sk.s.trav-016
+  text: Peter je v obchode.
+  en: Peter is in the shop.
+  accept_en: [Peter is at the shop., Peter is in a shop., Peter is in the store., Peter is at the store.]
+  feedback:
+    - when: [obchod, obchodu]
+      say: "After v the noun is in the locative: v obchode, not v {given}."
+  tags: [statement, verb.byt, preposition.v, case.locative, place]
+
+- id: sk.s.trav-017
+  text: Môj brat býva v Košiciach.
+  en: My brother lives in Košice.
+  tags: [statement, verb.present, preposition.v, case.locative, place, family]
+
+- id: sk.s.trav-018
+  text: Bývam v byte.
+  en: I live in a flat.
+  accept: [Ja bývam v byte.]
+  accept_en: [I live in an apartment., I live in the flat.]
+  feedback:
+    - when: [byt, bytu]
+      say: "After v the noun is in the locative: v byte, not v {given}."
+  tags: [statement, verb.present, preposition.v, case.locative, place]
+
+- id: sk.s.trav-019
+  text: Bývame v dome.
+  en: We live in a house.
+  accept: [My bývame v dome.]
+  accept_en: [We live in the house.]
+  feedback:
+    - when: [dom, domu]
+      say: "After v the noun is in the locative: v dome, not v {given}."
+  tags: [statement, verb.present, preposition.v, case.locative, place]
+
+# On and at
+- id: sk.s.trav-020
+  text: Som na stanici.
+  en: I am at the station.
+  accept: [Ja som na stanici.]
+  accept_en: [I am at the train station., I am in the station.]
+  feedback:
+    - when: [v]
+      say: "A station takes na, not v: na stanici."
+    - when: [stanica, stanicu, stanice]
+      say: "Here na says where you are, so the noun is in the locative. After the soft c it ends in -i: na stanici."
+  tags: [statement, verb.byt, preposition.na, case.locative, place]
+
+- id: sk.s.trav-021
+  text: Hotel je na námestí.
+  en: The hotel is on the square.
+  accept_en: [The hotel is in the square., The hotel is at the square.]
+  feedback:
+    - when: [námestie]
+      say: "Here na says where it is, so the noun is in the locative: na námestí."
+  tags: [statement, preposition.na, case.locative, place]
+
+- id: sk.s.trav-022
+  text: Som na pošte.
+  en: I am at the post office.
+  accept: [Ja som na pošte.]
+  accept_en: [I am in the post office.]
+  feedback:
+    - when: [v]
+      say: "A post office takes na, not v: na pošte."
+    - when: [pošta, poštu]
+      say: "Here na says where you are, so the noun is in the locative: na pošte."
+  tags: [statement, verb.byt, preposition.na, case.locative, place]
+
+- id: sk.s.trav-023
+  text: Peter je v škole.
+  en: Peter is at school.
+  accept_en: [Peter is in school., Peter is at the school.]
+  feedback:
+    - when: [škola, školy, školu]
+      say: "After v the noun is in the locative: v škole, not v {given}."
+  tags: [statement, verb.byt, preposition.v, case.locative, place]
+
+- id: sk.s.trav-024
+  text: Mama je v práci.
+  en: Mum is at work.
+  accept: [Mama je v robote.]
+  accept_en: [Mom is at work., My mum is at work., My mom is at work., Mother is at work.]
+  feedback:
+    - when: [práca, práce, prácu]
+      say: "After v the noun is in the locative. After the soft c it ends in -i: v práci."
+  tags: [statement, verb.byt, preposition.v, case.locative, place]
+
+- id: sk.s.trav-025
+  text: Banka je na námestí.
+  en: The bank is on the square.
+  accept_en: [The bank is in the square., The bank is at the square.]
+  tags: [statement, preposition.na, case.locative, place]
+
+- id: sk.s.trav-026
+  text: Sestra je v škole a brat je v práci.
+  en: My sister is at school and my brother is at work.
+  accept: [Moja sestra je v škole a môj brat je v práci.]
+  accept_en: [Sister is at school and brother is at work., My sister is in school and my brother is at work.]
+  tags: [statement, verb.byt, preposition.v, case.locative, place, conjunction]
+
+- id: sk.s.trav-027
+  text: Obchod je na námestí.
+  en: The shop is on the square.
+  accept_en: [The shop is in the square., The store is on the square., The shop is at the square.]
+  feedback:
+    - when: [námestie]
+      say: "Here na says where it is, so the noun is in the locative: na námestí."
+  tags: [statement, preposition.na, case.locative, place]
+
+# Where are you going?
+- id: sk.s.trav-030
+  text: Kam ideš?
+  en: Where are you going?
+  context: informal
+  accept: [Kam ty ideš?]
+  feedback:
+    - when: [idete]
+      say: "Idete goes with vy, the polite form. To a friend, say ideš."
+  tags: [question, verb.ist, informal]
+
+- id: sk.s.trav-031
+  text: Idem do mesta.
+  en: I am going to town.
+  accept: [Ja idem do mesta.]
+  accept_en: [I am going into town., I am going to the town., I am going to the city., I go to town., I am going downtown.]
+  feedback:
+    - when: [mesto, meste]
+      say: "Do (to) takes the genitive. Neuter -o becomes -a: do mesta, not do {given}."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-032
+  text: Idem do školy.
+  en: I am going to school.
+  accept: [Ja idem do školy.]
+  accept_en: [I go to school., I am going to the school.]
+  feedback:
+    - when: [škola, škole, školu]
+      say: "Do (to) takes the genitive. Feminine -a becomes -y: do školy, not do {given}."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-033
+  text: Idem do práce.
+  en: I am going to work.
+  accept: [Ja idem do práce., Idem do roboty.]
+  accept_en: [I go to work.]
+  feedback:
+    - when: [práca, práci, prácu]
+      say: "Do (to) takes the genitive. After the soft c the ending is -e: do práce."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-034
+  text: Idem domov.
+  en: I am going home.
+  accept: [Ja idem domov.]
+  accept_en: [I go home.]
+  tags: [statement, verb.ist, direction]
+
+- id: sk.s.trav-035
+  text: Ideme do obchodu.
+  en: We are going to the shop.
+  accept: [My ideme do obchodu.]
+  accept_en: [We are going to the store., We go to the shop., We are going to a shop.]
+  feedback:
+    - when: [obchod, obchode]
+      say: "Do (to) takes the genitive: do obchodu, not do {given}."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-036
+  text: Ideš do banky?
+  en: Are you going to the bank?
+  context: informal
+  accept: [Ty ideš do banky?]
+  accept_en: [Do you go to the bank?]
+  feedback:
+    - when: [banka, banke, banku]
+      say: "Do (to) takes the genitive. Feminine -a becomes -y: do banky."
+  tags: [question, verb.ist, preposition.do, case.genitive, place, informal]
+
+- id: sk.s.trav-037
+  text: Idem do Bratislavy.
+  en: I am going to Bratislava.
+  accept: [Ja idem do Bratislavy.]
+  accept_en: [I go to Bratislava.]
+  feedback:
+    - when: [Bratislava, Bratislave]
+      say: "Do (to) takes the genitive. Feminine -a becomes -y: do Bratislavy."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-038
+  text: Dnes nejdem do práce.
+  en: I am not going to work today.
+  accept: [Nejdem dnes do práce., Dnes do práce nejdem.]
+  accept_en: [Today I am not going to work., I do not go to work today.]
+  feedback:
+    - when: [neidem]
+      say: "The negative of idem is nejdem: the i turns into j."
+  tags: [statement, negation, verb.ist, preposition.do, case.genitive]
+
+- id: sk.s.trav-040
+  text: Idem vlakom.
+  en: I am going by train.
+  accept: [Ja idem vlakom.]
+  accept_en: [I am taking the train., I go by train., I am travelling by train.]
+  feedback:
+    - when: [s, so]
+      say: "The means of transport needs no preposition, just the instrumental: idem vlakom."
+    - when: [vlak]
+      say: "The means of transport is in the instrumental: vlakom."
+  tags: [statement, verb.ist, case.instrumental, transport]
+
+- id: sk.s.trav-041
+  text: Idem autobusom do Košíc.
+  en: I am going to Košice by bus.
+  accept: [Idem do Košíc autobusom.]
+  accept_en: [I am going by bus to Košice., I am taking the bus to Košice., I go to Košice by bus.]
+  feedback:
+    - when: [autobus]
+      say: "The means of transport is in the instrumental: autobusom."
+    - when: [Košice, Košiciach]
+      say: "Do takes the genitive. Košice is plural, and its genitive is Košíc."
+  tags: [statement, verb.ist, case.instrumental, case.genitive, transport]
+
+- id: sk.s.trav-042
+  text: Ideme autom.
+  en: We are going by car.
+  accept: [My ideme autom.]
+  accept_en: [We are driving., We go by car., We are taking the car.]
+  feedback:
+    - when: [auto]
+      say: "The means of transport is in the instrumental: autom."
+  tags: [statement, verb.ist, case.instrumental, transport]
+
+- id: sk.s.trav-043
+  text: Idem peši.
+  en: I am going on foot.
+  accept: [Ja idem peši., Idem pešo.]
+  accept_en: [I am walking., I walk., I go on foot.]
+  tags: [statement, verb.ist, transport]
+
+- id: sk.s.trav-044
+  text: Idem električkou do práce.
+  en: I go to work by tram.
+  accept: [Do práce idem električkou., Idem do práce električkou.]
+  accept_en: [I am going to work by tram., I take the tram to work., I am taking the tram to work.]
+  feedback:
+    - when: [električka, električku]
+      say: "The means of transport is in the instrumental. Feminine -a becomes -ou: električkou."
+  tags: [statement, verb.ist, case.instrumental, case.genitive, transport]
+
+- id: sk.s.trav-045
+  text: Idem taxíkom na letisko.
+  en: I am going to the airport by taxi.
+  accept: [Idem na letisko taxíkom.]
+  accept_en: [I am taking a taxi to the airport., I am going by taxi to the airport., I go to the airport by taxi.]
+  feedback:
+    - when: [do]
+      say: "An airport takes na, not do: na letisko."
+  tags: [statement, verb.ist, case.instrumental, preposition.na, transport]
+
+- id: sk.s.trav-046
+  text: Ideš vlakom alebo autobusom?
+  en: Are you going by train or by bus?
+  context: informal
+  accept: [Ideš autobusom alebo vlakom?]
+  accept_en: [Are you going by train or bus?, Are you taking the train or the bus?, Do you go by train or by bus?]
+  tags: [question, verb.ist, case.instrumental, transport, informal, conjunction]
+
+- id: sk.s.trav-047
+  text: Vlak ide do Bratislavy.
+  en: The train goes to Bratislava.
+  accept_en: [The train is going to Bratislava., This train goes to Bratislava.]
+  tags: [statement, verb.ist, preposition.do, case.genitive, transport]
+
+- id: sk.s.trav-050
+  text: Idem do hotela.
+  en: I am going to the hotel.
+  accept: [Ja idem do hotela.]
+  accept_en: [I go to the hotel., I am going to a hotel.]
+  feedback:
+    - when: [hotel, hoteli, hotelu]
+      say: "Do (to) takes the genitive: do hotela, not do {given}."
+  tags: [statement, verb.ist, preposition.do, case.genitive, place]
+
+- id: sk.s.trav-051
+  text: Idem na stanicu.
+  en: I am going to the station.
+  accept: [Ja idem na stanicu.]
+  accept_en: [I am going to the train station., I go to the station.]
+  feedback:
+    - when: [stanici]
+      say: "With movement, na takes the accusative: idem na stanicu. Na stanici means you are already there."
+    - when: [do]
+      say: "A station takes na, not do: na stanicu."
+    - when: [stanica]
+      say: "With movement, na takes the accusative: na stanicu."
+  tags: [statement, verb.ist, preposition.na, case.accusative, place]
+
+- id: sk.s.trav-052
+  text: Ideme na námestie.
+  en: We are going to the square.
+  accept: [My ideme na námestie.]
+  accept_en: [We go to the square.]
+  feedback:
+    - when: [námestí]
+      say: "With movement, na takes the accusative: ideme na námestie. Na námestí means you are already there."
+  tags: [statement, verb.ist, preposition.na, case.accusative, place]
+
+- id: sk.s.trav-053
+  text: Autobus ide na letisko.
+  en: The bus goes to the airport.
+  accept_en: [The bus is going to the airport., This bus goes to the airport.]
+  tags: [statement, verb.ist, preposition.na, case.accusative, transport]
+
+- id: sk.s.trav-054
+  text: Idem do obchodu a do banky.
+  en: I am going to the shop and to the bank.
+  accept: [Idem do banky a do obchodu., Idem do obchodu a banky.]
+  accept_en: [I am going to the shop and the bank., I am going to the store and to the bank., I am going to the store and the bank.]
+  tags: [statement, verb.ist, preposition.do, case.genitive, place, conjunction]
+
+- id: sk.s.trav-055
+  text: Ideme do mesta autom.
+  en: We are going to town by car.
+  accept: [Ideme autom do mesta.]
+  accept_en: [We are driving to town., We are going into town by car., We are going by car to town., We go to town by car.]
+  tags: [statement, verb.ist, preposition.do, case.genitive, case.instrumental, transport]
+
+# Directions
+- id: sk.s.trav-060
+  text: Choďte rovno.
+  en: Go straight.
+  context: formal
+  accept: [Choďte rovno dopredu.]
+  accept_en: [Go straight ahead., Go straight on., Keep going straight.]
+  feedback:
+    - when: [choď]
+      say: "Choď is for one person you know well. The polite form is choďte."
+  tags: [verb.imperative, direction, formal]
+
+- id: sk.s.trav-061
+  text: Choďte doprava.
+  en: Turn right.
+  context: formal
+  accept: [Odbočte doprava., Choďte vpravo.]
+  accept_en: [Go right., Go to the right.]
+  feedback:
+    - when: [doľava]
+      say: "Doľava is left. Right is doprava."
+  tags: [verb.imperative, direction, formal]
+
+- id: sk.s.trav-062
+  text: Choďte doľava.
+  en: Turn left.
+  context: formal
+  accept: [Odbočte doľava., Choďte vľavo.]
+  accept_en: [Go left., Go to the left.]
+  feedback:
+    - when: [doprava]
+      say: "Doprava is right. Left is doľava."
+  tags: [verb.imperative, direction, formal]
+
+- id: sk.s.trav-063
+  text: Je to ďaleko?
+  en: Is it far?
+  accept: [Je to odtiaľto ďaleko?]
+  accept_en: [Is that far?, Is it far away?, Is it far from here?]
+  tags: [question, direction]
+
+- id: sk.s.trav-064
+  text: Nie, je to blízko.
+  en: No, it is close.
+  accept: ["Nie, to je blízko."]
+  accept_en: ["No, it is near.", "No, it is nearby.", "No, it is close by."]
+  tags: [statement, direction]
+
+- id: sk.s.trav-065
+  text: Stanica je blízko.
+  en: The station is close.
+  accept_en: [The station is near., The station is nearby., The station is close by.]
+  tags: [statement, direction, place]
+
+- id: sk.s.trav-066
+  text: Letisko je ďaleko.
+  en: The airport is far.
+  accept_en: [The airport is far away.]
+  tags: [statement, direction, place]
+
+- id: sk.s.trav-067
+  text: Idem k stanici.
+  en: I am going towards the station.
+  accept: [Ja idem k stanici.]
+  accept_en: [I am walking towards the station., I am going to the station., I am heading to the station., I am going toward the station.]
+  feedback:
+    - when: [stanica, stanicu, stanice]
+      say: "K (towards) takes the dative. After the soft c it ends in -i: k stanici."
+  tags: [statement, verb.ist, preposition.k, case.dative, place]
+
+- id: sk.s.trav-068
+  text: Choďte rovno k hotelu.
+  en: Go straight to the hotel.
+  context: formal
+  accept_en: [Go straight towards the hotel., Go straight ahead to the hotel., Go straight toward the hotel.]
+  feedback:
+    - when: [hotel, hotela, hoteli]
+      say: "K (towards) takes the dative. Masculine nouns for things add -u: k hotelu."
+  tags: [verb.imperative, direction, preposition.k, case.dative, formal]
+
+- id: sk.s.trav-070
+  text: Prepáčte, hľadám stanicu.
+  en: Excuse me, I am looking for the station.
+  context: formal
+  accept_en: ["Sorry, I am looking for the station.", "Excuse me, I am looking for the train station."]
+  feedback:
+    - when: [stanica, stanici]
+      say: "What you are looking for is the object, so it is in the accusative: stanicu."
+  tags: [statement, politeness, verb.present, case.accusative, place, formal]
+
+- id: sk.s.trav-071
+  text: Hľadám hotel.
+  en: I am looking for a hotel.
+  accept: [Ja hľadám hotel.]
+  accept_en: [I am looking for the hotel.]
+  tags: [statement, verb.present, case.accusative, place]
+
+- id: sk.s.trav-072
+  text: Viete, kde je banka?
+  en: Do you know where the bank is?
+  context: formal
+  accept: ["Neviete, kde je banka?"]
+  accept_en: [Do you know where a bank is?, Do you know where is the bank?]
+  feedback:
+    - when: [vieš]
+      say: "Vieš goes with ty. The polite form is viete."
+  tags: [question, verb.present, place, formal]
+
+- id: sk.s.trav-073
+  text: Choďte rovno a potom doprava.
+  en: Go straight and then right.
+  context: formal
+  accept_en: [Go straight and then turn right., Go straight ahead and then right., Go straight ahead and then turn right., "Go straight, then right."]
+  tags: [verb.imperative, direction, formal, conjunction]
+
+- id: sk.s.trav-074
+  text: Hotel je pri stanici.
+  en: The hotel is near the station.
+  accept: [Hotel je blízko stanice.]
+  accept_en: [The hotel is by the station., The hotel is next to the station., The hotel is close to the station.]
+  feedback:
+    - when: [stanica, stanicu]
+      say: "Pri (near) takes the locative: pri stanici."
+  tags: [statement, case.locative, place]
+
+- id: sk.s.trav-075
+  text: Múzeum je pri kostole.
+  en: The museum is near the church.
+  accept: [Múzeum je blízko kostola.]
+  accept_en: [The museum is by the church., The museum is next to the church., The museum is close to the church.]
+  feedback:
+    - when: [kostol, kostola, kostolu]
+      say: "Pri (near) takes the locative: pri kostole."
+  tags: [statement, case.locative, place]
+
+- id: sk.s.trav-076
+  text: Choďte k mostu a potom doľava.
+  en: Go to the bridge and then left.
+  context: formal
+  accept_en: [Go to the bridge and then turn left., Go towards the bridge and then left., Go towards the bridge and then turn left.]
+  feedback:
+    - when: [most, moste]
+      say: "K (towards) takes the dative. Masculine nouns for things add -u: k mostu."
+  tags: [verb.imperative, direction, preposition.k, case.dative, formal]
+
+- id: sk.s.trav-077
+  text: Kostol je na námestí.
+  en: The church is on the square.
+  accept_en: [The church is in the square., The church is at the square.]
+  tags: [statement, preposition.na, case.locative, place]
+
+# Tickets
+- id: sk.s.trav-080
+  text: Prosím si lístok do Bratislavy.
+  en: I would like a ticket to Bratislava.
+  accept: ["Lístok do Bratislavy, prosím.", "Prosím si jeden lístok do Bratislavy."]
+  accept_en: ["A ticket to Bratislava, please.", I would like one ticket to Bratislava.]
+  feedback:
+    - when: [Bratislava, Bratislave]
+      say: "Do (to) takes the genitive: do Bratislavy."
+  tags: [statement, politeness, transport, preposition.do, case.genitive]
+
+- id: sk.s.trav-081
+  text: Jeden lístok do Košíc, prosím.
+  en: One ticket to Košice, please.
+  accept: ["Prosím si jeden lístok do Košíc.", "Lístok do Košíc, prosím."]
+  accept_en: ["A ticket to Košice, please."]
+  feedback:
+    - when: [Košice, Košiciach]
+      say: "Do takes the genitive. Košice is plural, and its genitive is Košíc."
+  tags: [politeness, transport, preposition.do, case.genitive, numeral]
+
+- id: sk.s.trav-082
+  text: Prosím si spiatočný lístok.
+  en: I would like a return ticket.
+  accept: ["Spiatočný lístok, prosím."]
+  accept_en: [I would like a round-trip ticket., "A return ticket, please.", I would like a round trip ticket.]
+  tags: [statement, politeness, transport, adjective.agreement]
+
+- id: sk.s.trav-083
+  text: Kedy odchádza vlak?
+  en: When does the train leave?
+  accept: [Kedy vlak odchádza?, Kedy ide vlak?]
+  accept_en: [When does the train depart?, When is the train leaving?, What time does the train leave?]
+  tags: [question, transport, time]
+
+- id: sk.s.trav-084
+  text: Vlak odchádza zajtra ráno.
+  en: The train leaves tomorrow morning.
+  accept: [Vlak ide zajtra ráno., Zajtra ráno odchádza vlak.]
+  accept_en: [The train departs tomorrow morning., The train is leaving tomorrow morning.]
+  tags: [statement, transport, time]
+
+- id: sk.s.trav-085
+  text: Kedy prichádza autobus?
+  en: When does the bus arrive?
+  accept: [Kedy autobus prichádza?, Kedy príde autobus?]
+  accept_en: [When is the bus arriving?, When does the bus come?, What time does the bus arrive?]
+  tags: [question, transport, time]
+
+- id: sk.s.trav-086
+  text: Koľko stojí lístok?
+  en: How much is a ticket?
+  accept: [Koľko stojí jeden lístok?]
+  accept_en: [How much does a ticket cost?, How much is the ticket?, How much does the ticket cost?]
+  tags: [question, transport, price]
+
+- id: sk.s.trav-087
+  text: Lístok stojí osem eur.
+  en: A ticket costs eight euros.
+  accept_en: [The ticket costs eight euros., A ticket is eight euros., The ticket is eight euros., The ticket costs 8 euros.]
+  feedback:
+    - when: [eurá, euro]
+      say: "From five up, the counted noun is in the genitive plural: osem eur."
+  tags: [statement, transport, price, number.agreement]
+
+- id: sk.s.trav-088
+  text: Kde je nástupište tri?
+  en: Where is platform three?
+  accept: [Kde je nástupište číslo tri?, Kde je tretie nástupište?]
+  accept_en: [Where is platform 3?, Where is platform number three?]
+  tags: [question, transport, numeral]

@@ -1,0 +1,378 @@
+# In town
+- id: sk.w.mesto
+  text: mesto
+  en: [town, city]
+  pos: noun
+  gender: n
+  forms: { gen: mesta, loc: meste, dat: mestu }
+  tags: [noun.neut, place]
+
+- id: sk.w.ulica
+  text: ulica
+  en: [street]
+  pos: noun
+  gender: f
+  forms: { acc: ulicu, gen: ulice, loc: ulici }
+  tags: [noun.fem, place]
+
+- id: sk.w.stanica
+  text: stanica
+  en: [station]
+  pos: noun
+  gender: f
+  forms: { acc: stanicu, gen: stanice, loc: stanici }
+  tags: [noun.fem, place, transport]
+
+- id: sk.w.hotel
+  text: hotel
+  en: [hotel]
+  pos: noun
+  gender: m
+  forms: { gen: hotela, loc: hoteli, dat: hotelu }
+  tags: [noun.masc, place]
+
+- id: sk.w.obchod
+  text: obchod
+  en: [shop, store]
+  pos: noun
+  gender: m
+  forms: { gen: obchodu, loc: obchode }
+  tags: [noun.masc, place]
+
+- id: sk.w.banka
+  text: banka
+  en: [bank]
+  pos: noun
+  gender: f
+  forms: { acc: banku, gen: banky, loc: banke }
+  tags: [noun.fem, place]
+
+- id: sk.w.kde
+  text: kde
+  en: [where]
+  pos: adverb
+  tags: [question]
+
+- id: sk.w.v
+  text: v
+  en: [in, at]
+  pos: preposition
+  forms: { before_cluster: vo }
+  tags: [preposition.v]
+  note: Followed by the locative when it says where something is. Becomes vo before v, f and some clusters.
+
+- id: sk.w.byvam
+  text: bývam
+  en: [I live]
+  pos: verb
+  forms: { 3sg: býva, 1pl: bývame }
+  tags: [verb.present]
+
+- id: sk.w.byvas
+  text: bývaš
+  en: [you live]
+  pos: verb
+  tags: [verb.present, informal]
+
+- id: sk.w.bratislava
+  text: Bratislava
+  en: [Bratislava]
+  pos: noun
+  gender: f
+  forms: { gen: Bratislavy, loc: Bratislave }
+  tags: [noun.fem, place]
+  note: The capital of Slovakia.
+
+- id: sk.w.kosice
+  text: Košice
+  en: [Košice]
+  pos: noun
+  gender: f
+  forms: { gen: Košíc, loc: Košiciach }
+  tags: [noun.fem, place]
+  note: A plural name, so its endings are plural too.
+
+- id: sk.w.dom
+  text: dom
+  en: [house]
+  pos: noun
+  gender: m
+  forms: { gen: domu, loc: dome }
+  tags: [noun.masc, place]
+
+- id: sk.w.byt
+  text: byt
+  en: [flat, apartment]
+  pos: noun
+  gender: m
+  forms: { gen: bytu, loc: byte }
+  tags: [noun.masc, place]
+
+# On and at
+- id: sk.w.namestie
+  text: námestie
+  en: [square]
+  pos: noun
+  gender: n
+  forms: { loc: námestí }
+  tags: [noun.neut, place]
+
+- id: sk.w.posta
+  text: pošta
+  en: [post office]
+  pos: noun
+  gender: f
+  forms: { acc: poštu, gen: pošty, loc: pošte }
+  tags: [noun.fem, place]
+
+- id: sk.w.skola
+  text: škola
+  en: [school]
+  pos: noun
+  gender: f
+  forms: { acc: školu, gen: školy, loc: škole }
+  tags: [noun.fem, place]
+
+- id: sk.w.praca
+  text: práca
+  en: [work, job]
+  pos: noun
+  gender: f
+  forms: { acc: prácu, gen: práce, loc: práci }
+  tags: [noun.fem, place]
+
+# Where are you going?
+- id: sk.w.idem
+  text: idem
+  en: [I go, I am going]
+  pos: verb
+  forms: { neg: nejdem, 3sg: ide }
+  tags: [verb.present, verb.ist]
+
+- id: sk.w.ides
+  text: ideš
+  en: [you go, you are going]
+  pos: verb
+  tags: [verb.present, verb.ist, informal]
+
+- id: sk.w.ideme
+  text: ideme
+  en: [we go, we are going]
+  pos: verb
+  tags: [verb.present, verb.ist]
+
+- id: sk.w.do
+  text: do
+  en: [to, into]
+  pos: preposition
+  tags: [preposition.do]
+  note: Followed by the genitive.
+
+- id: sk.w.kam
+  text: kam
+  en: [where to]
+  pos: adverb
+  tags: [question]
+  note: Kde asks where something is; kam asks where someone is going.
+
+- id: sk.w.domov
+  text: domov
+  en: [home, homewards]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.vlak
+  text: vlak
+  en: [train]
+  pos: noun
+  gender: m
+  forms: { instr: vlakom, gen: vlaku }
+  tags: [noun.masc, transport]
+
+- id: sk.w.autobus
+  text: autobus
+  en: [bus]
+  pos: noun
+  gender: m
+  forms: { instr: autobusom, gen: autobusu }
+  tags: [noun.masc, transport]
+
+- id: sk.w.auto
+  text: auto
+  en: [car]
+  pos: noun
+  gender: n
+  forms: { instr: autom, gen: auta }
+  tags: [noun.neut, transport]
+
+- id: sk.w.elektricka
+  text: električka
+  en: [tram]
+  pos: noun
+  gender: f
+  forms: { instr: električkou, acc: električku }
+  tags: [noun.fem, transport]
+
+- id: sk.w.pesi
+  text: peši
+  en: [on foot]
+  pos: adverb
+  tags: [adverb, transport]
+
+- id: sk.w.letisko
+  text: letisko
+  en: [airport]
+  pos: noun
+  gender: n
+  forms: { gen: letiska, loc: letisku }
+  tags: [noun.neut, place, transport]
+
+- id: sk.w.taxik
+  text: taxík
+  en: [taxi]
+  pos: noun
+  gender: m
+  forms: { instr: taxíkom }
+  tags: [noun.masc, transport]
+
+# Directions
+- id: sk.w.rovno
+  text: rovno
+  en: [straight, straight ahead]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.doprava
+  text: doprava
+  en: [right, to the right]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.dolava
+  text: doľava
+  en: [left, to the left]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.daleko
+  text: ďaleko
+  en: [far, far away]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.blizko
+  text: blízko
+  en: [near, close]
+  pos: adverb
+  tags: [adverb, direction]
+
+- id: sk.w.k
+  text: k
+  en: [to, towards]
+  pos: preposition
+  forms: { before_cluster: ku }
+  tags: [preposition.k]
+  note: Followed by the dative. Becomes ku before k and g.
+
+- id: sk.w.chodte
+  text: choďte
+  en: [go (formal)]
+  pos: verb
+  tags: [verb.imperative, verb.ist, formal]
+  note: The polite command. To a friend, say choď.
+
+- id: sk.w.hladam
+  text: hľadám
+  en: [I am looking for]
+  pos: verb
+  tags: [verb.present]
+  note: What you look for is in the accusative.
+
+- id: sk.w.viete
+  text: viete
+  en: [you know (formal)]
+  pos: verb
+  tags: [verb.present, formal]
+
+- id: sk.w.potom
+  text: potom
+  en: [then, afterwards]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.pri
+  text: pri
+  en: [near, by, next to]
+  pos: preposition
+  tags: [case.locative]
+  note: Followed by the locative.
+
+- id: sk.w.most
+  text: most
+  en: [bridge]
+  pos: noun
+  gender: m
+  forms: { loc: moste, dat: mostu }
+  tags: [noun.masc, place]
+
+- id: sk.w.kostol
+  text: kostol
+  en: [church]
+  pos: noun
+  gender: m
+  forms: { loc: kostole, dat: kostolu, gen: kostola }
+  tags: [noun.masc, place]
+
+- id: sk.w.muzeum
+  text: múzeum
+  en: [museum]
+  pos: noun
+  gender: n
+  forms: { loc: múzeu, gen: múzea }
+  tags: [noun.neut, place]
+
+# Tickets
+- id: sk.w.listok
+  text: lístok
+  en: [ticket]
+  pos: noun
+  gender: m
+  tags: [noun.masc, transport]
+
+- id: sk.w.spiatocny
+  text: spiatočný
+  en: [return, round-trip]
+  pos: adjective
+  forms: { f: spiatočná, n: spiatočné }
+  tags: [adjective.agreement, transport]
+
+- id: sk.w.kedy
+  text: kedy
+  en: [when]
+  pos: adverb
+  tags: [question, time]
+
+- id: sk.w.odchadza
+  text: odchádza
+  en: [leaves, departs]
+  pos: verb
+  tags: [verb.present, transport]
+
+- id: sk.w.prichadza
+  text: prichádza
+  en: [arrives, comes]
+  pos: verb
+  tags: [verb.present, transport]
+
+- id: sk.w.nastupiste
+  text: nástupište
+  en: [platform]
+  pos: noun
+  gender: n
+  tags: [noun.neut, transport]
+
+- id: sk.w.zajtra
+  text: zajtra
+  en: [tomorrow]
+  pos: adverb
+  tags: [adverb, time]

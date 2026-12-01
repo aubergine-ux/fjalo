@@ -1,0 +1,133 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.town
+    title: In town
+    icon: home
+    tip: sk.g.locative
+    lessons:
+      - id: sk.l.town-1
+        words: [sk.w.mesto, sk.w.ulica, sk.w.stanica, sk.w.hotel, sk.w.obchod, sk.w.banka, sk.w.kde]
+        sentences: [sk.s.trav-001, sk.s.trav-002, sk.s.trav-003, sk.s.trav-004, sk.s.trav-005, sk.s.trav-006, sk.s.trav-007, sk.s.trav-008]
+      - id: sk.l.town-2
+        words: [sk.w.v, sk.w.byvam, sk.w.byvas, sk.w.bratislava, sk.w.kosice, sk.w.dom, sk.w.byt]
+        sentences: [sk.s.trav-010, sk.s.trav-011, sk.s.trav-012, sk.s.trav-013, sk.s.trav-014, sk.s.trav-015, sk.s.trav-016, sk.s.trav-017, sk.s.trav-018, sk.s.trav-019]
+        exercises:
+          - type: choose_ending
+            item: sk.s.trav-013
+            blank: meste
+            options: [mesto, mesta]
+            tag: case.locative
+            explain: "V (in) takes the locative when it says where something is. Most nouns end in -e: v meste."
+          - type: choose_ending
+            item: sk.s.trav-015
+            blank: banke
+            options: [banka, banku]
+            tag: case.locative
+            explain: "V (in) takes the locative. Feminine -a becomes -e: v banke."
+
+  - id: sk.sk.on-at
+    title: At work, at the station
+    icon: briefcase
+    tip: sk.g.soft
+    lessons:
+      - id: sk.l.at-1
+        words: [sk.w.namestie, sk.w.posta, sk.w.skola, sk.w.praca]
+        sentences: [sk.s.trav-020, sk.s.trav-021, sk.s.trav-022, sk.s.trav-023, sk.s.trav-024, sk.s.trav-025, sk.s.trav-026, sk.s.trav-027]
+        exercises:
+          - type: choose_ending
+            item: sk.s.trav-014
+            blank: hoteli
+            options: [hotel, hotela]
+            tag: case.locative
+            explain: "V takes the locative. A few masculine nouns, hotel among them, take -i instead of -e: v hoteli."
+          - type: choose_ending
+            item: sk.s.trav-020
+            blank: stanici
+            options: [stanica, stanicu]
+            tag: case.locative
+            explain: "After a soft consonant such as c, the locative ends in -i instead of -e: na stanici."
+          - type: choose_ending
+            item: sk.s.trav-024
+            blank: práci
+            options: [práca, práce]
+            tag: case.locative
+            explain: "After a soft consonant such as c, the locative ends in -i instead of -e: v práci."
+          - type: fill_blank
+            item: sk.s.trav-022
+            blank: na
+            options: [v, z]
+            tag: preposition.na
+            explain: "Some places take na instead of v: na pošte, na stanici, na námestí, na letisku."
+
+  - id: sk.sk.going
+    title: Where are you going?
+    icon: bus
+    tip: sk.g.do-genitive
+    lessons:
+      - id: sk.l.going-1
+        words: [sk.w.idem, sk.w.ides, sk.w.ideme, sk.w.do, sk.w.kam, sk.w.domov]
+        sentences: [sk.s.trav-030, sk.s.trav-031, sk.s.trav-032, sk.s.trav-033, sk.s.trav-034, sk.s.trav-035, sk.s.trav-036, sk.s.trav-037, sk.s.trav-038]
+      - id: sk.l.going-2
+        words: [sk.w.vlak, sk.w.autobus, sk.w.auto, sk.w.elektricka, sk.w.pesi, sk.w.letisko, sk.w.taxik]
+        sentences: [sk.s.trav-040, sk.s.trav-041, sk.s.trav-042, sk.s.trav-043, sk.s.trav-044, sk.s.trav-045, sk.s.trav-046, sk.s.trav-047]
+      - id: sk.l.going-3
+        sentences: [sk.s.trav-050, sk.s.trav-051, sk.s.trav-052, sk.s.trav-053, sk.s.trav-054, sk.s.trav-055]
+        exercises:
+          - type: choose_ending
+            item: sk.s.trav-032
+            blank: školy
+            options: [škola, škole]
+            tag: case.genitive
+            explain: "Do (to, into) takes the genitive. Feminine -a becomes -y: do školy."
+          - type: choose_ending
+            item: sk.s.trav-031
+            blank: mesta
+            options: [mesto, meste]
+            tag: case.genitive
+            explain: "Do (to, into) takes the genitive. Neuter -o becomes -a: do mesta."
+          - type: choose_ending
+            item: sk.s.trav-040
+            blank: vlakom
+            options: [vlak, vlaku]
+            tag: case.instrumental
+            explain: "The means of transport is in the instrumental, with no preposition: vlakom."
+          - type: choose_ending
+            item: sk.s.trav-051
+            blank: stanicu
+            options: [stanica, stanici]
+            tag: case.accusative
+            explain: "With movement, na takes the accusative: idem na stanicu. Without movement it takes the locative: som na stanici."
+
+  - id: sk.sk.directions
+    title: Directions
+    icon: map
+    tip: sk.g.dative
+    lessons:
+      - id: sk.l.directions-1
+        words: [sk.w.rovno, sk.w.doprava, sk.w.dolava, sk.w.daleko, sk.w.blizko, sk.w.k, sk.w.chodte]
+        sentences: [sk.s.trav-060, sk.s.trav-061, sk.s.trav-062, sk.s.trav-063, sk.s.trav-064, sk.s.trav-065, sk.s.trav-066, sk.s.trav-067, sk.s.trav-068]
+      - id: sk.l.directions-2
+        words: [sk.w.hladam, sk.w.viete, sk.w.potom, sk.w.pri, sk.w.most, sk.w.kostol, sk.w.muzeum]
+        sentences: [sk.s.trav-070, sk.s.trav-071, sk.s.trav-072, sk.s.trav-073, sk.s.trav-074, sk.s.trav-075, sk.s.trav-076, sk.s.trav-077]
+        exercises:
+          - type: choose_ending
+            item: sk.s.trav-067
+            blank: stanici
+            options: [stanica, stanicu]
+            tag: case.dative
+            explain: "K (towards) takes the dative. For stanica it ends in -i: k stanici."
+          - type: choose_ending
+            item: sk.s.trav-068
+            blank: hotelu
+            options: [hotel, hotela]
+            tag: case.dative
+            explain: "K (towards) takes the dative. Masculine nouns for things add -u: k hotelu."
+
+  - id: sk.sk.tickets
+    title: Tickets
+    icon: travel
+    lessons:
+      - id: sk.l.tickets-1
+        words: [sk.w.listok, sk.w.spiatocny, sk.w.kedy, sk.w.odchadza, sk.w.prichadza, sk.w.nastupiste, sk.w.zajtra]
+        sentences: [sk.s.trav-080, sk.s.trav-081, sk.s.trav-082, sk.s.trav-083, sk.s.trav-084, sk.s.trav-085, sk.s.trav-086, sk.s.trav-087, sk.s.trav-088]

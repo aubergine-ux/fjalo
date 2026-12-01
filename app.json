@@ -76,6 +76,25 @@
           "color": "#6C3BAA"
         }
       ],
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "Streak",
+              "label": "Fjalo streak",
+              "description": "Your streak and today's goal",
+              "minWidth": "180dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 3,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000,
+              "previewImage": "./assets/images/widget-preview.png"
+            }
+          ]
+        }
+      ],
       "./plugins/withFjaloAndroid"
     ]
   }

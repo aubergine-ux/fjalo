@@ -377,5 +377,11 @@
     "export_other": "Export {{count}} recordings",
     "exported_one": "Exported {{count}} recording.",
     "exported_other": "Exported {{count}} recordings."
+  },
+  "widget": {
+    "streak_one": "day streak",
+    "streak_other": "day streak",
+    "goal": "Today",
+    "done": "Daily goal reached"
   }
 }

@@ -204,18 +204,54 @@
     "ghegReviewed": "Të {{total}} format gege i ka kontrolluar një folës amtar."
   },
   "achievements": {
-    "first_lesson": { "title": "Hapat e parë", "body": "Mbaro mësimin e parë." },
-    "ten_lessons": { "title": "Në këmbë të veta", "body": "Mbaro 10 mësime." },
-    "fifty_lessons": { "title": "Hap i sigurt", "body": "Mbaro 50 mësime." },
-    "streak_3": { "title": "Tri radhazi", "body": "Mbaj një seri 3-ditore." },
-    "streak_7": { "title": "Një javë e plotë", "body": "Mbaj një seri 7-ditore." },
-    "streak_30": { "title": "Zakon malësori", "body": "Mbaj një seri 30-ditore." },
-    "words_50": { "title": "Pesëdhjetë fjalë", "body": "Mëso 50 fjalë." },
-    "words_200": { "title": "Mbledhës fjalësh", "body": "Mëso 200 fjalë." },
-    "perfect_5": { "title": "Ngjitje e pastër", "body": "Mbaro 5 mësime pa asnjë gabim." },
-    "first_unit": { "title": "Maja e parë", "body": "Kalo testin e parë të kontrollit." },
-    "xp_1000": { "title": "Katër shifra", "body": "Fito 1000 XP." },
-    "both_courses": { "title": "Dy lugina", "body": "Fillo të dy kurset." }
+    "first_lesson": {
+      "title": "Hapat e parë",
+      "body": "Mbaro mësimin e parë."
+    },
+    "ten_lessons": {
+      "title": "Në këmbë të veta",
+      "body": "Mbaro 10 mësime."
+    },
+    "fifty_lessons": {
+      "title": "Hap i sigurt",
+      "body": "Mbaro 50 mësime."
+    },
+    "streak_3": {
+      "title": "Tri radhazi",
+      "body": "Mbaj një seri 3-ditore."
+    },
+    "streak_7": {
+      "title": "Një javë e plotë",
+      "body": "Mbaj një seri 7-ditore."
+    },
+    "streak_30": {
+      "title": "Zakon malësori",
+      "body": "Mbaj një seri 30-ditore."
+    },
+    "words_50": {
+      "title": "Pesëdhjetë fjalë",
+      "body": "Mëso 50 fjalë."
+    },
+    "words_200": {
+      "title": "Mbledhës fjalësh",
+      "body": "Mëso 200 fjalë."
+    },
+    "perfect_5": {
+      "title": "Ngjitje e pastër",
+      "body": "Mbaro 5 mësime pa asnjë gabim."
+    },
+    "first_unit": {
+      "title": "Maja e parë",
+      "body": "Kalo testin e parë të kontrollit."
+    },
+    "xp_1000": {
+      "title": "Katër shifra",
+      "body": "Fito 1000 XP."
+    },
+    "both_courses": {
+      "title": "Dy lugina",
+      "body": "Fillo të dy kurset."
+    }
   },
   "reference": {
     "title": "Përmbledhje gramatikore",
@@ -235,9 +271,18 @@
     "betaNote": "Kursi i gegërishtes ndjek të folmen e Kosovës (zona e Prishtinës). Ende nuk e ka kontrolluar një folës amtar i gegërishtes dhe elementet gege nuk kanë zë derisa t'i regjistrojë dikush.",
     "sample": "Dëgjo një shembull",
     "choose": "Zgjidh",
-    "short": { "standard": "Standarde", "gheg": "Gegërisht" },
-    "otherForm": { "standard": "Në gegërisht", "gheg": "Në shqipen standarde" },
-    "youUsed": { "standard": "Përdore formën gege", "gheg": "Përdore formën standarde. Në gegërisht" }
+    "short": {
+      "standard": "Standarde",
+      "gheg": "Gegërisht"
+    },
+    "otherForm": {
+      "standard": "Në gegërisht",
+      "gheg": "Në shqipen standarde"
+    },
+    "youUsed": {
+      "standard": "Përdore formën gege",
+      "gheg": "Përdore formën standarde. Në gegërisht"
+    }
   },
   "settings": {
     "title": "Cilësimet",
@@ -262,7 +307,11 @@
     "reminderDenied": "Njoftimet për Fjalo janë të fikura te cilësimet e sistemit.",
     "typing": "Shkrimi",
     "diacritics": "Shkurtore tastiere për shkronjat e veçanta",
-    "diacriticsMode": { "suffix": "Shkronja së pari", "deadkey": "Shenja së pari", "off": "Fikur" },
+    "diacriticsMode": {
+      "suffix": "Shkronja së pari",
+      "deadkey": "Shenja së pari",
+      "off": "Fikur"
+    },
     "diacriticsHint": {
       "suffix": "Shkruaj shkronjën, pastaj shenjën: e: jep ë, c, jep ç, a' jep á, c^ jep č.",
       "deadkey": "Shkruaj shenjën, pastaj shkronjën: :e jep ë, ,c jep ç, 'a jep á, ^c jep č.",
@@ -295,7 +344,8 @@
     "about": "Rreth aplikacionit",
     "privacy": "Fjalo punon plotësisht pa internet. Nuk ka llogari, analitikë apo reklama, dhe të dhënat e tua nuk dalin kurrë nga kjo pajisje.",
     "contentStatus": "Përmbajtja e kurseve shënohet si draft derisa ta kontrollojë një folës amtar.",
-    "version": "Fjalo {{version}}"
+    "version": "Fjalo {{version}}",
+    "reminderHintWeb": "Shfletuesi e shfaq kujtesën kur Fjalo është i hapur në një skedë ose i instaluar si aplikacion. Asgjë nuk dërgohet askund."
   },
   "reminder": {
     "channel": "Kujtesë ditore",
@@ -314,7 +364,11 @@
     "title": "Mënyra e regjistrimit",
     "intro": "Për folës amtarë. Lexoje çdo element me zë në një dhomë të qetë, me ritëm të natyrshëm. Regjistrimet ruhen në këtë pajisje me emrat që pret kursi.",
     "mobileOnly": "Mënyra e regjistrimit gjendet në aplikacionet për Android dhe iOS.",
-    "filter": { "todo": "Të paregjistruara", "all": "Të gjitha", "gheg": "Gegërisht" },
+    "filter": {
+      "todo": "Të paregjistruara",
+      "all": "Të gjitha",
+      "gheg": "Gegërisht"
+    },
     "saved": "U regjistrua",
     "record": "Prek për të regjistruar",
     "again": "Prek për të regjistruar përsëri",

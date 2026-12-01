@@ -344,7 +344,8 @@
     "about": "About",
     "privacy": "Fjalo works fully offline. It has no accounts, no analytics and no ads, and your data never leaves this device.",
     "contentStatus": "Course content is marked as draft until a native speaker has reviewed it.",
-    "version": "Fjalo {{version}}"
+    "version": "Fjalo {{version}}",
+    "reminderHintWeb": "Your browser shows the reminder while Fjalo is open in a tab or installed as an app. Nothing is sent anywhere."
   },
   "reminder": {
     "channel": "Daily reminder",

@@ -216,18 +216,54 @@
     "ghegReviewed": "Všetkých {{total}} gegských tvarov skontroloval rodený hovoriaci."
   },
   "achievements": {
-    "first_lesson": { "title": "Prvé kroky", "body": "Dokončite prvú lekciu." },
-    "ten_lessons": { "title": "Na pevnej zemi", "body": "Dokončite 10 lekcií." },
-    "fifty_lessons": { "title": "Istý krok", "body": "Dokončite 50 lekcií." },
-    "streak_3": { "title": "Tri v rade", "body": "Udržte sériu 3 dni." },
-    "streak_7": { "title": "Celý týždeň", "body": "Udržte sériu 7 dní." },
-    "streak_30": { "title": "Horský zvyk", "body": "Udržte sériu 30 dní." },
-    "words_50": { "title": "Päťdesiat slov", "body": "Naučte sa 50 slov." },
-    "words_200": { "title": "Zberateľ slov", "body": "Naučte sa 200 slov." },
-    "perfect_5": { "title": "Čistý výstup", "body": "Dokončite 5 lekcií bez chyby." },
-    "first_unit": { "title": "Prvý vrchol", "body": "Zvládnite prvý kontrolný test." },
-    "xp_1000": { "title": "Štyri cifry", "body": "Získajte 1000 XP." },
-    "both_courses": { "title": "Dve doliny", "body": "Začnite oba kurzy." }
+    "first_lesson": {
+      "title": "Prvé kroky",
+      "body": "Dokončite prvú lekciu."
+    },
+    "ten_lessons": {
+      "title": "Na pevnej zemi",
+      "body": "Dokončite 10 lekcií."
+    },
+    "fifty_lessons": {
+      "title": "Istý krok",
+      "body": "Dokončite 50 lekcií."
+    },
+    "streak_3": {
+      "title": "Tri v rade",
+      "body": "Udržte sériu 3 dni."
+    },
+    "streak_7": {
+      "title": "Celý týždeň",
+      "body": "Udržte sériu 7 dní."
+    },
+    "streak_30": {
+      "title": "Horský zvyk",
+      "body": "Udržte sériu 30 dní."
+    },
+    "words_50": {
+      "title": "Päťdesiat slov",
+      "body": "Naučte sa 50 slov."
+    },
+    "words_200": {
+      "title": "Zberateľ slov",
+      "body": "Naučte sa 200 slov."
+    },
+    "perfect_5": {
+      "title": "Čistý výstup",
+      "body": "Dokončite 5 lekcií bez chyby."
+    },
+    "first_unit": {
+      "title": "Prvý vrchol",
+      "body": "Zvládnite prvý kontrolný test."
+    },
+    "xp_1000": {
+      "title": "Štyri cifry",
+      "body": "Získajte 1000 XP."
+    },
+    "both_courses": {
+      "title": "Dve doliny",
+      "body": "Začnite oba kurzy."
+    }
   },
   "reference": {
     "title": "Gramatický prehľad",
@@ -247,9 +283,18 @@
     "betaNote": "Gegský kurz vychádza z reči Kosova (okolie Prištiny). Zatiaľ ho neskontroloval rodený hovoriaci gegčiny a gegské položky nemajú zvuk, kým ich niekto nenahrá.",
     "sample": "Vypočujte si ukážku",
     "choose": "Vybrať",
-    "short": { "standard": "Spisovná", "gheg": "Gegčina" },
-    "otherForm": { "standard": "Po gegsky", "gheg": "V spisovnej albánčine" },
-    "youUsed": { "standard": "Použili ste gegský tvar", "gheg": "Použili ste spisovný tvar. Po gegsky" }
+    "short": {
+      "standard": "Spisovná",
+      "gheg": "Gegčina"
+    },
+    "otherForm": {
+      "standard": "Po gegsky",
+      "gheg": "V spisovnej albánčine"
+    },
+    "youUsed": {
+      "standard": "Použili ste gegský tvar",
+      "gheg": "Použili ste spisovný tvar. Po gegsky"
+    }
   },
   "settings": {
     "title": "Nastavenia",
@@ -274,7 +319,11 @@
     "reminderDenied": "Oznámenia pre Fjalo sú vypnuté v nastaveniach systému.",
     "typing": "Písanie",
     "diacritics": "Klávesové skratky pre špeciálne písmená",
-    "diacriticsMode": { "suffix": "Najprv písmeno", "deadkey": "Najprv znamienko", "off": "Vypnuté" },
+    "diacriticsMode": {
+      "suffix": "Najprv písmeno",
+      "deadkey": "Najprv znamienko",
+      "off": "Vypnuté"
+    },
     "diacriticsHint": {
       "suffix": "Napíšte písmeno a potom znamienko: e: dá ë, c, dá ç, a' dá á, c^ dá č.",
       "deadkey": "Napíšte znamienko a potom písmeno: :e dá ë, ,c dá ç, 'a dá á, ^c dá č.",
@@ -307,7 +356,8 @@
     "about": "O aplikácii",
     "privacy": "Fjalo funguje úplne offline. Nemá účty, analytiku ani reklamy a vaše údaje nikdy neopustia toto zariadenie.",
     "contentStatus": "Obsah kurzov je označený ako koncept, kým ho neskontroluje rodený hovoriaci.",
-    "version": "Fjalo {{version}}"
+    "version": "Fjalo {{version}}",
+    "reminderHintWeb": "Prehliadač zobrazí pripomienku, keď je Fjalo otvorené na karte alebo nainštalované ako aplikácia. Nič sa nikam neposiela."
   },
   "reminder": {
     "channel": "Denná pripomienka",
@@ -326,7 +376,11 @@
     "title": "Režim nahrávania",
     "intro": "Pre rodených hovoriacich. Každú položku prečítajte nahlas v tichej miestnosti, prirodzeným tempom. Nahrávky sa ukladajú do tohto zariadenia pod názvami, aké kurz očakáva.",
     "mobileOnly": "Režim nahrávania je dostupný v aplikáciách pre Android a iOS.",
-    "filter": { "todo": "Nenahrané", "all": "Všetko", "gheg": "Gegčina" },
+    "filter": {
+      "todo": "Nenahrané",
+      "all": "Všetko",
+      "gheg": "Gegčina"
+    },
     "saved": "Nahrané",
     "record": "Ťuknutím nahrávajte",
     "again": "Ťuknutím nahrajte znova",

@@ -151,7 +151,7 @@ export default function SettingsScreen() {
         <ToggleRow
           testID="settings-reminder"
           label={t('settings.dailyReminder')}
-          hint={t('settings.reminderHint')}
+          hint={t(Platform.OS === 'web' ? 'settings.reminderHintWeb' : 'settings.reminderHint')}
           value={settings.reminderEnabled}
           onChange={(v) => setReminder({ reminderEnabled: v })}
         />

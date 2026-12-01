@@ -13,9 +13,12 @@ Fjalo does not collect, send or share any data.
 | --- | --- | --- |
 | Microphone | Speaking exercises and the recording mode for native speakers | Only after you start one |
 | Speech recognition | Checking speaking exercises | Only on-device recognition is used; if your phone cannot recognize the language offline, speaking exercises are hidden |
+| Camera | Scanning progress transfer QR codes | Only while the scanner is open. Images are read on the device and not stored |
 | Notifications | The daily reminder | Only if you turn reminders on. Reminders are scheduled on the device itself |
 
 Recordings made in recording mode are saved on the device and leave it only when you export them.
+
+The Android release build does not include the internet permission, so the system itself prevents the app from opening network connections.
 
 ## The web version
 

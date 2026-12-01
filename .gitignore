@@ -59,3 +59,7 @@ Thumbs.db
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+
+# test output
+test-results/
+playwright-report/

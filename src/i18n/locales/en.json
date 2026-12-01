@@ -383,5 +383,21 @@
     "streak_other": "day streak",
     "goal": "Today",
     "done": "Daily goal reached"
+  },
+  "transfer": {
+    "intro": "Move your progress between this device and another one, for example from the browser to your phone. The codes go straight from screen to camera.",
+    "send": "Show codes on this device",
+    "receive": "Scan codes with this device",
+    "note": "Receiving replaces the progress on the receiving device. Nothing is uploaded anywhere.",
+    "sendOne": "On the other device, open Settings, Transfer with QR codes, and scan this code.",
+    "sendMany": "On the other device, open Settings, Transfer with QR codes, and hold it up to the screen. It will read all {{count}} codes by itself.",
+    "codeLabel": "Code {{n}} of {{total}}",
+    "pause": "Pause",
+    "resume": "Resume",
+    "receiveHelp": "Point the camera at the codes on the other device and hold still until all of them are read.",
+    "scanned": "{{received}} of {{total}} codes read",
+    "failed": "That did not work. Start again from the first code.",
+    "cameraNeeded": "Fjalo needs the camera to read the codes. The picture never leaves this device.",
+    "allowCamera": "Allow camera"
   }
 }

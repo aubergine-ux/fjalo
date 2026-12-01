@@ -95,6 +95,13 @@
           ]
         }
       ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Fjalo uses the camera to scan progress transfer codes. Images never leave your device.",
+          "recordAudioAndroid": false
+        }
+      ],
       "./plugins/withFjaloAndroid"
     ]
   }

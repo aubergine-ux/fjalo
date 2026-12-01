@@ -11,7 +11,7 @@ import {
   type StreakState,
 } from '../engine/progress';
 import { gradeFor, newCard, reviewCard, type CardState } from '../engine/srs';
-import { parseBackup, toBackup, type Backup, type LessonRow, type ReviewLogRow, type StorageDriver } from '../storage/types';
+import { parseBackup, toBackup, type Backup, type LessonRow, type ReviewLogRow, type Snapshot, type StorageDriver } from '../storage/types';
 
 export type DiacriticInput = 'off' | 'suffix' | 'deadkey';
 
@@ -272,6 +272,17 @@ export class Store {
 
   async exportBackup(now = new Date()): Promise<Backup> {
     return toBackup(await this.driver.load(), now);
+  }
+
+  /** Everything needed to move progress to another device. */
+  async exportSnapshot(): Promise<Snapshot> {
+    return this.driver.load();
+  }
+
+  /** Replaces all progress with a snapshot received from another device. */
+  async importSnapshot(snapshot: Snapshot, now = new Date()): Promise<void> {
+    await this.driver.replaceAll(snapshot);
+    await this.reload(now);
   }
 
   /** Replaces all progress with the contents of a backup file. Throws if the file is not a valid backup. */

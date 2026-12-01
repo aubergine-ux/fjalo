@@ -108,7 +108,7 @@ export async function solveSession(page: Page, bundle: Bundle, options: SolveOpt
       let rightIndex = 0;
       for (let i = 0; i < count; i++) {
         const label = (await options.nth(i).getAttribute('aria-label')) ?? '';
-        if (label === right) rightIndex = i;
+        if (kind === 'fill_blank' ? label === right : label === english || label === item.text) rightIndex = i;
       }
       if (!failed) {
         failed = true;

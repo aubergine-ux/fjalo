@@ -32,7 +32,7 @@ export function instructionKey(exercise: Resolved): string {
     case 'translate':
       return exercise.promptIsTarget ? 'exercise.translateToEnglish' : `exercise.translateTo.${exercise.answer.lang}`;
     case 'choice':
-      return 'exercise.choose';
+      return exercise.promptIsTarget ? 'exercise.choose' : 'exercise.chooseTarget';
     case 'match':
       return 'exercise.match';
     case 'listen_type':

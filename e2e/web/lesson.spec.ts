@@ -20,6 +20,7 @@ for (const course of COURSES) {
 
       await expect(page.getByTestId('complete-screen')).toContainText('XP');
       await page.getByTestId('complete-continue').click();
+      await expect(page).toHaveURL(/\/$/);
       await expect(page.getByTestId('streak-count')).toHaveAttribute('aria-label', '1 day streak');
 
       // Progress survives a reload.

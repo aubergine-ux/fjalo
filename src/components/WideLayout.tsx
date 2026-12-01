@@ -35,7 +35,7 @@ export function SideNav({ state, descriptors, navigateToTab, icons }: NavProps) 
         return (
           <Pressable
             key={route.key}
-            testID={`nav-${route.name}`}
+            testID={`tab-${route.name === 'index' ? 'learn' : route.name}`}
             accessibilityRole="tab"
             accessibilityState={{ selected: active }}
             accessibilityLabel={title}

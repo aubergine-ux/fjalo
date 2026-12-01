@@ -1,0 +1,523 @@
+# Family
+- id: sq.s.fam-001
+  text: "Kam një vëlla."
+  en: "I have a brother."
+  accept: ["Unë kam një vëlla."]
+  accept_en: ["I have one brother.", "I have got a brother."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-002
+  text: "Kam një motër."
+  en: "I have a sister."
+  accept: ["Unë kam një motër."]
+  accept_en: ["I have one sister.", "I have got a sister."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-003
+  text: "Ana ka një vëlla."
+  en: "Ana has a brother."
+  accept_en: ["Ana has one brother.", "Ana has got a brother."]
+  feedback:
+    - when: ["kam"]
+      say: "Kam is \"I have\". For Ana, use ka."
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-004
+  text: "Ben ka dy motra."
+  en: "Ben has two sisters."
+  accept_en: ["Ben has got two sisters."]
+  feedback:
+    - when: ["motër"]
+      say: "After a number above one the noun is plural: motra."
+  tags: [statement, verb.kam, noun.plural, family]
+
+- id: sq.s.fam-005
+  text: "Kam një vëlla dhe një motër."
+  en: "I have a brother and a sister."
+  accept: ["Unë kam një vëlla dhe një motër."]
+  accept_en: ["I have one brother and one sister."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-006
+  text: "Nuk kam vëlla."
+  en: "I do not have a brother."
+  accept: ["Unë nuk kam vëlla.", "S'kam vëlla.", "Nuk kam një vëlla."]
+  accept_en: ["I have no brother.", "I do not have any brothers.", "I have no brothers."]
+  tags: [statement, negation, verb.kam, family]
+
+- id: sq.s.fam-007
+  text: "Ke një motër?"
+  en: "Do you have a sister?"
+  context: informal
+  accept: ["A ke një motër?", "Ke motër?", "Ti ke një motër?"]
+  accept_en: ["Have you got a sister?"]
+  tags: [question, verb.kam, family, informal]
+
+- id: sq.s.fam-008
+  text: "Nëna është mësuese."
+  en: "Mother is a teacher."
+  accept_en: ["My mother is a teacher.", "The mother is a teacher.", "Mum is a teacher.", "Mom is a teacher."]
+  tags: [statement, verb.jam, family, definite.nominative]
+
+- id: sq.s.fam-009
+  text: "Babai është nga Shqipëria."
+  en: "Father is from Albania."
+  accept_en: ["My father is from Albania.", "The father is from Albania.", "Dad is from Albania."]
+  tags: [statement, verb.jam, family, definite.nominative]
+
+- id: sq.s.fam-010
+  text: "Ne kemi dy fëmijë."
+  en: "We have two children."
+  accept: ["Kemi dy fëmijë."]
+  accept_en: ["We have two kids.", "We have got two children."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-011
+  text: "Kemi një djalë dhe një vajzë."
+  en: "We have a son and a daughter."
+  accept: ["Ne kemi një djalë dhe një vajzë."]
+  accept_en: ["We have a boy and a girl.", "We have one son and one daughter."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-012
+  text: "Ana ka një gjysh dhe një gjyshe."
+  en: "Ana has a grandfather and a grandmother."
+  accept_en: ["Ana has a grandpa and a grandma."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-013
+  text: "Ajo ka tre fëmijë."
+  en: "She has three children."
+  accept_en: ["She has three kids.", "She has got three children."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-014
+  text: "Ai ka një vajzë."
+  en: "He has a daughter."
+  accept_en: ["He has a girl.", "He has one daughter."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-015
+  text: "Kam një djalë."
+  en: "I have a son."
+  accept: ["Unë kam një djalë."]
+  accept_en: ["I have a boy.", "I have one son."]
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-016
+  text: "Vajza është pesë vjeçe."
+  en: "The girl is five years old."
+  accept_en: ["The daughter is five years old.", "The girl is five.", "The girl is 5 years old."]
+  feedback:
+    - when: ["vjeç"]
+      say: "Vajzë is feminine, so use vjeçe."
+  tags: [statement, age, definite.nominative]
+
+- id: sq.s.fam-017
+  text: "Djali është tetë vjeç."
+  en: "The boy is eight years old."
+  accept_en: ["The son is eight years old.", "The boy is eight.", "The boy is 8 years old."]
+  feedback:
+    - when: ["vjeçe"]
+      say: "Djalë is masculine, so use vjeç."
+  tags: [statement, age, definite.nominative]
+
+
+# Mine and yours
+- id: sq.s.fam-020
+  text: "Ky është vëllai im."
+  en: "This is my brother."
+  accept: ["Ky është im vëlla."]
+  accept_en: ["He is my brother."]
+  feedback:
+    - when: ["ime"]
+      say: "Vëlla is masculine, so \"my\" is im."
+    - when: ["vëlla"]
+      say: "Before im the noun takes its definite form: vëllai im."
+  tags: [statement, possessive, pronoun.demonstrative]
+
+- id: sq.s.fam-021
+  text: "Kjo është motra ime."
+  en: "This is my sister."
+  accept: ["Kjo është ime motër."]
+  accept_en: ["She is my sister."]
+  feedback:
+    - when: ["im"]
+      say: "Motër is feminine, so \"my\" is ime."
+    - when: ["ky"]
+      say: "Ky points at a man or a masculine thing. For a woman, use kjo."
+  tags: [statement, possessive, pronoun.demonstrative]
+
+- id: sq.s.fam-022
+  text: "Kjo është nëna ime."
+  en: "This is my mother."
+  accept_en: ["She is my mother.", "This is my mum.", "This is my mom."]
+  feedback:
+    - when: ["im"]
+      say: "Nënë is feminine, so \"my\" is ime."
+  tags: [statement, possessive, pronoun.demonstrative]
+
+- id: sq.s.fam-023
+  text: "Ky është babai im."
+  en: "This is my father."
+  accept_en: ["He is my father.", "This is my dad."]
+  feedback:
+    - when: ["ime"]
+      say: "Baba is masculine, so \"my\" is im."
+  tags: [statement, possessive, pronoun.demonstrative]
+
+- id: sq.s.fam-024
+  text: "Kush është ky?"
+  en: "Who is this?"
+  context: "about a man"
+  accept_en: ["Who is he?", "Who is that?"]
+  feedback:
+    - when: ["kjo"]
+      say: "Kjo points at a woman. For a man, use ky."
+  tags: [question, pronoun.demonstrative]
+
+- id: sq.s.fam-025
+  text: "Kush është kjo?"
+  en: "Who is this?"
+  context: "about a woman"
+  accept_en: ["Who is she?", "Who is that?"]
+  feedback:
+    - when: ["ky"]
+      say: "Ky points at a man. For a woman, use kjo."
+  tags: [question, pronoun.demonstrative]
+
+- id: sq.s.fam-026
+  text: "Ky është vëllai yt?"
+  en: "Is this your brother?"
+  context: informal
+  accept: ["A është ky vëllai yt?", "Është ky vëllai yt?"]
+  accept_en: ["Is he your brother?"]
+  feedback:
+    - when: ["jote"]
+      say: "Vëlla is masculine, so \"your\" is yt."
+  tags: [question, possessive, informal]
+
+- id: sq.s.fam-027
+  text: "Kjo është motra jote?"
+  en: "Is this your sister?"
+  context: informal
+  accept: ["A është kjo motra jote?", "Është kjo motra jote?"]
+  accept_en: ["Is she your sister?"]
+  feedback:
+    - when: ["yt"]
+      say: "Motër is feminine, so \"your\" is jote."
+  tags: [question, possessive, informal]
+
+- id: sq.s.fam-028
+  text: "Kjo është familja ime."
+  en: "This is my family."
+  feedback:
+    - when: ["im"]
+      say: "Familje is feminine, so \"my\" is ime."
+  tags: [statement, possessive, family]
+
+- id: sq.s.fam-030
+  text: "Vëllai im quhet Ben."
+  en: "My brother is called Ben."
+  accept_en: ["My brother's name is Ben.", "My brother is named Ben."]
+  tags: [statement, possessive, verb.present]
+
+- id: sq.s.fam-031
+  text: "Motra ime quhet Ana."
+  en: "My sister is called Ana."
+  accept_en: ["My sister's name is Ana.", "My sister is named Ana."]
+  tags: [statement, possessive, verb.present]
+
+- id: sq.s.fam-032
+  text: "Si quhet nëna jote?"
+  en: "What is your mother's name?"
+  context: informal
+  accept_en: ["What is your mother called?", "What is the name of your mother?"]
+  feedback:
+    - when: ["yt"]
+      say: "Nënë is feminine, so \"your\" is jote."
+  tags: [question, possessive, informal]
+
+- id: sq.s.fam-033
+  text: "Si quhet vëllai yt?"
+  en: "What is your brother's name?"
+  context: informal
+  accept_en: ["What is your brother called?", "What is the name of your brother?"]
+  feedback:
+    - when: ["jote"]
+      say: "Vëlla is masculine, so \"your\" is yt."
+  tags: [question, possessive, informal]
+
+- id: sq.s.fam-034
+  text: "Vëllai i saj quhet Ben."
+  en: "Her brother is called Ben."
+  accept_en: ["Her brother's name is Ben.", "Her brother is named Ben."]
+  feedback:
+    - when: ["tij"]
+      say: "I tij means \"his\". \"Her\" is i saj."
+    - when: ["e"]
+      say: "The small word agrees with the thing owned. Vëlla is masculine: vëllai i saj."
+  tags: [statement, possessive]
+
+- id: sq.s.fam-035
+  text: "Motra e tij është mësuese."
+  en: "His sister is a teacher."
+  feedback:
+    - when: ["saj"]
+      say: "E saj means \"her\". \"His\" is e tij."
+    - when: ["i"]
+      say: "The small word agrees with the thing owned. Motër is feminine: motra e tij."
+  tags: [statement, possessive]
+
+- id: sq.s.fam-036
+  text: "Burri i saj është mësues."
+  en: "Her husband is a teacher."
+  feedback:
+    - when: ["tij"]
+      say: "I tij means \"his\". \"Her\" is i saj."
+  tags: [statement, possessive]
+
+- id: sq.s.fam-037
+  text: "Gruaja e tij quhet Ana."
+  en: "His wife is called Ana."
+  accept_en: ["His wife's name is Ana.", "His wife is named Ana."]
+  feedback:
+    - when: ["saj"]
+      say: "E saj means \"her\". \"His\" is e tij."
+  tags: [statement, possessive]
+
+- id: sq.s.fam-038
+  text: "Babai i tij është nga Kosova."
+  en: "His father is from Kosovo."
+  accept_en: ["His dad is from Kosovo."]
+  tags: [statement, possessive, preposition.nga]
+
+
+# To have
+- id: sq.s.fam-040
+  text: "Ata kanë dy fëmijë."
+  en: "They have two children."
+  accept_en: ["They have two kids.", "They have got two children."]
+  feedback:
+    - when: ["ka"]
+      say: "Ka is for one person. For \"they\", use kanë."
+  tags: [statement, verb.kam, family]
+
+- id: sq.s.fam-041
+  text: "Ato kanë një shtëpi."
+  en: "They have a house."
+  context: "about women"
+  accept_en: ["They have got a house.", "They have a home."]
+  tags: [statement, verb.kam]
+
+- id: sq.s.fam-042
+  text: "Keni fëmijë?"
+  en: "Do you have children?"
+  context: formal
+  accept: ["A keni fëmijë?", "Ju keni fëmijë?"]
+  accept_en: ["Do you have any children?", "Do you have kids?", "Have you got children?"]
+  feedback:
+    - when: ["ke"]
+      say: "Ke goes with ti. The polite form is keni."
+  tags: [question, verb.kam, formal]
+
+- id: sq.s.fam-043
+  text: "Kemi një qen."
+  en: "We have a dog."
+  accept: ["Ne kemi një qen."]
+  accept_en: ["We have got a dog."]
+  tags: [statement, verb.kam]
+
+- id: sq.s.fam-044
+  text: "Ajo ka një mace."
+  en: "She has a cat."
+  accept_en: ["She has got a cat."]
+  tags: [statement, verb.kam]
+
+- id: sq.s.fam-045
+  text: "Ata kanë një qen dhe një mace."
+  en: "They have a dog and a cat."
+  tags: [statement, verb.kam]
+
+- id: sq.s.fam-046
+  text: "Ke një qen?"
+  en: "Do you have a dog?"
+  context: informal
+  accept: ["A ke një qen?", "Ke qen?", "Ti ke një qen?"]
+  accept_en: ["Have you got a dog?"]
+  tags: [question, verb.kam, informal]
+
+- id: sq.s.fam-047
+  text: "Nuk kemi mace."
+  en: "We do not have a cat."
+  accept: ["Ne nuk kemi mace.", "S'kemi mace.", "Nuk kemi një mace."]
+  accept_en: ["We have no cat.", "We do not have any cats."]
+  tags: [statement, negation, verb.kam]
+
+- id: sq.s.fam-050
+  text: "Kam shumë shokë."
+  en: "I have many friends."
+  accept: ["Unë kam shumë shokë."]
+  accept_en: ["I have a lot of friends.", "I have lots of friends."]
+  tags: [statement, verb.kam, noun.plural]
+
+- id: sq.s.fam-052
+  text: "Ben është shoku im."
+  en: "Ben is my friend."
+  tags: [statement, possessive, verb.jam]
+
+- id: sq.s.fam-053
+  text: "Ana është shoqja ime."
+  en: "Ana is my friend."
+  feedback:
+    - when: ["shoku"]
+      say: "For a woman, use the feminine form: shoqja ime."
+  tags: [statement, possessive, verb.jam]
+
+- id: sq.s.fam-054
+  text: "Ne jemi shokë."
+  en: "We are friends."
+  accept: ["Jemi shokë."]
+  tags: [statement, verb.jam, noun.plural]
+
+- id: sq.s.fam-055
+  text: "Ata janë vëllezër."
+  en: "They are brothers."
+  tags: [statement, verb.jam, noun.plural]
+
+- id: sq.s.fam-057
+  text: "Kam dy vëllezër dhe një motër."
+  en: "I have two brothers and a sister."
+  accept: ["Unë kam dy vëllezër dhe një motër."]
+  accept_en: ["I have two brothers and one sister."]
+  feedback:
+    - when: ["vëlla", "vëllai"]
+      say: "After a number above one the noun is plural. Vëlla has an irregular plural: vëllezër."
+  tags: [statement, verb.kam, noun.plural]
+
+
+# Describing people
+- id: sq.s.fam-060
+  text: "Vëllai im është i gjatë."
+  en: "My brother is tall."
+  feedback:
+    - when: ["e"]
+      say: "Vëlla is masculine, so the adjective takes i: i gjatë."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-061
+  text: "Motra ime është e gjatë."
+  en: "My sister is tall."
+  feedback:
+    - when: ["i"]
+      say: "Motër is feminine, so the adjective takes e: e gjatë."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-062
+  text: "Shtëpia është e madhe."
+  en: "The house is big."
+  accept_en: ["The house is large."]
+  feedback:
+    - when: ["madh"]
+      say: "Shtëpi is feminine: e madhe."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-063
+  text: "Qeni është i vogël."
+  en: "The dog is small."
+  accept_en: ["The dog is little."]
+  feedback:
+    - when: ["e"]
+      say: "Qen is masculine, so the adjective takes i: i vogël."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-064
+  text: "Libri është i vjetër."
+  en: "The book is old."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-065
+  text: "Shtëpia është e vjetër."
+  en: "The house is old."
+  feedback:
+    - when: ["i"]
+      say: "Shtëpi is feminine, so the adjective takes e: e vjetër."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-066
+  text: "Nëna ime është e re."
+  en: "My mother is young."
+  accept_en: ["My mum is young.", "My mom is young."]
+  feedback:
+    - when: ["ri"]
+      say: "Nënë is feminine. The feminine of i ri is e re."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-067
+  text: "Djali është i vogël."
+  en: "The boy is small."
+  accept_en: ["The boy is little.", "The son is small.", "The boy is young."]
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-068
+  text: "Macja është e vogël."
+  en: "The cat is small."
+  accept_en: ["The cat is little."]
+  feedback:
+    - when: ["i"]
+      say: "Mace is feminine, so the adjective takes e: e vogël."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-070
+  text: "Ajo është shumë e bukur."
+  en: "She is very beautiful."
+  accept_en: ["She is very pretty."]
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-071
+  text: "Ai është një shok i mirë."
+  en: "He is a good friend."
+  feedback:
+    - say: "The adjective comes after the noun: një shok i mirë."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-072
+  text: "Ana është një shoqe e mirë."
+  en: "Ana is a good friend."
+  feedback:
+    - when: ["i"]
+      say: "Shoqe is feminine, so the adjective takes e: e mirë."
+  tags: [statement, adjective.agreement]
+
+- id: sq.s.fam-073
+  text: "Jam shumë i lumtur."
+  en: "I am very happy."
+  context: male
+  accept: ["Unë jam shumë i lumtur."]
+  tags: [statement, adjective.agreement, verb.jam]
+
+- id: sq.s.fam-074
+  text: "Jam shumë e lumtur."
+  en: "I am very happy."
+  context: female
+  accept: ["Unë jam shumë e lumtur."]
+  tags: [statement, adjective.agreement, verb.jam]
+
+- id: sq.s.fam-075
+  text: "Shtëpia është e vogël, por e bukur."
+  en: "The house is small but beautiful."
+  accept_en: ["The house is small but nice.", "The house is little but beautiful.", "The house is small but pretty."]
+  tags: [statement, adjective.agreement, conjunction]
+
+- id: sq.s.fam-076
+  text: "Vëllai im i madh quhet Ben."
+  en: "My older brother is called Ben."
+  accept_en: ["My big brother is called Ben.", "My older brother's name is Ben.", "My elder brother is called Ben.", "My big brother's name is Ben."]
+  tags: [statement, adjective.agreement, possessive]
+
+- id: sq.s.fam-077
+  text: "Motra ime e vogël është pesë vjeçe."
+  en: "My little sister is five years old."
+  accept_en: ["My younger sister is five years old.", "My little sister is five.", "My younger sister is five."]
+  tags: [statement, adjective.agreement, possessive, age]
+

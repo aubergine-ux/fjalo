@@ -1,0 +1,328 @@
+# Family
+- id: sq.w.nene
+  text: "nënë"
+  en: ["mother"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "nëna", def_acc: "nënën" }
+  tags: [noun.fem, family]
+
+- id: sq.w.baba
+  text: "baba"
+  en: ["father", "dad"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "babai" }
+  tags: [noun.masc, family]
+
+- id: sq.w.vella
+  text: "vëlla"
+  en: ["brother"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "vëllai", pl: "vëllezër" }
+  tags: [noun.masc, family]
+
+- id: sq.w.moter
+  text: "motër"
+  en: ["sister"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "motra" }
+  tags: [noun.fem, family]
+  note: "The plural is motra."
+
+- id: sq.w.ka
+  text: "ka"
+  en: ["has", "he has", "she has"]
+  pos: verb
+  tags: [verb.kam]
+  note: "Ka also means \"there is\": Ka një dyqan këtu?"
+
+- id: sq.w.gjysh
+  text: "gjysh"
+  en: ["grandfather"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "gjyshi" }
+  tags: [noun.masc, family]
+
+- id: sq.w.gjyshe
+  text: "gjyshe"
+  en: ["grandmother"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "gjyshja" }
+  tags: [noun.fem, family]
+
+- id: sq.w.femije
+  text: "fëmijë"
+  en: ["child", "children"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "fëmija", def_pl: "fëmijët" }
+  tags: [noun.masc, family]
+  note: "Singular and plural look the same: një fëmijë, dy fëmijë."
+
+- id: sq.w.djale
+  text: "djalë"
+  en: ["boy", "son"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "djali" }
+  tags: [noun.masc, family]
+
+- id: sq.w.vajze
+  text: "vajzë"
+  en: ["girl", "daughter"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "vajza" }
+  tags: [noun.fem, family]
+
+- id: sq.w.ne
+  text: "ne"
+  en: ["we"]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sq.w.kemi
+  text: "kemi"
+  en: ["we have"]
+  pos: verb
+  tags: [verb.kam]
+
+
+# Mine and yours
+- id: sq.w.familje
+  text: "familje"
+  en: ["family"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "familja", def_acc: "familjen" }
+  tags: [noun.fem, family]
+
+- id: sq.w.ime
+  text: "ime"
+  en: ["my (feminine)"]
+  pos: determiner
+  tags: [possessive]
+  note: "Follows a feminine noun in its definite form: motra ime."
+
+- id: sq.w.yt
+  text: "yt"
+  en: ["your"]
+  pos: determiner
+  tags: [possessive, informal]
+  note: "Follows a masculine noun: vëllai yt."
+
+- id: sq.w.jote
+  text: "jote"
+  en: ["your (feminine)"]
+  pos: determiner
+  tags: [possessive, informal]
+  note: "Follows a feminine noun: motra jote."
+
+- id: sq.w.kush
+  text: "kush"
+  en: ["who"]
+  pos: pronoun
+  tags: [question]
+
+- id: sq.w.ky
+  text: "ky"
+  en: ["this (masculine)"]
+  pos: pronoun
+  tags: [pronoun.demonstrative]
+
+- id: sq.w.kjo
+  text: "kjo"
+  en: ["this (feminine)"]
+  pos: pronoun
+  tags: [pronoun.demonstrative]
+
+- id: sq.w.quhet
+  text: "quhet"
+  en: ["is called"]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.i-tij
+  text: "i tij"
+  en: ["his"]
+  pos: determiner
+  forms: { f: "e tij" }
+  tags: [possessive]
+  note: "The first word agrees with the thing owned: vëllai i tij, motra e tij."
+
+- id: sq.w.i-saj
+  text: "i saj"
+  en: ["her"]
+  pos: determiner
+  forms: { f: "e saj" }
+  tags: [possessive]
+  note: "The first word agrees with the thing owned: vëllai i saj, motra e saj."
+
+- id: sq.w.burre
+  text: "burrë"
+  en: ["husband", "man"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "burri" }
+  tags: [noun.masc, family]
+
+- id: sq.w.grua
+  text: "grua"
+  en: ["wife", "woman"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "gruaja" }
+  tags: [noun.fem, family]
+
+
+# To have
+- id: sq.w.keni
+  text: "keni"
+  en: ["you have (formal)"]
+  pos: verb
+  tags: [verb.kam, formal]
+  note: "For ju, which is polite or plural."
+
+- id: sq.w.kane
+  text: "kanë"
+  en: ["they have"]
+  pos: verb
+  tags: [verb.kam]
+
+- id: sq.w.ata
+  text: "ata"
+  en: ["they"]
+  pos: pronoun
+  tags: [pronoun.personal]
+  note: "Men, or a mixed group."
+
+- id: sq.w.ato
+  text: "ato"
+  en: ["they (women)"]
+  pos: pronoun
+  tags: [pronoun.personal]
+  note: "Only women or girls, or feminine things."
+
+- id: sq.w.shtepi
+  text: "shtëpi"
+  en: ["house", "home"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "shtëpia" }
+  tags: [noun.fem]
+
+- id: sq.w.qen
+  text: "qen"
+  en: ["dog"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "qeni" }
+  tags: [noun.masc]
+
+- id: sq.w.mace
+  text: "mace"
+  en: ["cat"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "macja" }
+  tags: [noun.fem]
+
+- id: sq.w.shok
+  text: "shok"
+  en: ["friend"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "shoku", pl: "shokë" }
+  tags: [noun.masc]
+  note: "A male friend. After k, the definite ending is -u: shoku."
+
+- id: sq.w.shoqe
+  text: "shoqe"
+  en: ["friend (woman)"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "shoqja" }
+  tags: [noun.fem]
+
+- id: sq.w.jemi
+  text: "jemi"
+  en: ["we are"]
+  pos: verb
+  tags: [verb.jam]
+
+- id: sq.w.jane
+  text: "janë"
+  en: ["they are"]
+  pos: verb
+  tags: [verb.jam]
+
+
+# Describing people
+- id: sq.w.i-madh
+  text: "i madh"
+  en: ["big", "older"]
+  pos: adjective
+  forms: { f: "e madhe" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-vogel
+  text: "i vogël"
+  en: ["small", "little", "younger"]
+  pos: adjective
+  forms: { f: "e vogël" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-gjate
+  text: "i gjatë"
+  en: ["tall", "long"]
+  pos: adjective
+  forms: { f: "e gjatë" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-ri
+  text: "i ri"
+  en: ["young", "new"]
+  pos: adjective
+  forms: { f: "e re" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-vjeter
+  text: "i vjetër"
+  en: ["old"]
+  pos: adjective
+  forms: { f: "e vjetër" }
+  tags: [adjective.agreement]
+  note: "For things. For an elderly person, i moshuar is more polite."
+
+- id: sq.w.i-bukur
+  text: "i bukur"
+  en: ["beautiful", "nice"]
+  pos: adjective
+  forms: { f: "e bukur" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-mire
+  text: "i mirë"
+  en: ["good"]
+  pos: adjective
+  forms: { f: "e mirë" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-lumtur
+  text: "i lumtur"
+  en: ["happy"]
+  pos: adjective
+  forms: { f: "e lumtur" }
+  tags: [adjective.agreement]
+
+- id: sq.w.por
+  text: "por"
+  en: ["but"]
+  pos: conjunction
+  tags: [conjunction]
+

@@ -1,0 +1,110 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.family
+    title: "Family"
+    icon: family
+    lessons:
+      - id: sq.l.fam-1
+        words: [sq.w.nene, sq.w.baba, sq.w.vella, sq.w.moter, sq.w.ka]
+        sentences: [sq.s.fam-001, sq.s.fam-002, sq.s.fam-003, sq.s.fam-004, sq.s.fam-005, sq.s.fam-006, sq.s.fam-007, sq.s.fam-008, sq.s.fam-009]
+      - id: sq.l.fam-2
+        words: [sq.w.gjysh, sq.w.gjyshe, sq.w.femije, sq.w.djale, sq.w.vajze, sq.w.ne, sq.w.kemi]
+        sentences: [sq.s.fam-010, sq.s.fam-011, sq.s.fam-012, sq.s.fam-013, sq.s.fam-014, sq.s.fam-015, sq.s.fam-016, sq.s.fam-017]
+
+  - id: sq.sk.possessives
+    title: "Mine and yours"
+    icon: heart
+    tip: sq.g.possessives
+    lessons:
+      - id: sq.l.poss-1
+        words: [sq.w.familje, sq.w.ime, sq.w.yt, sq.w.jote, sq.w.kush, sq.w.ky, sq.w.kjo]
+        sentences: [sq.s.fam-020, sq.s.fam-021, sq.s.fam-022, sq.s.fam-023, sq.s.fam-024, sq.s.fam-025, sq.s.fam-026, sq.s.fam-027, sq.s.fam-028]
+      - id: sq.l.poss-2
+        words: [sq.w.quhet, sq.w.i-tij, sq.w.i-saj, sq.w.burre, sq.w.grua]
+        sentences: [sq.s.fam-030, sq.s.fam-031, sq.s.fam-032, sq.s.fam-033, sq.s.fam-034, sq.s.fam-035, sq.s.fam-036, sq.s.fam-037, sq.s.fam-038]
+      - id: sq.l.poss-3
+        sentences: [sq.s.fam-020, sq.s.fam-021, sq.s.fam-034, sq.s.fam-035, sq.s.fam-027, sq.s.fam-026]
+        exercises:
+          - type: choose_ending
+            item: sq.s.fam-021
+            blank: "ime"
+            options: ["im", "yt"]
+            tag: possessive
+            explain: "Motër is feminine, so \"my\" is ime: motra ime."
+          - type: choose_ending
+            item: sq.s.fam-020
+            blank: "im"
+            options: ["ime", "jote"]
+            tag: possessive
+            explain: "Vëlla is masculine, so \"my\" is im: vëllai im."
+          - type: choose_ending
+            item: sq.s.fam-034
+            blank: "i saj"
+            options: ["e saj", "ime"]
+            tag: possessive
+            explain: "Vëlla is masculine, so \"her\" starts with i: vëllai i saj."
+
+  - id: sq.sk.to-have
+    title: "To have"
+    icon: home
+    tip: sq.g.kam
+    lessons:
+      - id: sq.l.kam-1
+        words: [sq.w.keni, sq.w.kane, sq.w.ata, sq.w.ato, sq.w.shtepi, sq.w.qen, sq.w.mace]
+        sentences: [sq.s.fam-040, sq.s.fam-041, sq.s.fam-042, sq.s.fam-043, sq.s.fam-044, sq.s.fam-045, sq.s.fam-046, sq.s.fam-047]
+      - id: sq.l.kam-2
+        words: [sq.w.shok, sq.w.shoqe, sq.w.jemi, sq.w.jane]
+        sentences: [sq.s.fam-050, sq.s.fam-052, sq.s.fam-053, sq.s.fam-054, sq.s.fam-055, sq.s.fam-057]
+        exercises:
+          - type: fill_blank
+            item: sq.s.fam-040
+            blank: "kanë"
+            options: ["ka", "kemi"]
+            tag: verb.kam
+            explain: "Ata (they) takes kanë: ai ka, ne kemi, ata kanë."
+          - type: fill_blank
+            item: sq.s.fam-010
+            blank: "kemi"
+            options: ["kam", "kanë"]
+            tag: verb.kam
+            explain: "Ne (we) takes kemi: unë kam, ne kemi, ata kanë."
+          - type: choose_ending
+            item: sq.s.fam-057
+            blank: "vëllezër"
+            options: ["vëlla", "vëllai"]
+            tag: noun.plural
+            explain: "After dy the noun is plural, and vëlla has an irregular plural: vëllezër."
+
+  - id: sq.sk.describing
+    title: "Describing people"
+    icon: star
+    tip: sq.g.adjectives
+    lessons:
+      - id: sq.l.desc-1
+        words: [sq.w.i-madh, sq.w.i-vogel, sq.w.i-gjate, sq.w.i-ri, sq.w.i-vjeter]
+        sentences: [sq.s.fam-060, sq.s.fam-061, sq.s.fam-062, sq.s.fam-063, sq.s.fam-064, sq.s.fam-065, sq.s.fam-066, sq.s.fam-067, sq.s.fam-068]
+      - id: sq.l.desc-2
+        words: [sq.w.i-bukur, sq.w.i-mire, sq.w.i-lumtur, sq.w.por]
+        sentences: [sq.s.fam-070, sq.s.fam-071, sq.s.fam-072, sq.s.fam-073, sq.s.fam-074, sq.s.fam-075, sq.s.fam-076, sq.s.fam-077]
+      - id: sq.l.desc-3
+        sentences: [sq.s.fam-061, sq.s.fam-063, sq.s.fam-062, sq.s.fam-066, sq.s.fam-072, sq.s.fam-060]
+        exercises:
+          - type: choose_ending
+            item: sq.s.fam-061
+            blank: "e gjatë"
+            options: ["i gjatë", "të gjatë"]
+            tag: adjective.agreement
+            explain: "Motër is feminine, so the adjective takes e: e gjatë."
+          - type: choose_ending
+            item: sq.s.fam-063
+            blank: "i vogël"
+            options: ["e vogël", "të vogël"]
+            tag: adjective.agreement
+            explain: "Qen is masculine, so the adjective takes i: i vogël."
+          - type: choose_ending
+            item: sq.s.fam-062
+            blank: "e madhe"
+            options: ["i madh", "të mëdha"]
+            tag: adjective.agreement
+            explain: "Shtëpi is feminine. The adjective takes e, and madh adds -e: e madhe."

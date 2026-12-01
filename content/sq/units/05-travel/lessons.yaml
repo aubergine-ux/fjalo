@@ -1,0 +1,101 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.in-town
+    title: "In town"
+    icon: home
+    lessons:
+      - id: sq.l.town-1
+        words: [sq.w.ku, sq.w.qytet, sq.w.rruge, sq.w.stacion, sq.w.hotel, sq.w.ketu, sq.w.atje]
+        sentences: [sq.s.trav-001, sq.s.trav-002, sq.s.trav-003, sq.s.trav-004, sq.s.trav-005, sq.s.trav-006, sq.s.trav-007, sq.s.trav-008]
+      - id: sq.l.town-2
+        words: [sq.w.ne-in, sq.w.treg, sq.w.dyqan, sq.w.banke, sq.w.spital, sq.w.farmaci, sq.w.afer]
+        sentences: [sq.s.trav-010, sq.s.trav-011, sq.s.trav-012, sq.s.trav-013, sq.s.trav-014, sq.s.trav-015, sq.s.trav-016, sq.s.trav-017]
+
+  - id: sq.sk.directions
+    title: "Directions"
+    icon: map
+    lessons:
+      - id: sq.l.dir-1
+        words: [sq.w.majtas, sq.w.djathtas, sq.w.drejt, sq.w.larg, sq.w.shkoni, sq.w.pastaj, sq.w.kthehuni]
+        sentences: [sq.s.trav-020, sq.s.trav-021, sq.s.trav-022, sq.s.trav-023, sq.s.trav-024, sq.s.trav-025, sq.s.trav-026, sq.s.trav-027]
+
+  - id: sq.sk.going
+    title: "Going places"
+    icon: travel
+    tip: sq.g.prepositions
+    lessons:
+      - id: sq.l.go-1
+        words: [sq.w.shkoj, sq.w.shkon, sq.w.pune, sq.w.shkolle, sq.w.plazh, sq.w.det, sq.w.shkojme]
+        sentences: [sq.s.trav-030, sq.s.trav-031, sq.s.trav-032, sq.s.trav-033, sq.s.trav-034, sq.s.trav-035, sq.s.trav-036, sq.s.trav-037]
+      - id: sq.l.go-2
+        words: [sq.w.vij, sq.w.vjen, sq.w.te, sq.w.makine, sq.w.autobus, sq.w.tren, sq.w.me-kembe]
+        sentences: [sq.s.trav-040, sq.s.trav-041, sq.s.trav-042, sq.s.trav-043, sq.s.trav-044, sq.s.trav-045, sq.s.trav-046, sq.s.trav-047]
+      - id: sq.l.go-3
+        sentences: [sq.s.trav-043, sq.s.trav-042, sq.s.trav-040, sq.s.trav-010, sq.s.trav-033, sq.s.trav-044]
+        exercises:
+          - type: fill_blank
+            item: sq.s.trav-043
+            blank: "në"
+            options: ["nga", "te"]
+            tag: preposition.ne
+            explain: "Going to a place takes në: në punë."
+          - type: fill_blank
+            item: sq.s.trav-042
+            blank: "te"
+            options: ["në", "me"]
+            tag: preposition.te
+            explain: "Going to a person takes te: te nëna ime."
+          - type: choose_ending
+            item: sq.s.trav-040
+            blank: "puna"
+            options: ["punë", "punën"]
+            tag: preposition.nga
+            explain: "After nga the noun is in the definite nominative: nga puna."
+          - type: choose_ending
+            item: sq.s.trav-010
+            blank: "hotel"
+            options: ["hoteli", "hotelin"]
+            tag: preposition.ne
+            explain: "After në the noun usually stays in its basic form: në hotel."
+
+  - id: sq.sk.tomorrow
+    title: "Tomorrow"
+    icon: sun
+    tip: sq.g.future
+    lessons:
+      - id: sq.l.fut-1
+        words: [sq.w.do-te, sq.w.neser, sq.w.sot, sq.w.pushime, sq.w.jave, sq.w.udhetoj]
+        sentences: [sq.s.trav-050, sq.s.trav-051, sq.s.trav-052, sq.s.trav-053, sq.s.trav-054, sq.s.trav-055, sq.s.trav-056, sq.s.trav-057]
+      - id: sq.l.fut-2
+        sentences: [sq.s.trav-050, sq.s.trav-054, sq.s.trav-053, sq.s.trav-056, sq.s.trav-051, sq.s.trav-055]
+        exercises:
+          - type: choose_ending
+            item: sq.s.trav-050
+            blank: "shkoj"
+            options: ["shkon", "shkova"]
+            tag: verb.future
+            explain: "The future is do të plus the verb. For unë: do të shkoj."
+          - type: choose_ending
+            item: sq.s.trav-054
+            blank: "vijë"
+            options: ["vjen", "vij"]
+            tag: verb.future
+            explain: "After do të, the form for ai or ajo changes: vjen becomes vijë."
+          - type: fill_blank
+            item: sq.s.trav-053
+            blank: "jem"
+            options: ["jam", "je"]
+            tag: verb.future
+            explain: "After do të, jam becomes jem: do të jem."
+
+  - id: sq.sk.tickets
+    title: "Tickets and rooms"
+    icon: bus
+    lessons:
+      - id: sq.l.tick-1
+        words: [sq.w.bilete, sq.w.aeroport, sq.w.kur, sq.w.niset, sq.w.mberrin, sq.w.tirane, sq.w.valixhe]
+        sentences: [sq.s.trav-060, sq.s.trav-061, sq.s.trav-062, sq.s.trav-063, sq.s.trav-064, sq.s.trav-065, sq.s.trav-066, sq.s.trav-067, sq.s.trav-068]
+      - id: sq.l.tick-2
+        words: [sq.w.vajtje-ardhje, sq.w.pasaporte, sq.w.dhome, sq.w.nate, sq.w.i-hapur, sq.w.i-mbyllur, sq.w.rezervim]
+        sentences: [sq.s.trav-070, sq.s.trav-071, sq.s.trav-072, sq.s.trav-073, sq.s.trav-074, sq.s.trav-075, sq.s.trav-076, sq.s.trav-077, sq.s.trav-078]

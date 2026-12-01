@@ -1,0 +1,494 @@
+# In town
+- id: sq.s.trav-001
+  text: "Ku është hoteli?"
+  en: "Where is the hotel?"
+  feedback:
+    - when: ["hotel"]
+      say: "You are asking about a specific hotel, so it is definite: hoteli."
+  tags: [question, place, definite.nominative]
+
+- id: sq.s.trav-002
+  text: "Hoteli është këtu."
+  en: "The hotel is here."
+  tags: [statement, place, definite.nominative]
+
+- id: sq.s.trav-003
+  text: "Ku është stacioni?"
+  en: "Where is the station?"
+  tags: [question, place, definite.nominative]
+
+- id: sq.s.trav-004
+  text: "Stacioni është atje."
+  en: "The station is there."
+  accept_en: ["The station is over there."]
+  tags: [statement, place, definite.nominative]
+
+- id: sq.s.trav-005
+  text: "Ku është restoranti?"
+  en: "Where is the restaurant?"
+  tags: [question, place, definite.nominative]
+
+- id: sq.s.trav-006
+  text: "Qyteti është shumë i bukur."
+  en: "The city is very beautiful."
+  accept_en: ["The town is very beautiful.", "The city is very nice.", "The town is very nice."]
+  tags: [statement, place, adjective.agreement]
+
+- id: sq.s.trav-007
+  text: "Rruga është e gjatë."
+  en: "The road is long."
+  accept_en: ["The street is long."]
+  feedback:
+    - when: ["i"]
+      say: "Rrugë is feminine, so the adjective takes e: e gjatë."
+  tags: [statement, place, adjective.agreement]
+
+- id: sq.s.trav-008
+  text: "Ku jeni?"
+  en: "Where are you?"
+  context: formal
+  accept: ["Ku jeni ju?"]
+  feedback:
+    - when: ["je"]
+      say: "Je goes with ti. The polite form is jeni."
+  tags: [question, verb.jam, formal]
+
+- id: sq.s.trav-010
+  text: "Jam në hotel."
+  en: "I am at the hotel."
+  accept: ["Unë jam në hotel."]
+  accept_en: ["I am in the hotel.", "I am at a hotel.", "I am in a hotel."]
+  feedback:
+    - when: ["hoteli", "hotelin"]
+      say: "After në the noun usually stays in its basic form: në hotel."
+  tags: [statement, preposition.ne, place]
+
+- id: sq.s.trav-011
+  text: "Ajo është në treg."
+  en: "She is at the market."
+  accept_en: ["She is in the market."]
+  feedback:
+    - when: ["tregu"]
+      say: "After në the noun usually stays in its basic form: në treg."
+  tags: [statement, preposition.ne, place]
+
+- id: sq.s.trav-012
+  text: "Ku është banka?"
+  en: "Where is the bank?"
+  tags: [question, place, definite.nominative]
+
+- id: sq.s.trav-013
+  text: "Farmacia është afër."
+  en: "The pharmacy is nearby."
+  accept_en: ["The pharmacy is near.", "The pharmacy is close.", "The pharmacy is close by."]
+  tags: [statement, place, direction]
+
+- id: sq.s.trav-014
+  text: "Ka një dyqan këtu?"
+  en: "Is there a shop here?"
+  accept: ["A ka një dyqan këtu?", "Ka dyqan këtu?", "Këtu ka një dyqan?"]
+  accept_en: ["Is there a store here?", "Is there a shop around here?"]
+  tags: [question, place, verb.kam]
+
+- id: sq.s.trav-015
+  text: "Spitali është afër."
+  en: "The hospital is nearby."
+  accept_en: ["The hospital is near.", "The hospital is close.", "The hospital is close by."]
+  tags: [statement, place, direction]
+
+- id: sq.s.trav-016
+  text: "Ai është në bankë."
+  en: "He is at the bank."
+  accept_en: ["He is in the bank."]
+  feedback:
+    - when: ["banka"]
+      say: "After në the noun usually stays in its basic form: në bankë."
+  tags: [statement, preposition.ne, place]
+
+- id: sq.s.trav-017
+  text: "Jam në qytet."
+  en: "I am in the city."
+  accept: ["Unë jam në qytet."]
+  accept_en: ["I am in town.", "I am in the town."]
+  tags: [statement, preposition.ne, place]
+
+
+# Directions
+- id: sq.s.trav-020
+  text: "Shkoni drejt."
+  en: "Go straight."
+  context: formal
+  accept_en: ["Go straight ahead.", "Go straight on."]
+  tags: [verb.imperative, direction, formal]
+
+- id: sq.s.trav-021
+  text: "Kthehuni majtas."
+  en: "Turn left."
+  context: formal
+  accept_en: ["Turn to the left."]
+  tags: [verb.imperative, direction, formal]
+
+- id: sq.s.trav-022
+  text: "Kthehuni djathtas."
+  en: "Turn right."
+  context: formal
+  accept_en: ["Turn to the right."]
+  tags: [verb.imperative, direction, formal]
+
+- id: sq.s.trav-023
+  text: "Shkoni drejt, pastaj kthehuni djathtas."
+  en: "Go straight, then turn right."
+  context: formal
+  accept_en: ["Go straight ahead, then turn right.", "Go straight and then turn right.", "Go straight on, then turn right."]
+  tags: [verb.imperative, direction, formal]
+
+- id: sq.s.trav-024
+  text: "Është larg?"
+  en: "Is it far?"
+  accept: ["A është larg?"]
+  accept_en: ["Is it far away?"]
+  tags: [question, direction]
+
+- id: sq.s.trav-025
+  text: "Nuk është larg."
+  en: "It is not far."
+  accept: ["S'është larg."]
+  accept_en: ["It is not far away."]
+  tags: [statement, negation, direction]
+
+- id: sq.s.trav-026
+  text: "Është shumë afër."
+  en: "It is very close."
+  accept_en: ["It is very near."]
+  tags: [statement, direction]
+
+- id: sq.s.trav-027
+  text: "Hoteli është majtas."
+  en: "The hotel is on the left."
+  accept: ["Hoteli është në të majtë."]
+  accept_en: ["The hotel is to the left.", "The hotel is left."]
+  tags: [statement, direction, place]
+
+
+# Going places
+- id: sq.s.trav-030
+  text: "Shkoj në punë."
+  en: "I am going to work."
+  accept: ["Unë shkoj në punë.", "Po shkoj në punë."]
+  accept_en: ["I go to work."]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-031
+  text: "Ku shkon?"
+  en: "Where are you going?"
+  context: informal
+  accept: ["Ku shkon ti?", "Ku po shkon?"]
+  accept_en: ["Where do you go?"]
+  feedback:
+    - when: ["shkoj"]
+      say: "Shkoj is \"I go\". For ti, the form is shkon."
+  tags: [question, verb.present, informal]
+
+- id: sq.s.trav-032
+  text: "Shkoj në shkollë."
+  en: "I am going to school."
+  accept: ["Unë shkoj në shkollë.", "Po shkoj në shkollë."]
+  accept_en: ["I go to school."]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-033
+  text: "Ajo shkon në treg."
+  en: "She is going to the market."
+  accept: ["Ajo po shkon në treg."]
+  accept_en: ["She goes to the market."]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-034
+  text: "Shkojmë në plazh!"
+  en: "We are going to the beach!"
+  accept: ["Ne shkojmë në plazh!"]
+  accept_en: ["Let us go to the beach!", "We go to the beach!"]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-035
+  text: "Ai shkon në qytet."
+  en: "He is going to the city."
+  accept: ["Ai po shkon në qytet."]
+  accept_en: ["He goes to the city.", "He is going to town.", "He goes to town.", "He is going into town."]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-036
+  text: "Deti është shumë i bukur."
+  en: "The sea is very beautiful."
+  accept_en: ["The sea is very nice."]
+  tags: [statement, place, adjective.agreement]
+
+- id: sq.s.trav-037
+  text: "Shkojmë në restorant."
+  en: "We are going to the restaurant."
+  accept: ["Ne shkojmë në restorant."]
+  accept_en: ["We go to the restaurant.", "We are going to a restaurant.", "Let us go to the restaurant."]
+  tags: [statement, verb.present, preposition.ne]
+
+- id: sq.s.trav-040
+  text: "Vij nga puna."
+  en: "I am coming from work."
+  accept: ["Unë vij nga puna.", "Po vij nga puna."]
+  accept_en: ["I come from work."]
+  feedback:
+    - when: ["punë", "punën"]
+      say: "After nga the noun is in the definite nominative: puna, not {given}."
+  tags: [statement, verb.present, preposition.nga]
+
+- id: sq.s.trav-041
+  text: "Nga vjen?"
+  en: "Where are you coming from?"
+  context: informal
+  accept: ["Nga vjen ti?", "Prej nga vjen?", "Nga po vjen?"]
+  accept_en: ["Where do you come from?"]
+  tags: [question, verb.present, preposition.nga, informal]
+
+- id: sq.s.trav-042
+  text: "Shkoj te nëna ime."
+  en: "I am going to my mother's."
+  accept: ["Unë shkoj te nëna ime.", "Po shkoj te nëna ime."]
+  accept_en: ["I am going to my mother.", "I go to my mother's.", "I am going to see my mother.", "I am going to my mother's place.", "I am going to my mother's house."]
+  feedback:
+    - when: ["në"]
+      say: "For going to a person, use te: te nëna ime."
+  tags: [statement, verb.present, preposition.te]
+
+- id: sq.s.trav-043
+  text: "Shkoj në punë me autobus."
+  en: "I go to work by bus."
+  accept: ["Unë shkoj në punë me autobus.", "Me autobus shkoj në punë."]
+  accept_en: ["I am going to work by bus.", "I take the bus to work."]
+  tags: [statement, verb.present, preposition.ne, preposition.me, transport]
+
+- id: sq.s.trav-044
+  text: "Ai vjen me makinë."
+  en: "He is coming by car."
+  accept: ["Ai po vjen me makinë."]
+  accept_en: ["He comes by car."]
+  tags: [statement, verb.present, preposition.me, transport]
+
+- id: sq.s.trav-045
+  text: "Shkojmë me tren."
+  en: "We are going by train."
+  accept: ["Ne shkojmë me tren."]
+  accept_en: ["We go by train.", "Let us go by train."]
+  tags: [statement, verb.present, preposition.me, transport]
+
+- id: sq.s.trav-046
+  text: "Shkoj në shkollë më këmbë."
+  en: "I walk to school."
+  accept: ["Unë shkoj në shkollë më këmbë."]
+  accept_en: ["I go to school on foot.", "I am going to school on foot.", "I am walking to school."]
+  tags: [statement, verb.present, transport]
+
+- id: sq.s.trav-047
+  text: "Vjen me ne?"
+  en: "Are you coming with us?"
+  context: informal
+  accept: ["A vjen me ne?", "Ti vjen me ne?", "Po vjen me ne?"]
+  accept_en: ["Will you come with us?", "Do you come with us?"]
+  tags: [question, verb.present, preposition.me, informal]
+
+
+# Tomorrow
+- id: sq.s.trav-050
+  text: "Nesër do të shkoj në plazh."
+  en: "Tomorrow I will go to the beach."
+  accept: ["Do të shkoj në plazh nesër.", "Nesër unë do të shkoj në plazh."]
+  accept_en: ["I will go to the beach tomorrow.", "Tomorrow I am going to the beach.", "I am going to the beach tomorrow.", "Tomorrow I am going to go to the beach."]
+  tags: [statement, verb.future]
+
+- id: sq.s.trav-051
+  text: "Do të shkosh në punë nesër?"
+  en: "Will you go to work tomorrow?"
+  context: informal
+  accept: ["Nesër do të shkosh në punë?", "A do të shkosh në punë nesër?"]
+  accept_en: ["Are you going to work tomorrow?", "Are you going to go to work tomorrow?"]
+  feedback:
+    - when: ["shkon"]
+      say: "After do të the verb changes: do të shkosh."
+  tags: [question, verb.future, informal]
+
+- id: sq.s.trav-052
+  text: "Sot jam në punë."
+  en: "Today I am at work."
+  accept: ["Jam në punë sot.", "Sot unë jam në punë."]
+  accept_en: ["I am at work today."]
+  tags: [statement, verb.jam, preposition.ne]
+
+- id: sq.s.trav-053
+  text: "Javën tjetër do të jem me pushime."
+  en: "Next week I will be on holiday."
+  accept: ["Do të jem me pushime javën tjetër."]
+  accept_en: ["I will be on holiday next week.", "Next week I will be on vacation.", "I will be on vacation next week."]
+  feedback:
+    - when: ["jam"]
+      say: "After do të, jam becomes jem: do të jem."
+  tags: [statement, verb.future]
+
+- id: sq.s.trav-054
+  text: "Ajo do të vijë nesër."
+  en: "She will come tomorrow."
+  accept: ["Nesër ajo do të vijë.", "Ajo nesër do të vijë.", "Nesër do të vijë."]
+  accept_en: ["She is coming tomorrow.", "Tomorrow she will come."]
+  feedback:
+    - when: ["vjen"]
+      say: "After do të, vjen becomes vijë: do të vijë."
+  tags: [statement, verb.future]
+
+- id: sq.s.trav-055
+  text: "Do të udhëtoj me tren."
+  en: "I will travel by train."
+  accept: ["Unë do të udhëtoj me tren."]
+  accept_en: ["I am going to travel by train."]
+  tags: [statement, verb.future, transport]
+
+- id: sq.s.trav-056
+  text: "Nesër do të shkojmë në Shqipëri."
+  en: "Tomorrow we will go to Albania."
+  accept: ["Do të shkojmë në Shqipëri nesër.", "Nesër ne do të shkojmë në Shqipëri."]
+  accept_en: ["We will go to Albania tomorrow.", "Tomorrow we are going to Albania.", "We are going to Albania tomorrow."]
+  feedback:
+    - when: ["Shqipëria"]
+      say: "After në, country names stay in their basic form: në Shqipëri."
+  tags: [statement, verb.future, preposition.ne, country]
+
+- id: sq.s.trav-057
+  text: "Sot nuk shkoj në punë."
+  en: "I am not going to work today."
+  accept: ["Nuk shkoj në punë sot.", "Sot unë nuk shkoj në punë.", "Sot s'shkoj në punë."]
+  accept_en: ["Today I am not going to work.", "I do not go to work today.", "Today I do not go to work."]
+  tags: [statement, negation, verb.present]
+
+
+# Tickets
+- id: sq.s.trav-060
+  text: "Një biletë për Tiranë, ju lutem."
+  en: "A ticket to Tirana, please."
+  accept_en: ["One ticket to Tirana, please.", "A ticket for Tirana, please."]
+  tags: [transport, politeness]
+
+- id: sq.s.trav-061
+  text: "Sa kushton bileta?"
+  en: "How much does the ticket cost?"
+  accept_en: ["How much is the ticket?"]
+  tags: [question, price, transport, definite.nominative]
+
+- id: sq.s.trav-062
+  text: "Kur niset autobusi?"
+  en: "When does the bus leave?"
+  accept_en: ["When does the bus depart?", "When is the bus leaving?"]
+  tags: [question, transport]
+
+- id: sq.s.trav-063
+  text: "Autobusi niset në orën tetë."
+  en: "The bus leaves at eight o'clock."
+  accept_en: ["The bus leaves at eight.", "The bus departs at eight o'clock.", "The bus leaves at 8 o'clock.", "The bus departs at eight."]
+  tags: [statement, transport, time]
+
+- id: sq.s.trav-064
+  text: "Kur mbërrin treni?"
+  en: "When does the train arrive?"
+  accept_en: ["When is the train arriving?"]
+  tags: [question, transport]
+
+- id: sq.s.trav-065
+  text: "Treni mbërrin në orën dhjetë."
+  en: "The train arrives at ten o'clock."
+  accept_en: ["The train arrives at ten.", "The train arrives at 10 o'clock."]
+  tags: [statement, transport, time]
+
+- id: sq.s.trav-066
+  text: "Ku është aeroporti?"
+  en: "Where is the airport?"
+  tags: [question, place, transport]
+
+- id: sq.s.trav-067
+  text: "Dua dy bileta për Tiranë."
+  en: "I want two tickets to Tirana."
+  accept: ["Unë dua dy bileta për Tiranë."]
+  accept_en: ["I would like two tickets to Tirana.", "I want two tickets for Tirana."]
+  tags: [statement, verb.dua, transport, noun.plural]
+
+- id: sq.s.trav-068
+  text: "Kam një valixhe."
+  en: "I have a suitcase."
+  accept: ["Unë kam një valixhe."]
+  accept_en: ["I have one suitcase."]
+  tags: [statement, verb.kam, transport]
+
+- id: sq.s.trav-070
+  text: "Një biletë vajtje-ardhje, ju lutem."
+  en: "A return ticket, please."
+  accept: ["Një biletë vajtje ardhje, ju lutem."]
+  accept_en: ["A round-trip ticket, please.", "A round trip ticket, please.", "One return ticket, please."]
+  tags: [transport, politeness]
+
+- id: sq.s.trav-071
+  text: "Kam një rezervim."
+  en: "I have a reservation."
+  accept: ["Unë kam një rezervim."]
+  accept_en: ["I have a booking."]
+  tags: [statement, verb.kam, transport]
+
+- id: sq.s.trav-072
+  text: "Dua një dhomë për dy net."
+  en: "I want a room for two nights."
+  accept: ["Unë dua një dhomë për dy net."]
+  accept_en: ["I would like a room for two nights."]
+  feedback:
+    - when: ["natë"]
+      say: "The plural of natë is irregular: dy net."
+  tags: [statement, verb.dua, place]
+
+- id: sq.s.trav-073
+  text: "Ku është pasaporta ime?"
+  en: "Where is my passport?"
+  feedback:
+    - when: ["im"]
+      say: "Pasaportë is feminine, so \"my\" is ime."
+  tags: [question, possessive, transport]
+
+- id: sq.s.trav-074
+  text: "Banka është e mbyllur."
+  en: "The bank is closed."
+  feedback:
+    - when: ["i"]
+      say: "Bankë is feminine, so the adjective takes e: e mbyllur."
+  tags: [statement, adjective.agreement, place]
+
+- id: sq.s.trav-075
+  text: "Dyqani është i hapur."
+  en: "The shop is open."
+  accept_en: ["The store is open."]
+  feedback:
+    - when: ["e"]
+      say: "Dyqan is masculine, so the adjective takes i: i hapur."
+  tags: [statement, adjective.agreement, place]
+
+- id: sq.s.trav-076
+  text: "Farmacia është e hapur sot?"
+  en: "Is the pharmacy open today?"
+  accept: ["A është farmacia e hapur sot?", "Sot farmacia është e hapur?", "Është e hapur farmacia sot?"]
+  tags: [question, adjective.agreement, place]
+
+- id: sq.s.trav-077
+  text: "Dhoma është shumë e bukur."
+  en: "The room is very beautiful."
+  accept_en: ["The room is very nice.", "The room is very pretty."]
+  tags: [statement, adjective.agreement, place]
+
+- id: sq.s.trav-078
+  text: "Pasaportën, ju lutem."
+  en: "Your passport, please."
+  accept_en: ["The passport, please.", "Passport, please."]
+  feedback:
+    - when: ["pasaporta", "pasaportë"]
+      say: "You are asking for it, so it is the object: pasaportën, not {given}."
+  tags: [transport, politeness, definite.accusative]
+

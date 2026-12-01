@@ -1,0 +1,408 @@
+# In town
+- id: sq.w.ku
+  text: "ku"
+  en: ["where"]
+  pos: adverb
+  tags: [question]
+
+- id: sq.w.qytet
+  text: "qytet"
+  en: ["city", "town"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "qyteti" }
+  tags: [noun.masc, place]
+
+- id: sq.w.rruge
+  text: "rrugë"
+  en: ["road", "street"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "rruga" }
+  tags: [noun.fem, place]
+
+- id: sq.w.stacion
+  text: "stacion"
+  en: ["station"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "stacioni" }
+  tags: [noun.masc, place, transport]
+
+- id: sq.w.hotel
+  text: "hotel"
+  en: ["hotel"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "hoteli" }
+  tags: [noun.masc, place]
+
+- id: sq.w.ketu
+  text: "këtu"
+  en: ["here"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.atje
+  text: "atje"
+  en: ["there"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.ne-in
+  text: "në"
+  en: ["in", "at", "to"]
+  pos: preposition
+  tags: [preposition.ne]
+  note: "The noun after it usually stays in its basic form: në hotel, në punë."
+
+- id: sq.w.treg
+  text: "treg"
+  en: ["market"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "tregu" }
+  tags: [noun.masc, place]
+
+- id: sq.w.dyqan
+  text: "dyqan"
+  en: ["shop", "store"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "dyqani" }
+  tags: [noun.masc, place]
+
+- id: sq.w.banke
+  text: "bankë"
+  en: ["bank"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "banka" }
+  tags: [noun.fem, place]
+
+- id: sq.w.spital
+  text: "spital"
+  en: ["hospital"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "spitali" }
+  tags: [noun.masc, place]
+
+- id: sq.w.farmaci
+  text: "farmaci"
+  en: ["pharmacy"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "farmacia" }
+  tags: [noun.fem, place]
+
+- id: sq.w.afer
+  text: "afër"
+  en: ["near", "nearby", "close"]
+  pos: adverb
+  tags: [adverb, direction]
+
+
+# Directions
+- id: sq.w.majtas
+  text: "majtas"
+  en: ["left", "to the left"]
+  pos: adverb
+  tags: [direction]
+
+- id: sq.w.djathtas
+  text: "djathtas"
+  en: ["right", "to the right"]
+  pos: adverb
+  tags: [direction]
+
+- id: sq.w.drejt
+  text: "drejt"
+  en: ["straight", "straight ahead"]
+  pos: adverb
+  tags: [direction]
+
+- id: sq.w.larg
+  text: "larg"
+  en: ["far"]
+  pos: adverb
+  tags: [direction]
+
+- id: sq.w.shkoni
+  text: "shkoni"
+  en: ["go (formal)"]
+  pos: verb
+  tags: [verb.imperative, formal]
+  note: "To a friend: shko."
+
+- id: sq.w.pastaj
+  text: "pastaj"
+  en: ["then", "afterwards"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.kthehuni
+  text: "kthehuni"
+  en: ["turn (formal)"]
+  pos: verb
+  tags: [verb.imperative, formal]
+  note: "To a friend: kthehu."
+
+
+# Going places
+- id: sq.w.shkoj
+  text: "shkoj"
+  en: ["I go"]
+  pos: verb
+  forms: { fut_2sg: "shkosh", aor_1sg: "shkova", aor_2sg: "shkove", aor_3sg: "shkoi" }
+  tags: [verb.present]
+
+- id: sq.w.shkon
+  text: "shkon"
+  en: ["you go", "goes"]
+  pos: verb
+  tags: [verb.present]
+  note: "The same form for ti and for ai or ajo."
+
+- id: sq.w.pune
+  text: "punë"
+  en: ["work", "job"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "puna", def_acc: "punën" }
+  tags: [noun.fem]
+
+- id: sq.w.shkolle
+  text: "shkollë"
+  en: ["school"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "shkolla" }
+  tags: [noun.fem, place]
+
+- id: sq.w.plazh
+  text: "plazh"
+  en: ["beach"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "plazhi" }
+  tags: [noun.masc, place]
+
+- id: sq.w.det
+  text: "det"
+  en: ["sea"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "deti" }
+  tags: [noun.masc, place]
+
+- id: sq.w.shkojme
+  text: "shkojmë"
+  en: ["we go"]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.vij
+  text: "vij"
+  en: ["I come"]
+  pos: verb
+  forms: { fut_3sg: "vijë" }
+  tags: [verb.present]
+
+- id: sq.w.vjen
+  text: "vjen"
+  en: ["you come", "comes"]
+  pos: verb
+  tags: [verb.present]
+  note: "The same form for ti and for ai or ajo."
+
+- id: sq.w.te
+  text: "te"
+  en: ["to", "at (a person's place)"]
+  pos: preposition
+  tags: [preposition.te]
+  note: "Followed by the definite form: te nëna ime."
+
+- id: sq.w.makine
+  text: "makinë"
+  en: ["car"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "makina" }
+  tags: [noun.fem, transport]
+
+- id: sq.w.autobus
+  text: "autobus"
+  en: ["bus"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "autobusi" }
+  tags: [noun.masc, transport]
+
+- id: sq.w.tren
+  text: "tren"
+  en: ["train"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "treni" }
+  tags: [noun.masc, transport]
+
+- id: sq.w.me-kembe
+  text: "më këmbë"
+  en: ["on foot"]
+  pos: phrase
+  tags: [transport]
+
+
+# Tomorrow
+- id: sq.w.do-te
+  text: "do të"
+  en: ["will"]
+  pos: particle
+  tags: [verb.future]
+  note: "Put it before the verb to talk about the future: do të shkoj."
+
+- id: sq.w.neser
+  text: "nesër"
+  en: ["tomorrow"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.sot
+  text: "sot"
+  en: ["today"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.pushime
+  text: "pushime"
+  en: ["holidays", "vacation"]
+  pos: noun
+  gender: m
+  tags: [noun.masc, noun.plural]
+  note: "Me pushime means \"on holiday\"."
+
+- id: sq.w.jave
+  text: "javë"
+  en: ["week"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "java", def_acc: "javën" }
+  tags: [noun.fem]
+  note: "Javën tjetër is \"next week\"."
+
+- id: sq.w.udhetoj
+  text: "udhëtoj"
+  en: ["I travel"]
+  pos: verb
+  tags: [verb.present, transport]
+
+
+# Tickets
+- id: sq.w.bilete
+  text: "biletë"
+  en: ["ticket"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "bileta" }
+  tags: [noun.fem, transport]
+  note: "The plural is bileta."
+
+- id: sq.w.aeroport
+  text: "aeroport"
+  en: ["airport"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "aeroporti" }
+  tags: [noun.masc, place, transport]
+
+- id: sq.w.kur
+  text: "kur"
+  en: ["when"]
+  pos: adverb
+  tags: [question]
+
+- id: sq.w.niset
+  text: "niset"
+  en: ["leaves", "departs"]
+  pos: verb
+  tags: [verb.present, transport]
+
+- id: sq.w.mberrin
+  text: "mbërrin"
+  en: ["arrives"]
+  pos: verb
+  tags: [verb.present, transport]
+
+- id: sq.w.tirane
+  text: "Tiranë"
+  en: ["Tirana"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "Tirana" }
+  tags: [noun.fem, place]
+  note: "The capital of Albania."
+
+- id: sq.w.valixhe
+  text: "valixhe"
+  en: ["suitcase"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "valixhja" }
+  tags: [noun.fem, transport]
+
+- id: sq.w.vajtje-ardhje
+  text: "vajtje-ardhje"
+  en: ["return", "round trip"]
+  pos: noun
+  gender: f
+  tags: [noun.fem, transport]
+  note: "Literally \"going-coming\"."
+
+- id: sq.w.pasaporte
+  text: "pasaportë"
+  en: ["passport"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "pasaporta", def_acc: "pasaportën" }
+  tags: [noun.fem, transport]
+
+- id: sq.w.dhome
+  text: "dhomë"
+  en: ["room"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "dhoma" }
+  tags: [noun.fem, place]
+
+- id: sq.w.nate
+  text: "natë"
+  en: ["night"]
+  pos: noun
+  gender: f
+  forms: { pl: "net" }
+  tags: [noun.fem]
+  note: "The plural is irregular: dy net."
+
+- id: sq.w.i-hapur
+  text: "i hapur"
+  en: ["open"]
+  pos: adjective
+  forms: { f: "e hapur" }
+  tags: [adjective.agreement]
+
+- id: sq.w.i-mbyllur
+  text: "i mbyllur"
+  en: ["closed"]
+  pos: adjective
+  forms: { f: "e mbyllur" }
+  tags: [adjective.agreement]
+
+- id: sq.w.rezervim
+  text: "rezervim"
+  en: ["reservation", "booking"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "rezervimi" }
+  tags: [noun.masc, transport]
+

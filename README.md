@@ -88,20 +88,56 @@ The name blends *fjalë* and *slovo*, the Albanian and Slovak words for "word". 
 
 ## Features
 
-| | |
-| :-- | :-- |
-| 🧭 **A path to A2** | Six units per language: greetings, numbers, family, food, travel and daily routine, with a checkpoint test after each. |
-| 🧩 **Nine kinds of exercise** | Translate by typing or with word tiles, multiple choice, match pairs, listen and type, listen and choose, fill in the blank, choose the right ending, reorder a sentence, and speak. |
-| ✍️ **Fair answer checking** | Missing diacritics and small typos are accepted and the correct spelling is shown. Every listed alternative counts. Wrong answers say why: *"After z the noun is in the genitive: Slovenska, not Slovensko."* |
-| 🎨 **Grammar you can see** | Tip cards with colour-coded endings before the skills that need them, plus declension and conjugation tables in a reference section. |
-| 🧠 **Review that adapts** | Spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs). Words and grammar patterns you struggle with come back sooner. Daily review, a weak-words mode and a strength meter for every word. |
-| 🗣️ **Albanian, north and south** | Learn Standard Albanian, or northern Gheg as spoken in Kosovo (beta). Both forms are always accepted, and the differences are taught as patterns. |
-| 🔊 **Audio for everything** | Every word and sentence has audio with a slow-playback button. Native speakers can replace synthesized audio from a built-in recording mode. |
-| 🔥 **Motivation without pressure** | XP, daily goals, streaks with streak freezes, unit trophies, achievements, reminders at a time you choose, and Kami the chamois. |
-| 🔒 **Private by design** | No account, no ads, no analytics, no server. The Android release does not even request internet access. See [PRIVACY.md](PRIVACY.md). |
-| 📲 **Phone, tablet and browser** | Android, a web app that installs and works offline, and iOS once it can be built and tested. Move progress with a backup file or QR codes. |
-| ♿ **Accessible** | Screen reader labels, dynamic text size, feedback that never relies on colour alone, light and dark themes, reduced motion. |
-| 🌍 **Translated interface** | English, Albanian and Slovak. |
+<table>
+  <tr>
+    <td width="30%">🧭 <b>A path to A2</b></td>
+    <td>Six units per language: greetings, numbers, family, food, travel and daily routine, with a checkpoint test after each.</td>
+  </tr>
+  <tr>
+    <td width="30%">🧩 <b>Nine kinds of exercise</b></td>
+    <td>Translate by typing or with word tiles, multiple choice, match pairs, listen and type, listen and choose, fill in the blank, choose the right ending, reorder a sentence, and speak.</td>
+  </tr>
+  <tr>
+    <td width="30%">✍️ <b>Fair answer checking</b></td>
+    <td>Missing diacritics and small typos are accepted and the correct spelling is shown. Every listed alternative counts. Wrong answers say why: <i>"After z the noun is in the genitive: Slovenska, not Slovensko."</i></td>
+  </tr>
+  <tr>
+    <td width="30%">🎨 <b>Grammar you can see</b></td>
+    <td>Tip cards with colour-coded endings before the skills that need them, plus declension and conjugation tables in a reference section.</td>
+  </tr>
+  <tr>
+    <td width="30%">🧠 <b>Review that adapts</b></td>
+    <td>Spaced repetition with <a href="https://github.com/open-spaced-repetition/ts-fsrs">FSRS</a>. Words and grammar patterns you struggle with come back sooner. Daily review, a weak-words mode and a strength meter for every word.</td>
+  </tr>
+  <tr>
+    <td width="30%">🗣️ <b>Albanian, north and south</b></td>
+    <td>Learn Standard Albanian, or northern Gheg as spoken in Kosovo (beta). Both forms are always accepted, and the differences are taught as patterns.</td>
+  </tr>
+  <tr>
+    <td width="30%">🔊 <b>Audio for everything</b></td>
+    <td>Every word and sentence has audio with a slow-playback button. Native speakers can replace synthesized audio from a built-in recording mode.</td>
+  </tr>
+  <tr>
+    <td width="30%">🔥 <b>Motivation without pressure</b></td>
+    <td>XP, daily goals, streaks with streak freezes, unit trophies, achievements, reminders at a time you choose, and Kami the chamois.</td>
+  </tr>
+  <tr>
+    <td width="30%">🔒 <b>Private by design</b></td>
+    <td>No account, no ads, no analytics, no server. The Android release does not even request internet access. See <a href="PRIVACY.md">PRIVACY.md</a>.</td>
+  </tr>
+  <tr>
+    <td width="30%">📲 <b>Phone, tablet and browser</b></td>
+    <td>Android, a web app that installs and works offline, and iOS once it can be built and tested. Move progress with a backup file or QR codes.</td>
+  </tr>
+  <tr>
+    <td width="30%">♿ <b>Accessible</b></td>
+    <td>Screen reader labels, dynamic text size, feedback that never relies on colour alone, light and dark themes, reduced motion.</td>
+  </tr>
+  <tr>
+    <td width="30%">🌍 <b>Translated interface</b></td>
+    <td>English, Albanian and Slovak.</td>
+  </tr>
+</table>
 
 ### What each course teaches
 

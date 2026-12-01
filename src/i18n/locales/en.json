@@ -1,0 +1,308 @@
+{
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "gotIt": "Got it",
+    "earlier": "earlier",
+    "later": "later"
+  },
+  "tabs": {
+    "learn": "Learn",
+    "review": "Review",
+    "words": "Words",
+    "profile": "Profile"
+  },
+  "course": {
+    "sq": "Albanian",
+    "sqBody": "Shqip. Standard Albanian, with an option to learn northern Gheg speech.",
+    "sk": "Slovak",
+    "skBody": "Slovenčina. Six cases, one step at a time."
+  },
+  "mascot": {
+    "hello": "Kami the chamois, waving hello",
+    "cheer": "Kami the chamois, cheering"
+  },
+  "onboarding": {
+    "tagline": "Albanian and Slovak, one word at a time.",
+    "mascot": "This is Kami. Chamois climb the Tatras and the Albanian Alps, a few sure steps every day. So will you.",
+    "start": "Get started",
+    "chooseCourse": "What would you like to learn?",
+    "bothCourses": "You can study both. Switch courses any time from the Learn tab; each keeps its own progress.",
+    "chooseGoal": "Pick a daily goal",
+    "goalNote": "One lesson earns 10 to 15 XP. You can change your goal later.",
+    "begin": "Start learning"
+  },
+  "goal": {
+    "casual": "Casual",
+    "regular": "Regular",
+    "serious": "Serious",
+    "intense": "Intense",
+    "xpPerDay": "{{xp}} XP a day"
+  },
+  "home": {
+    "unit": "Unit {{n}}",
+    "optionalUnit": "Optional",
+    "checkpoint": "Checkpoint",
+    "locked": "Locked",
+    "ready": "Ready",
+    "passed": "Passed",
+    "lessonsDone": "{{done}} of {{total}} lessons done",
+    "switchCourse": "Course: {{course}}. Tap to switch.",
+    "streakDays_one": "{{count}} day streak",
+    "streakDays_other": "{{count}} day streak",
+    "goalProgress": "{{xp}} of {{goal}} XP today",
+    "dailyGoal": "Daily goal",
+    "goalDone": "Goal reached. See you tomorrow!",
+    "goalLeft_one": "{{count}} XP to go",
+    "goalLeft_other": "{{count}} XP to go",
+    "freezes_one": "{{count}} streak freeze.",
+    "freezes_other": "{{count}} streak freezes."
+  },
+  "skill": {
+    "lessonOf": "Lesson {{n}} of {{total}}",
+    "allDone": "All lessons done",
+    "start": "Start lesson",
+    "practiceAgain": "Practice again",
+    "readTip": "Tip: {{title}}"
+  },
+  "lesson": {
+    "check": "Check",
+    "continue": "Continue",
+    "close": "Leave lesson",
+    "progress": "Lesson progress",
+    "startLesson": "Start lesson",
+    "quitTitle": "Leave this lesson?",
+    "quitBody": "Your progress in this lesson will be lost.",
+    "quit": "Leave",
+    "keepGoing": "Keep going",
+    "specialKeys": "Special letters",
+    "insertLetter": "Insert {{letter}}"
+  },
+  "exercise": {
+    "translateTo": {
+      "sq": "Write this in Albanian",
+      "sk": "Write this in Slovak"
+    },
+    "translateToEnglish": "Write this in English",
+    "choose": "Choose the right meaning",
+    "match": "Match the pairs",
+    "listenType": "Type what you hear",
+    "listenChoose": "What did you hear?",
+    "fillBlank": "Fill in the blank",
+    "chooseEnding": "Choose the right form",
+    "reorder": "Put the words in order",
+    "speak": "Say this aloud",
+    "blank": "blank",
+    "typeAnswer": "Type your answer",
+    "typeEnglish": "Type in English",
+    "typeIn": {
+      "sq": "Type in Albanian",
+      "sk": "Type in Slovak",
+      "en": "Type in English"
+    },
+    "yourAnswer": "Your answer",
+    "tileAdd": "Adds this word to your answer",
+    "tileRemove": "Removes this word. Drag to move it.",
+    "tapToSpeak": "Tap the microphone and speak",
+    "listening": "Listening…",
+    "stopListening": "Stop listening",
+    "micDenied": "Fjalo needs microphone access for speaking exercises.",
+    "cantSpeak": "I can't speak right now"
+  },
+  "context": {
+    "formal": "formal",
+    "informal": "informal",
+    "plural": "to several people",
+    "female": "said by a woman",
+    "male": "said by a man"
+  },
+  "feedback": {
+    "correct": "Correct!",
+    "correctSpelling": "Correct. Mind the spelling:",
+    "correctTypo": "Correct, with a small typo:",
+    "correctOtherDialect": "Correct!",
+    "wrong": "Not quite",
+    "correctAnswer": "Correct answer",
+    "alsoCorrect": "Another way to say it",
+    "showWhy": "Show the explanation",
+    "hideWhy": "Hide the explanation",
+    "swipeUp": "Swipe up for the explanation"
+  },
+  "audio": {
+    "play": "Play audio",
+    "playSlow": "Play slowly",
+    "slow": "slow",
+    "comingSoon": "Audio coming soon",
+    "comingSoonSwap": "This item has no recording yet, so it is shown as text."
+  },
+  "complete": {
+    "lessonDone": "Lesson complete!",
+    "practiceDone": "Practice complete!",
+    "perfect": "Flawless!",
+    "unitDone": "Unit complete!",
+    "trophy": "You earned the unit trophy.",
+    "xp": "XP earned",
+    "accuracy": "Accuracy",
+    "streak_one": "Day streak",
+    "streak_other": "Day streak",
+    "goalReached": "Daily goal reached!"
+  },
+  "review": {
+    "title": "Review",
+    "daily": "Daily review",
+    "weak": "Weak words",
+    "start": "Start review",
+    "practiceWeak": "Practice weak words",
+    "dueCount_one": "{{count}} word due",
+    "dueCount_other": "{{count}} words due",
+    "weakCount_one": "{{count}} word needs work",
+    "weakCount_other": "{{count}} words need work",
+    "intro": "These words are about to slip away. A few minutes now saves relearning them later.",
+    "allCaughtUp": "You are all caught up. New words will show up here when they are due.",
+    "empty": "Finish your first lesson and your words will appear here for review.",
+    "nothingDue": "Nothing to review",
+    "noWeak": "No weak words",
+    "nothingDueBody": "Come back later, or learn something new on the path.",
+    "howItWorks": "Fjalo schedules each word with FSRS. Words you find hard come back sooner; words you know well wait longer."
+  },
+  "words": {
+    "title": "Words",
+    "learned": "{{learned}} of {{total}} words learned",
+    "search": "Search words",
+    "empty": "Words you learn will be listed here with their strength.",
+    "noMatch": "No words match your search.",
+    "sort": {
+      "weakest": "Weakest first",
+      "recent": "Recent",
+      "az": "A to Z"
+    },
+    "strength": {
+      "0": "Strength: new",
+      "1": "Strength: weak",
+      "2": "Strength: fair",
+      "3": "Strength: good",
+      "4": "Strength: strong"
+    }
+  },
+  "profile": {
+    "title": "Your progress",
+    "learning": "Learning {{course}}",
+    "streak": "Day streak",
+    "totalXp": "Total XP",
+    "words": "Words",
+    "trophies": "Unit trophies",
+    "achievements": "Achievements",
+    "earned": "earned",
+    "notEarned": "not earned yet",
+    "freezeHelp": "A freeze saves your streak if you miss a day. You earn one every 7 days, up to 2."
+  },
+  "achievements": {
+    "first_lesson": { "title": "First steps", "body": "Finish your first lesson." },
+    "ten_lessons": { "title": "Finding your feet", "body": "Finish 10 lessons." },
+    "fifty_lessons": { "title": "Sure-footed", "body": "Finish 50 lessons." },
+    "streak_3": { "title": "Three in a row", "body": "Keep a 3-day streak." },
+    "streak_7": { "title": "A full week", "body": "Keep a 7-day streak." },
+    "streak_30": { "title": "Mountain habit", "body": "Keep a 30-day streak." },
+    "words_50": { "title": "Fifty words", "body": "Learn 50 words." },
+    "words_200": { "title": "Word collector", "body": "Learn 200 words." },
+    "perfect_5": { "title": "Clean run", "body": "Finish 5 lessons without a mistake." },
+    "first_unit": { "title": "First summit", "body": "Pass your first unit checkpoint." },
+    "xp_1000": { "title": "Four digits", "body": "Earn 1000 XP." },
+    "both_courses": { "title": "Two valleys", "body": "Start both courses." }
+  },
+  "reference": {
+    "title": "Grammar reference",
+    "tips": "Grammar tips",
+    "dialects": "Dialect differences",
+    "dialectsIntro": "How northern (Gheg) speech differs from Standard Albanian. Both are understood across the country.",
+    "meaning": "Meaning"
+  },
+  "dialect": {
+    "title": "Which Albanian?",
+    "intro": "Albanian has two main dialect groups. Both are understood across Albania. Most words are the same, and you can switch at any time without losing progress.",
+    "standardTitle": "Southern (Tosk)",
+    "standardBody": "Standard Albanian, used in writing, media, and southern Albania.",
+    "ghegTitle": "Northern (Gheg)",
+    "ghegBody": "Spoken in northern Albania, Kosovo, North Macedonia, and Montenegro.",
+    "beta": "Beta",
+    "betaNote": "The Gheg course follows Kosovo (Prishtina-area) speech. It has not been reviewed by a native Gheg speaker yet, and Gheg items have no audio until someone records them.",
+    "sample": "Listen to a sample",
+    "choose": "Choose",
+    "short": { "standard": "Standard", "gheg": "Gheg" },
+    "otherForm": { "standard": "In Gheg", "gheg": "In Standard Albanian" },
+    "youUsed": { "standard": "You used the Gheg form", "gheg": "You used the standard form. In Gheg" }
+  },
+  "settings": {
+    "title": "Settings",
+    "dialect": "Albanian dialect",
+    "dialectChoice": "Dialect",
+    "showBoth": "Show both dialects",
+    "showBothHint": "Shows the other dialect's form under each answer.",
+    "exercises": "Exercises",
+    "listening": "Listening exercises",
+    "listeningHint": "Turn off when you cannot play sound.",
+    "speaking": "Speaking exercises",
+    "speakingHint": "Shown only when your device can recognize the language itself.",
+    "feedback": "Sound and motion",
+    "sounds": "Sound effects",
+    "haptics": "Vibration",
+    "animations": "Animations",
+    "animationsHint": "Also follows your system's reduced motion setting.",
+    "reminders": "Reminders",
+    "dailyReminder": "Daily reminder",
+    "reminderHint": "A notification from your own device. Nothing is sent anywhere.",
+    "reminderTime": "Remind me at",
+    "reminderDenied": "Notifications are turned off for Fjalo in your system settings.",
+    "typing": "Typing",
+    "diacritics": "Keyboard shortcuts for special letters",
+    "diacriticsMode": { "suffix": "Letter first", "deadkey": "Mark first", "off": "Off" },
+    "diacriticsHint": {
+      "suffix": "Type the letter, then the mark: e: gives ë, c, gives ç, a' gives á, c^ gives č.",
+      "deadkey": "Type the mark, then the letter: :e gives ë, ,c gives ç, 'a gives á, ^c gives č.",
+      "off": "Use the letter buttons above the answer box, or your own keyboard layout."
+    },
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "App language",
+    "data": "Your data",
+    "export": "Export progress",
+    "exportHint": "Saves a backup file you can keep or move to another phone.",
+    "import": "Import progress",
+    "importHint": "Restores from a backup file.",
+    "importTitle": "Replace your progress?",
+    "importWarning": "Importing replaces all progress on this device with the backup.",
+    "importConfirm": "Replace",
+    "importDone": "Progress restored.",
+    "importFailed": "Could not import",
+    "exportFailed": "Could not export your progress.",
+    "importError": {
+      "not_json": "That file is not a Fjalo backup.",
+      "not_backup": "That file is not a Fjalo backup.",
+      "too_new": "This backup was made by a newer version of Fjalo. Update the app and try again."
+    },
+    "transfer": "Transfer with QR codes",
+    "transferHint": "Move progress between your phone and browser. No server involved.",
+    "about": "About",
+    "privacy": "Fjalo works fully offline. It has no accounts, no analytics and no ads, and your data never leaves this device.",
+    "contentStatus": "Course content is marked as draft until a native speaker has reviewed it.",
+    "version": "Fjalo {{version}}"
+  },
+  "reminder": {
+    "channel": "Daily reminder",
+    "title": "Fjalo",
+    "messages": {
+      "0": "Five minutes on the trail? Kami is ready when you are.",
+      "1": "A few words today keep the streak alive.",
+      "2": "Your words are waiting for a quick review.",
+      "3": "One short lesson. That is all today asks.",
+      "4": "Kami found a new path. Want to take a look?",
+      "5": "Small steps every day reach the summit.",
+      "6": "Time for today's words?"
+    }
+  }
+}

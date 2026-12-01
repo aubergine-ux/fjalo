@@ -197,7 +197,11 @@
     "achievements": "Achievements",
     "earned": "earned",
     "notEarned": "not earned yet",
-    "freezeHelp": "A freeze saves your streak if you miss a day. You earn one every 7 days, up to 2."
+    "freezeHelp": "A freeze saves your streak if you miss a day. You earn one every 7 days, up to 2.",
+    "contentTitle": "Reviewed by native speakers",
+    "contentBody": "Lessons are drafts until a native speaker has checked them. If something looks wrong, please report it on GitHub.",
+    "ghegBeta": "Gheg is in beta: {{reviewed}} of {{total}} Gheg forms reviewed, {{recorded}} recorded.",
+    "ghegReviewed": "All {{total}} Gheg forms have been reviewed by a native speaker."
   },
   "achievements": {
     "first_lesson": {

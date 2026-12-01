@@ -259,7 +259,10 @@ function splitBlank(text: string, blank: string): { before: string; after: strin
 
 export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolved {
   const rand = ctx.rand ?? Math.random;
-  const { bundle, dialect } = ctx;
+  const { bundle } = ctx;
+  // Listening units for the other dialect pin the form shown, whatever the learner studies.
+  const dialect = ('dialect' in spec && spec.dialect) || ctx.dialect;
+  if (dialect !== ctx.dialect) ctx = { ...ctx, dialect };
 
   if (spec.type === 'match') {
     const pairs = spec.words.map((id) => {
@@ -284,7 +287,9 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
   const form = formOf(item, dialect);
   const audio = ctx.hasAudio(form.audio) ? form.audio : undefined;
   const en = englishOf(item).primary;
-  const base = { spec, itemId: item.id, form, cards: cardsFor(bundle, dialect, item.id) };
+  // Exercises in the other dialect train the ear; they do not move the learner's own word cards.
+  const foreign = 'dialect' in spec && !!spec.dialect;
+  const base = { spec, itemId: item.id, form, cards: foreign ? [] : cardsFor(bundle, dialect, item.id) };
 
   const asTranslate = (
     direction: 'to-target' | 'to-en',

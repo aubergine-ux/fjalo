@@ -54,16 +54,20 @@ export interface Sentence {
 export type Direction = 'to-target' | 'to-en';
 
 export type ExerciseSpec =
-  | { type: 'translate'; item: string; direction: Direction; input: 'tiles' | 'type'; distractors?: string[] }
-  | { type: 'choice'; item: string; direction: Direction; options: string[] }
+  | { type: 'translate'; item: string; direction: Direction; input: 'tiles' | 'type'; distractors?: string[]; dialect?: Dialect }
+  | { type: 'choice'; item: string; direction: Direction; options: string[]; dialect?: Dialect }
   | { type: 'match'; words: string[] }
-  | { type: 'listen_type'; item: string }
-  | { type: 'listen_choose'; item: string; options: string[] }
+  | { type: 'listen_type'; item: string; dialect?: Dialect }
+  | { type: 'listen_choose'; item: string; options: string[]; dialect?: Dialect }
   | { type: 'fill_blank'; item: string; blank: string; options?: string[]; tag?: string; explain?: string }
   | { type: 'choose_ending'; item: string; blank: string; options: string[]; tag: string; explain: string }
   | { type: 'reorder'; item: string }
   | { type: 'speak'; item: string };
 
+/**
+ * `dialect` on an exercise shows the item in that dialect whatever the learner studies.
+ * The "understanding the other dialect" units use it.
+ */
 export type ExerciseType = ExerciseSpec['type'];
 
 export interface Lesson {

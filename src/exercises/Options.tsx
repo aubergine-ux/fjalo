@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { T } from '../components/Text';
 import { playItem } from '../platform/audio';
 import { hapticTap } from '../platform/haptics';
@@ -21,7 +21,7 @@ interface Props {
   horizontal?: boolean;
 }
 
-/** Single-choice list. Options are numbered so number keys can pick them on a keyboard. */
+/** Single-choice list. In the browser, options are numbered so number keys can pick them. */
 export function Options({ options, value, onChange, disabled, reveal, horizontal }: Props) {
   const theme = useTheme();
   return (
@@ -47,11 +47,13 @@ export function Options({ options, value, onChange, disabled, reveal, horizontal
             }}
             style={[styles.option, horizontal && styles.chip, { borderColor: border, backgroundColor: bg }]}
           >
-            <View style={[styles.number, { borderColor: selected ? theme.primary : theme.border }]}>
-              <T variant="small" muted={!selected} color={selected ? theme.primary : undefined} bold>
-                {i + 1}
-              </T>
-            </View>
+            {Platform.OS === 'web' && (
+              <View style={[styles.number, { borderColor: selected ? theme.primary : theme.border }]}>
+                <T variant="small" muted={!selected} color={selected ? theme.primary : undefined} bold>
+                  {i + 1}
+                </T>
+              </View>
+            )}
             <T variant="large" style={styles.label}>
               {o.label}
             </T>

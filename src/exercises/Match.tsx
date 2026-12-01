@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSequence, withTiming } from 'react-native-reanimated';
 import { useTranslation } from 'react-i18next';
 import { useMotion } from '../components/motion';
@@ -50,9 +50,11 @@ function Card({ label, state, onPress, testID, number }: CardProps) {
         onPress={onPress}
         style={[styles.card, { borderColor: border, backgroundColor: bg, opacity: state === 'done' ? 0.55 : 1 }]}
       >
-        <T variant="small" muted style={styles.number}>
-          {number}
-        </T>
+        {Platform.OS === 'web' && (
+          <T variant="small" muted style={styles.number}>
+            {number}
+          </T>
+        )}
         <T variant="large" center style={styles.label}>
           {label}
         </T>

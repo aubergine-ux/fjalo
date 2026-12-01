@@ -20,6 +20,7 @@ function Header() {
   const { t } = useTranslation();
   const bundle = useCourse();
   const streak = useAppState((s) => s.streak);
+  const dialect = useAppState((s) => s.settings.dialect);
   const done = goalReached(streak);
   return (
     <View style={styles.header}>
@@ -31,6 +32,13 @@ function Header() {
         style={[styles.pill, { backgroundColor: theme.surface, borderColor: theme.border }]}
       >
         <T bold>{bundle ? t(`course.${bundle.id}`) : ''}</T>
+        {bundle?.id === 'sq' && dialect === 'gheg' && (
+          <View style={[styles.beta, { backgroundColor: theme.accentSoft }]}>
+            <T variant="small" bold color={theme.dark ? theme.accent : '#7A4A0E'}>
+              {t('dialect.short.gheg')} · {t('dialect.beta')}
+            </T>
+          </View>
+        )}
         <Ionicons name="chevron-down" size={16} color={theme.muted} />
       </Pressable>
       <View style={styles.headerRight}>
@@ -178,6 +186,7 @@ const styles = StyleSheet.create({
     borderRadius: radius.pill,
     borderWidth: 1.5,
   },
+  beta: { borderRadius: radius.pill, paddingHorizontal: space.sm, paddingVertical: 1 },
   unit: { gap: space.xl, marginBottom: space.xxl },
   unitCard: { borderRadius: radius.xl, borderWidth: 1, padding: space.lg, gap: space.xs },
   unitTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },

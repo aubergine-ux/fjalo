@@ -1,11 +1,13 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
+import { useMemo } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { Mascot } from '@/components/Mascot';
 import { ProgressBar } from '@/components/ProgressBar';
 import { Screen } from '@/components/Screen';
 import { T } from '@/components/Text';
+import { contentStatus, ghegIsBeta } from '@/content/status';
 import { ACHIEVEMENTS, GOAL_LEVELS, goalReached } from '@/engine/progress';
 import { useAppState } from '@/state/hooks';
 import { useCourse, usePath, useReviewCounts } from '@/state/selectors';
@@ -53,6 +55,8 @@ export default function ProfileScreen() {
   const path = usePath();
   const counts = useReviewCounts();
   const done = goalReached(streak);
+  const dialect = useAppState((s) => s.settings.dialect);
+  const status = useMemo(() => (bundle ? contentStatus(bundle) : null), [bundle]);
 
   return (
     <Screen testID="profile-screen" style={{ gap: space.lg }}>
@@ -166,6 +170,28 @@ export default function ProfileScreen() {
           })}
         </View>
       </View>
+
+      {status && (
+        <View testID="content-status" style={[styles.card, { backgroundColor: theme.surface, borderColor: theme.border }]}>
+          <T variant="label" muted>
+            {t('profile.contentTitle')}
+          </T>
+          <View style={styles.row}>
+            <ProgressBar value={status.total ? status.reviewed / status.total : 0} color={theme.correct} height={8} label={t('profile.contentTitle')} />
+            <T bold>
+              {status.reviewed}/{status.total}
+            </T>
+          </View>
+          <T variant="small" muted>
+            {t('profile.contentBody')}
+          </T>
+          {bundle?.id === 'sq' && dialect === 'gheg' && (
+            <T variant="small" muted>
+              {ghegIsBeta(status) ? t('profile.ghegBeta', status.gheg) : t('profile.ghegReviewed', status.gheg)}
+            </T>
+          )}
+        </View>
+      )}
 
       <View style={{ gap: space.sm }}>
         <LinkRow testID="open-reference" icon="grid-outline" label={t('reference.title')} onPress={() => router.push('/reference')} />

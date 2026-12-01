@@ -1,0 +1,125 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.food-drink
+    title: Food and drink
+    icon: food
+    lessons:
+      - id: sk.l.food-1
+        words: [sk.w.voda, sk.w.kava, sk.w.caj, sk.w.mlieko, sk.w.chlieb, sk.w.pivo, sk.w.vino]
+        sentences: [sk.s.food-001, sk.s.food-002, sk.s.food-003, sk.s.food-004, sk.s.food-005, sk.s.food-006, sk.s.food-007, sk.s.food-008]
+      - id: sk.l.food-2
+        words: [sk.w.jem, sk.w.jes, sk.w.pijem, sk.w.pijes, sk.w.co, sk.w.alebo, sk.w.maso]
+        sentences: [sk.s.food-010, sk.s.food-011, sk.s.food-012, sk.s.food-013, sk.s.food-014, sk.s.food-015, sk.s.food-016, sk.s.food-017, sk.s.food-018]
+
+  - id: sk.sk.food-objects
+    title: What you eat and drink
+    icon: tag
+    tip: sk.g.accusative-things
+    lessons:
+      - id: sk.l.food-3
+        words: [sk.w.syr, sk.w.ryba, sk.w.polievka, sk.w.salat, sk.w.ryza, sk.w.zemiaky, sk.w.jablko]
+        sentences: [sk.s.food-020, sk.s.food-021, sk.s.food-022, sk.s.food-023, sk.s.food-024, sk.s.food-025, sk.s.food-026, sk.s.food-027]
+      - id: sk.l.food-4
+        sentences: [sk.s.food-030, sk.s.food-031, sk.s.food-032, sk.s.food-033, sk.s.food-034, sk.s.food-035, sk.s.food-036]
+        exercises:
+          - type: choose_ending
+            item: sk.s.food-014
+            blank: kávu
+            options: [káva, kávy]
+            tag: case.accusative
+            explain: "The object of a verb is in the accusative. Feminine -a becomes -u: káva, kávu."
+          - type: choose_ending
+            item: sk.s.food-020
+            blank: rybu
+            options: [ryba, ryby]
+            tag: case.accusative
+            explain: "The object of a verb is in the accusative. Feminine -a becomes -u: ryba, rybu."
+          - type: choose_ending
+            item: sk.s.food-022
+            blank: šalát
+            options: [šalátu, šalátom]
+            tag: case.accusative
+            explain: "Masculine nouns for things do not change in the accusative: šalát. Only people and animals add -a."
+          - type: choose_ending
+            item: sk.s.food-030
+            blank: mlieko
+            options: [mlieka, mliekom]
+            tag: case.accusative
+            explain: "Neuter nouns never change in the accusative: mlieko."
+
+  - id: sk.sk.ordering
+    title: Ordering
+    icon: cafe
+    lessons:
+      - id: sk.l.order-1
+        words: [sk.w.chcem, sk.w.chcete, sk.w.prosim-si, sk.w.dam-si, sk.w.ucet, sk.w.este]
+        sentences: [sk.s.food-040, sk.s.food-041, sk.s.food-042, sk.s.food-043, sk.s.food-044, sk.s.food-045, sk.s.food-046, sk.s.food-047, sk.s.food-048]
+      - id: sk.l.order-2
+        words: [sk.w.ranajky, sk.w.obed, sk.w.vecera, sk.w.hladny, sk.w.smadny, sk.w.dnes, sk.w.na]
+        sentences: [sk.s.food-050, sk.s.food-051, sk.s.food-052, sk.s.food-053, sk.s.food-054, sk.s.food-055, sk.s.food-056, sk.s.food-057]
+        exercises:
+          - type: choose_ending
+            item: sk.s.food-055
+            blank: večeru
+            options: [večera, večery]
+            tag: case.accusative
+            explain: "Na meaning \"for\" a meal takes the accusative: na večeru."
+
+  - id: sk.sk.likes
+    title: I like it
+    icon: heart
+    tip: sk.g.rad
+    lessons:
+      - id: sk.l.likes-1
+        words: [sk.w.rad, sk.w.chuti, sk.w.paci-sa-mi, sk.w.mi, sk.w.ovocie, sk.w.zelenina]
+        sentences: [sk.s.food-060, sk.s.food-061, sk.s.food-062, sk.s.food-063, sk.s.food-064, sk.s.food-065, sk.s.food-066, sk.s.food-067, sk.s.food-068]
+        exercises:
+          - type: choose_ending
+            item: sk.s.food-060
+            blank: kávu
+            options: [káva, kávy]
+            tag: case.accusative
+            explain: "Mám rád works like mám: the thing you like is the object, in the accusative. Mám rád kávu."
+
+  - id: sk.sk.with
+    title: With milk
+    icon: cart
+    tip: sk.g.instrumental
+    lessons:
+      - id: sk.l.with-1
+        words: [sk.w.s, sk.w.cukor, sk.w.citron, sk.w.bez, sk.w.maslo, sk.w.dzus]
+        sentences: [sk.s.food-070, sk.s.food-071, sk.s.food-072, sk.s.food-073, sk.s.food-074, sk.s.food-075, sk.s.food-076, sk.s.food-077, sk.s.food-078]
+      - id: sk.l.with-2
+        sentences: [sk.s.food-080, sk.s.food-081, sk.s.food-082, sk.s.food-083, sk.s.food-084, sk.s.food-085]
+        exercises:
+          - type: choose_ending
+            item: sk.s.food-080
+            blank: mliekom
+            options: [mlieko, mlieka]
+            tag: case.instrumental
+            explain: "S (with) takes the instrumental. Masculine and neuter nouns end in -om: s mliekom."
+          - type: choose_ending
+            item: sk.s.food-078
+            blank: ryžou
+            options: [ryža, ryžu]
+            tag: case.instrumental
+            explain: "S (with) takes the instrumental. Feminine nouns end in -ou: s ryžou."
+          - type: choose_ending
+            item: sk.s.food-072
+            blank: cukrom
+            options: [cukor, cukru]
+            tag: case.instrumental
+            explain: "S (with) takes the instrumental: s cukrom. The o of cukor drops out when an ending is added."
+          - type: fill_blank
+            item: sk.s.food-081
+            blank: so
+            options: [s, zo]
+            tag: preposition.s
+            explain: "Before s, z, š and ž, s becomes so: so šalátom, so syrom."
+          - type: choose_ending
+            item: sk.s.food-075
+            blank: cukru
+            options: [cukor, cukrom]
+            tag: case.genitive
+            explain: "Bez (without) takes the genitive, like z: bez cukru."

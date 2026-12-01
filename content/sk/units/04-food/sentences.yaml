@@ -1,0 +1,653 @@
+# Food and drink
+- id: sk.s.food-001
+  text: To je dobrá káva.
+  en: This is good coffee.
+  accept: [Je to dobrá káva.]
+  accept_en: [That is good coffee., It is good coffee., This is a good coffee.]
+  feedback:
+    - when: [dobrý, dobré]
+      say: "Káva is feminine, so the adjective ends in -á: dobrá káva."
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-002
+  text: To je dobrý čaj.
+  en: This is good tea.
+  accept: [Je to dobrý čaj.]
+  accept_en: [That is good tea., It is good tea., This is a good tea.]
+  feedback:
+    - when: [dobrá, dobré]
+      say: "Čaj is masculine, so the adjective ends in -ý: dobrý čaj."
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-003
+  text: To je dobré víno.
+  en: This is good wine.
+  accept: [Je to dobré víno.]
+  accept_en: [That is good wine., It is good wine., This is a good wine.]
+  feedback:
+    - when: [dobrý, dobrá]
+      say: "Víno is neuter, so the adjective ends in -é: dobré víno."
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-004
+  text: Chlieb a voda.
+  en: Bread and water.
+  tags: [food, drink, conjunction]
+
+- id: sk.s.food-005
+  text: Mlieko je dobré.
+  en: Milk is good.
+  accept_en: [The milk is good.]
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-006
+  text: Pivo je lacné.
+  en: Beer is cheap.
+  accept_en: [The beer is cheap.]
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-007
+  text: Víno je drahé.
+  en: Wine is expensive.
+  accept_en: [The wine is expensive.]
+  tags: [statement, adjective.agreement, drink]
+
+- id: sk.s.food-008
+  text: Voda nie je drahá.
+  en: Water is not expensive.
+  accept_en: [The water is not expensive.]
+  feedback:
+    - when: [drahý, drahé]
+      say: "Voda is feminine, so the adjective ends in -á: drahá."
+  tags: [statement, negation, adjective.agreement, drink]
+
+- id: sk.s.food-010
+  text: Čo ješ?
+  en: What are you eating?
+  context: informal
+  accept: [Čo ty ješ?]
+  accept_en: [What do you eat?]
+  tags: [question, verb.present, food, informal]
+
+- id: sk.s.food-011
+  text: Jem chlieb.
+  en: I am eating bread.
+  accept: [Ja jem chlieb.]
+  accept_en: [I eat bread.]
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-012
+  text: Čo piješ?
+  en: What are you drinking?
+  context: informal
+  accept: [Čo ty piješ?]
+  accept_en: [What do you drink?]
+  tags: [question, verb.present, drink, informal]
+
+- id: sk.s.food-013
+  text: Pijem vodu.
+  en: I am drinking water.
+  accept: [Ja pijem vodu.]
+  accept_en: [I drink water.]
+  feedback:
+    - when: [voda]
+      say: "What you drink is the object, so it is in the accusative: vodu, not {given}."
+  tags: [statement, verb.present, drink, case.accusative]
+
+- id: sk.s.food-014
+  text: Pijem kávu.
+  en: I am drinking coffee.
+  accept: [Ja pijem kávu.]
+  accept_en: [I drink coffee., I am having coffee.]
+  feedback:
+    - when: [káva]
+      say: "What you drink is the object, so it is in the accusative: kávu, not {given}."
+  tags: [statement, verb.present, drink, case.accusative]
+
+- id: sk.s.food-015
+  text: Piješ kávu alebo čaj?
+  en: Do you drink coffee or tea?
+  context: informal
+  accept: [Piješ čaj alebo kávu?]
+  accept_en: [Are you drinking coffee or tea?, Do you drink tea or coffee?]
+  feedback:
+    - when: [káva]
+      say: "What you drink is the object, so it is in the accusative: kávu."
+  tags: [question, verb.present, drink, case.accusative, informal, conjunction]
+
+- id: sk.s.food-016
+  text: Nejem mäso.
+  en: I do not eat meat.
+  accept: [Ja nejem mäso., Mäso nejem.]
+  accept_en: [I am not eating meat.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nejem."
+  tags: [statement, negation, verb.present, food]
+
+- id: sk.s.food-017
+  text: Nepijem pivo.
+  en: I do not drink beer.
+  accept: [Ja nepijem pivo., Pivo nepijem.]
+  accept_en: [I am not drinking beer.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nepijem."
+  tags: [statement, negation, verb.present, drink]
+
+- id: sk.s.food-018
+  text: Jem mäso a pijem víno.
+  en: I eat meat and drink wine.
+  accept_en: [I am eating meat and drinking wine., I eat meat and I drink wine.]
+  tags: [statement, verb.present, food, drink, conjunction]
+
+# Objects: the accusative
+- id: sk.s.food-020
+  text: Jem rybu.
+  en: I am eating fish.
+  accept: [Ja jem rybu.]
+  accept_en: [I eat fish., I am eating a fish.]
+  feedback:
+    - when: [ryba]
+      say: "What you eat is the object, so it is in the accusative: rybu, not {given}."
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-021
+  text: Jem polievku.
+  en: I am eating soup.
+  accept: [Ja jem polievku.]
+  accept_en: [I eat soup., I am having soup.]
+  feedback:
+    - when: [polievka]
+      say: "What you eat is the object, so it is in the accusative: polievku, not {given}."
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-022
+  text: Jem šalát.
+  en: I am eating salad.
+  accept: [Ja jem šalát.]
+  accept_en: [I eat salad., I am eating a salad., I am having a salad.]
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-023
+  text: Jem ryžu a mäso.
+  en: I am eating rice and meat.
+  accept: [Jem mäso a ryžu.]
+  accept_en: [I eat rice and meat., I am eating meat and rice.]
+  feedback:
+    - when: [ryža]
+      say: "What you eat is the object, so it is in the accusative: ryžu."
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-024
+  text: Jem zemiaky.
+  en: I am eating potatoes.
+  accept: [Ja jem zemiaky.]
+  accept_en: [I eat potatoes.]
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-025
+  text: Jem jablko.
+  en: I am eating an apple.
+  accept: [Ja jem jablko.]
+  accept_en: [I eat an apple.]
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-026
+  text: Ješ syr?
+  en: Do you eat cheese?
+  context: informal
+  accept: [Ty ješ syr?]
+  accept_en: [Are you eating cheese?]
+  tags: [question, verb.present, food, informal]
+
+- id: sk.s.food-027
+  text: Áno, jem syr a chlieb.
+  en: Yes, I eat cheese and bread.
+  accept: ["Áno, jem chlieb a syr."]
+  accept_en: ["Yes, I am eating cheese and bread.", "Yes, I eat bread and cheese."]
+  tags: [statement, verb.present, food]
+
+- id: sk.s.food-030
+  text: Pijem mlieko.
+  en: I am drinking milk.
+  accept: [Ja pijem mlieko.]
+  accept_en: [I drink milk.]
+  tags: [statement, verb.present, drink, case.accusative]
+
+- id: sk.s.food-031
+  text: Piješ víno?
+  en: Do you drink wine?
+  context: informal
+  accept: [Ty piješ víno?]
+  accept_en: [Are you drinking wine?]
+  tags: [question, verb.present, drink, informal]
+
+- id: sk.s.food-032
+  text: Jem polievku a chlieb.
+  en: I am eating soup and bread.
+  accept: [Jem chlieb a polievku.]
+  accept_en: [I eat soup and bread., I am having soup and bread.]
+  feedback:
+    - when: [polievka]
+      say: "What you eat is the object, so it is in the accusative: polievku."
+  tags: [statement, verb.present, food, case.accusative]
+
+- id: sk.s.food-033
+  text: Nejem rybu.
+  en: I do not eat fish.
+  accept: [Ja nejem rybu., Rybu nejem., Nejem ryby.]
+  accept_en: [I am not eating fish., I am not eating the fish.]
+  feedback:
+    - when: [ryba]
+      say: "The fish is still the object, so it is in the accusative: rybu."
+  tags: [statement, negation, verb.present, food, case.accusative]
+
+- id: sk.s.food-034
+  text: Pijem čaj, nie kávu.
+  en: I am drinking tea, not coffee.
+  accept_en: ["I drink tea, not coffee."]
+  feedback:
+    - when: [káva]
+      say: "Coffee is still an object here, so it is in the accusative: kávu."
+  tags: [statement, negation, verb.present, drink, case.accusative]
+
+- id: sk.s.food-035
+  text: Peter pije pivo.
+  en: Peter is drinking beer.
+  accept_en: [Peter drinks beer., Peter is drinking a beer.]
+  tags: [statement, verb.present, drink, case.accusative]
+
+- id: sk.s.food-036
+  text: Jana pije vodu.
+  en: Jana is drinking water.
+  accept_en: [Jana drinks water.]
+  feedback:
+    - when: [voda]
+      say: "What she drinks is the object, so it is in the accusative: vodu."
+  tags: [statement, verb.present, drink, case.accusative]
+
+# Ordering
+- id: sk.s.food-040
+  text: Čo si dáte?
+  en: What will you have?
+  context: formal
+  accept: [Čo si prosíte?, Čo si želáte?]
+  accept_en: [What would you like?, What are you having?, What can I get you?]
+  tags: [question, food, formal]
+
+- id: sk.s.food-041
+  text: Dám si kávu.
+  en: I will have a coffee.
+  accept: ["Dám si kávu, prosím.", "Ja si dám kávu."]
+  accept_en: [I will have coffee., I am having a coffee., I will take a coffee.]
+  feedback:
+    - when: [káva]
+      say: "What you order is the object, so it is in the accusative: kávu."
+  tags: [statement, food, drink, case.accusative]
+
+- id: sk.s.food-042
+  text: Prosím si čaj.
+  en: I would like a tea.
+  accept: ["Čaj, prosím."]
+  accept_en: [I would like tea., I would like some tea., "A tea, please."]
+  tags: [statement, politeness, drink, case.accusative]
+
+- id: sk.s.food-043
+  text: Prosím si jedno pivo.
+  en: I would like one beer.
+  accept: ["Jedno pivo, prosím."]
+  accept_en: [I would like a beer., "One beer, please."]
+  feedback:
+    - when: [jeden, jedna]
+      say: "Pivo is neuter, so one is jedno: jedno pivo."
+  tags: [statement, politeness, drink, numeral]
+
+- id: sk.s.food-044
+  text: Chcem vodu.
+  en: I want water.
+  accept: [Ja chcem vodu.]
+  accept_en: [I want some water.]
+  feedback:
+    - when: [voda]
+      say: "What you want is the object, so it is in the accusative: vodu."
+  tags: [statement, verb.chciet, drink, case.accusative]
+
+- id: sk.s.food-045
+  text: Chcete kávu alebo čaj?
+  en: Do you want coffee or tea?
+  context: formal
+  accept: [Chcete čaj alebo kávu?]
+  accept_en: [Would you like coffee or tea?, Do you want tea or coffee?]
+  feedback:
+    - when: [chceš]
+      say: "Chceš goes with ty. The polite form is chcete."
+  tags: [question, verb.chciet, drink, formal, conjunction]
+
+- id: sk.s.food-046
+  text: Ešte jedno pivo, prosím.
+  en: Another beer, please.
+  accept: ["Prosím si ešte jedno pivo."]
+  accept_en: ["One more beer, please.", "Another one beer, please."]
+  tags: [politeness, drink, numeral]
+
+- id: sk.s.food-047
+  text: Účet, prosím.
+  en: The bill, please.
+  accept: [Prosím si účet.]
+  accept_en: ["The check, please.", "Bill, please.", "Check, please."]
+  tags: [politeness]
+
+- id: sk.s.food-048
+  text: Nechcem mäso.
+  en: I do not want meat.
+  accept: [Ja nechcem mäso., Mäso nechcem.]
+  accept_en: [I do not want any meat.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nechcem."
+  tags: [statement, negation, verb.chciet, food]
+
+- id: sk.s.food-050
+  text: Som hladný.
+  en: I am hungry.
+  context: male
+  accept: [Som hladná., Ja som hladný., Ja som hladná.]
+  tags: [statement, adjective.agreement, verb.byt]
+
+- id: sk.s.food-051
+  text: Som smädná.
+  en: I am thirsty.
+  context: female
+  accept: [Som smädný., Ja som smädná., Ja som smädný.]
+  tags: [statement, adjective.agreement, verb.byt]
+
+- id: sk.s.food-052
+  text: Čo je dnes na obed?
+  en: What is for lunch today?
+  accept: [Čo je na obed dnes?, Čo dnes je na obed?]
+  accept_en: [What is there for lunch today?, What is today for lunch?]
+  tags: [question, food, preposition.na]
+
+- id: sk.s.food-053
+  text: Na obed je polievka a ryba.
+  en: There is soup and fish for lunch.
+  accept: [Na obed je ryba a polievka.]
+  accept_en: [For lunch there is soup and fish., Lunch is soup and fish., For lunch we have soup and fish.]
+  tags: [statement, food, preposition.na]
+
+- id: sk.s.food-054
+  text: Na raňajky jem chlieb a syr.
+  en: I eat bread and cheese for breakfast.
+  accept: [Jem chlieb a syr na raňajky., Na raňajky jem syr a chlieb.]
+  accept_en: [For breakfast I eat bread and cheese., I have bread and cheese for breakfast., For breakfast I have bread and cheese.]
+  tags: [statement, verb.present, food, preposition.na]
+
+- id: sk.s.food-055
+  text: Na večeru chcem šalát.
+  en: I want salad for dinner.
+  accept: [Chcem šalát na večeru.]
+  accept_en: [For dinner I want salad., I want a salad for dinner., For dinner I want a salad.]
+  feedback:
+    - when: [večera]
+      say: "Na (for) takes the accusative: na večeru, not na {given}."
+  tags: [statement, verb.chciet, food, preposition.na, case.accusative]
+
+- id: sk.s.food-056
+  text: Čo chceš na večeru?
+  en: What do you want for dinner?
+  context: informal
+  accept: [Čo chceš na večeru ty?, Čo na večeru chceš?]
+  accept_en: [What would you like for dinner?]
+  feedback:
+    - when: [večera]
+      say: "Na (for) takes the accusative: na večeru."
+    - when: [chcete]
+      say: "Chcete goes with vy, the polite form. To a friend, say chceš."
+  tags: [question, verb.chciet, food, preposition.na, case.accusative, informal]
+
+- id: sk.s.food-057
+  text: Si hladný?
+  en: Are you hungry?
+  context: informal
+  accept: [Si hladná?, Ty si hladný?, Ty si hladná?]
+  tags: [question, adjective.agreement, verb.byt, informal]
+
+# I like it
+- id: sk.s.food-060
+  text: Mám rád kávu.
+  en: I like coffee.
+  context: male
+  accept: [Mám rada kávu., Ja mám rád kávu., Kávu mám rád., Kávu mám rada.]
+  feedback:
+    - when: [káva]
+      say: "What you like is the object of mám, so it is in the accusative: kávu."
+    - say: "Mám rád is literally \"I have gladly\". A man says rád, a woman says rada."
+  tags: [statement, likes, drink, case.accusative]
+
+- id: sk.s.food-061
+  text: Mám rada čaj.
+  en: I like tea.
+  context: female
+  accept: [Mám rád čaj., Ja mám rada čaj., Čaj mám rada., Čaj mám rád.]
+  feedback:
+    - say: "Mám rád is literally \"I have gladly\". A man says rád, a woman says rada."
+  tags: [statement, likes, drink]
+
+- id: sk.s.food-062
+  text: Máš rád víno?
+  en: Do you like wine?
+  context: informal
+  accept: [Máš rada víno?, Ty máš rád víno?, Ty máš rada víno?]
+  tags: [question, likes, drink, informal]
+
+- id: sk.s.food-063
+  text: Nemám rád mlieko.
+  en: I do not like milk.
+  context: male
+  accept: [Nemám rada mlieko., Ja nemám rád mlieko., Mlieko nemám rád., Mlieko nemám rada.]
+  feedback:
+    - when: [nie]
+      say: "Only the verb is negated, with ne-: nemám rád."
+  tags: [statement, negation, likes, drink]
+
+- id: sk.s.food-064
+  text: Chutí mi to.
+  en: It tastes good.
+  accept: [To mi chutí.]
+  accept_en: [I like it., It is tasty., This tastes good., I like the taste., It tastes good to me.]
+  tags: [statement, likes, food]
+
+- id: sk.s.food-065
+  text: Polievka mi chutí.
+  en: I like the soup.
+  accept: [Chutí mi polievka., Tá polievka mi chutí.]
+  accept_en: [The soup tastes good., The soup is tasty., I like this soup.]
+  feedback:
+    - when: [polievku]
+      say: "With chutí, the food is the subject, so it stays in the basic form: polievka mi chutí."
+  tags: [statement, likes, food]
+
+- id: sk.s.food-066
+  text: Páči sa mi to.
+  en: I like it.
+  accept: [To sa mi páči.]
+  accept_en: [I like this., I like that.]
+  feedback:
+    - when: [chutí]
+      say: "Chutí is only about taste. For anything else you like, say páči sa mi."
+  tags: [statement, likes, reflexive]
+
+- id: sk.s.food-067
+  text: Mám rada ovocie a zeleninu.
+  en: I like fruit and vegetables.
+  context: female
+  accept: [Mám rád ovocie a zeleninu., Mám rada zeleninu a ovocie., Mám rád zeleninu a ovocie.]
+  feedback:
+    - when: [zelenina]
+      say: "What you like is the object of mám, so it is in the accusative: zeleninu."
+  tags: [statement, likes, food, case.accusative]
+
+- id: sk.s.food-068
+  text: Slovensko sa mi páči.
+  en: I like Slovakia.
+  accept: [Páči sa mi Slovensko., Páči sa mi na Slovensku.]
+  feedback:
+    - when: [Slovenska]
+      say: "With páči sa mi, the thing you like is the subject, so it stays in the basic form: Slovensko."
+  tags: [statement, likes, reflexive, country]
+
+# With milk
+- id: sk.s.food-070
+  text: Prosím si kávu s mliekom.
+  en: I would like a coffee with milk.
+  accept: ["Kávu s mliekom, prosím."]
+  accept_en: [I would like coffee with milk., "A coffee with milk, please.", I would like a white coffee.]
+  feedback:
+    - when: [mlieko, mlieka]
+      say: "After s (with) the noun is in the instrumental: s mliekom, not s {given}."
+  tags: [statement, politeness, drink, preposition.s, case.instrumental]
+
+- id: sk.s.food-071
+  text: Dám si čaj s citrónom.
+  en: I will have tea with lemon.
+  accept: ["Dám si čaj s citrónom, prosím."]
+  accept_en: [I will have a tea with lemon., I am having tea with lemon.]
+  feedback:
+    - when: [citrón, citróna]
+      say: "After s (with) the noun is in the instrumental: s citrónom, not s {given}."
+  tags: [statement, drink, preposition.s, case.instrumental]
+
+- id: sk.s.food-072
+  text: Pijem kávu s cukrom.
+  en: I drink coffee with sugar.
+  accept: [Kávu pijem s cukrom.]
+  accept_en: [I am drinking coffee with sugar., I take my coffee with sugar.]
+  feedback:
+    - when: [cukor, cukru]
+      say: "After s (with) the noun is in the instrumental: s cukrom, not s {given}."
+  tags: [statement, verb.present, drink, preposition.s, case.instrumental]
+
+- id: sk.s.food-073
+  text: Jem chlieb s maslom.
+  en: I am eating bread with butter.
+  accept_en: [I eat bread with butter., I am eating bread and butter., I eat bread and butter.]
+  feedback:
+    - when: [maslo, masla]
+      say: "After s (with) the noun is in the instrumental: s maslom, not s {given}."
+  tags: [statement, verb.present, food, preposition.s, case.instrumental]
+
+- id: sk.s.food-074
+  text: Chlieb so syrom, prosím.
+  en: Bread with cheese, please.
+  accept: ["Prosím si chlieb so syrom."]
+  accept_en: ["Bread and cheese, please."]
+  feedback:
+    - when: [s]
+      say: "Before s, z, š and ž the preposition gets a vowel so it can be pronounced: so syrom."
+    - when: [syr, syra]
+      say: "After s (with) the noun is in the instrumental: so syrom."
+  tags: [politeness, food, preposition.s, case.instrumental]
+
+- id: sk.s.food-075
+  text: Pijem čaj bez cukru.
+  en: I drink tea without sugar.
+  accept: [Čaj pijem bez cukru.]
+  accept_en: [I am drinking tea without sugar., I take my tea without sugar.]
+  feedback:
+    - when: [cukor, cukrom]
+      say: "Bez (without) takes the genitive: bez cukru, not bez {given}."
+  tags: [statement, verb.present, drink, case.genitive]
+
+- id: sk.s.food-076
+  text: Kávu bez mlieka, prosím.
+  en: Coffee without milk, please.
+  accept: ["Prosím si kávu bez mlieka."]
+  accept_en: ["A coffee without milk, please.", "Black coffee, please."]
+  feedback:
+    - when: [mlieko, mliekom]
+      say: "Bez (without) takes the genitive: bez mlieka, not bez {given}."
+    - when: [káva]
+      say: "You are asking for the coffee, so it is in the accusative: kávu."
+  tags: [politeness, drink, case.genitive, case.accusative]
+
+- id: sk.s.food-077
+  text: Prosím si džús.
+  en: I would like a juice.
+  accept: ["Džús, prosím."]
+  accept_en: [I would like juice., I would like some juice., "A juice, please."]
+  tags: [statement, politeness, drink]
+
+- id: sk.s.food-078
+  text: Dám si rybu s ryžou.
+  en: I will have fish with rice.
+  accept: ["Dám si rybu s ryžou, prosím."]
+  accept_en: [I will have the fish with rice., I am having fish with rice., I will have fish and rice.]
+  feedback:
+    - when: [ryža, ryžu]
+      say: "After s (with) the noun is in the instrumental. Feminine -a becomes -ou: s ryžou."
+    - when: [ryba]
+      say: "What you order is the object, so it is in the accusative: rybu."
+  tags: [statement, food, preposition.s, case.instrumental, case.accusative]
+
+- id: sk.s.food-080
+  text: Pijem čaj s mliekom.
+  en: I drink tea with milk.
+  accept: [Čaj pijem s mliekom.]
+  accept_en: [I am drinking tea with milk., I take my tea with milk.]
+  feedback:
+    - when: [mlieko, mlieka]
+      say: "After s (with) the noun is in the instrumental: s mliekom."
+  tags: [statement, verb.present, drink, preposition.s, case.instrumental]
+
+- id: sk.s.food-081
+  text: Jem mäso so šalátom.
+  en: I am eating meat with salad.
+  accept_en: [I eat meat with salad., I am having meat with salad., I am eating meat with a salad.]
+  feedback:
+    - when: [s]
+      say: "Before s, z, š and ž the preposition gets a vowel so it can be pronounced: so šalátom."
+    - when: [šalát, šalátu]
+      say: "After s (with) the noun is in the instrumental: so šalátom."
+  tags: [statement, verb.present, food, preposition.s, case.instrumental]
+
+- id: sk.s.food-082
+  text: Dám si polievku s chlebom.
+  en: I will have soup with bread.
+  accept: ["Dám si polievku s chlebom, prosím."]
+  accept_en: [I will have the soup with bread., I am having soup with bread., I will have soup and bread.]
+  feedback:
+    - when: [chlieb, chleba]
+      say: "After s (with) the noun is in the instrumental: s chlebom. The ie of chlieb shortens to e."
+  tags: [statement, food, preposition.s, case.instrumental, case.accusative]
+
+- id: sk.s.food-083
+  text: Jem zemiaky s maslom.
+  en: I am eating potatoes with butter.
+  accept_en: [I eat potatoes with butter.]
+  feedback:
+    - when: [maslo, masla]
+      say: "After s (with) the noun is in the instrumental: s maslom."
+  tags: [statement, verb.present, food, preposition.s, case.instrumental]
+
+- id: sk.s.food-084
+  text: Kávu s cukrom, prosím.
+  en: Coffee with sugar, please.
+  accept: ["Prosím si kávu s cukrom."]
+  accept_en: ["A coffee with sugar, please."]
+  feedback:
+    - when: [cukor, cukru]
+      say: "After s (with) the noun is in the instrumental: s cukrom."
+    - when: [káva]
+      say: "You are asking for the coffee, so it is in the accusative: kávu."
+  tags: [politeness, drink, preposition.s, case.instrumental, case.accusative]
+
+- id: sk.s.food-085
+  text: Pijem čaj bez citróna.
+  en: I drink tea without lemon.
+  accept: [Čaj pijem bez citróna.]
+  accept_en: [I am drinking tea without lemon., I take my tea without lemon.]
+  feedback:
+    - when: [citrón, citrónom]
+      say: "Bez (without) takes the genitive: bez citróna, not bez {given}."
+  tags: [statement, verb.present, drink, case.genitive]

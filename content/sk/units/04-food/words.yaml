@@ -1,0 +1,345 @@
+# Food and drink
+- id: sk.w.voda
+  text: voda
+  en: [water]
+  pos: noun
+  gender: f
+  forms: { acc: vodu, gen: vody, instr: vodou }
+  tags: [noun.fem, drink]
+
+- id: sk.w.kava
+  text: káva
+  en: [coffee]
+  pos: noun
+  gender: f
+  forms: { acc: kávu, gen: kávy, instr: kávou }
+  tags: [noun.fem, drink]
+
+- id: sk.w.caj
+  text: čaj
+  en: [tea]
+  pos: noun
+  gender: m
+  forms: { gen: čaju, instr: čajom }
+  tags: [noun.masc, drink]
+
+- id: sk.w.mlieko
+  text: mlieko
+  en: [milk]
+  pos: noun
+  gender: n
+  forms: { gen: mlieka, instr: mliekom }
+  tags: [noun.neut, drink]
+
+- id: sk.w.chlieb
+  text: chlieb
+  en: [bread]
+  pos: noun
+  gender: m
+  forms: { gen: chleba, instr: chlebom }
+  tags: [noun.masc, food]
+
+- id: sk.w.pivo
+  text: pivo
+  en: [beer]
+  pos: noun
+  gender: n
+  forms: { gen: piva, instr: pivom }
+  tags: [noun.neut, drink]
+
+- id: sk.w.vino
+  text: víno
+  en: [wine]
+  pos: noun
+  gender: n
+  forms: { gen: vína, instr: vínom }
+  tags: [noun.neut, drink]
+
+- id: sk.w.jem
+  text: jem
+  en: [I eat, I am eating]
+  pos: verb
+  forms: { neg: nejem }
+  tags: [verb.present, food]
+
+- id: sk.w.jes
+  text: ješ
+  en: [you eat, you are eating]
+  pos: verb
+  tags: [verb.present, food, informal]
+
+- id: sk.w.pijem
+  text: pijem
+  en: [I drink, I am drinking]
+  pos: verb
+  forms: { neg: nepijem, 3sg: pije }
+  tags: [verb.present, drink]
+
+- id: sk.w.pijes
+  text: piješ
+  en: [you drink, you are drinking]
+  pos: verb
+  tags: [verb.present, drink, informal]
+
+- id: sk.w.co
+  text: čo
+  en: [what]
+  pos: pronoun
+  tags: [question]
+
+- id: sk.w.alebo
+  text: alebo
+  en: [or]
+  pos: conjunction
+  tags: [conjunction]
+
+- id: sk.w.maso
+  text: mäso
+  en: [meat]
+  pos: noun
+  gender: n
+  forms: { gen: mäsa, instr: mäsom }
+  tags: [noun.neut, food]
+
+# Objects: the accusative
+- id: sk.w.syr
+  text: syr
+  en: [cheese]
+  pos: noun
+  gender: m
+  forms: { gen: syra, instr: syrom }
+  tags: [noun.masc, food]
+
+- id: sk.w.ryba
+  text: ryba
+  en: [fish]
+  pos: noun
+  gender: f
+  forms: { acc: rybu, gen: ryby, instr: rybou }
+  tags: [noun.fem, food]
+
+- id: sk.w.polievka
+  text: polievka
+  en: [soup]
+  pos: noun
+  gender: f
+  forms: { acc: polievku, gen: polievky, instr: polievkou }
+  tags: [noun.fem, food]
+
+- id: sk.w.salat
+  text: šalát
+  en: [salad]
+  pos: noun
+  gender: m
+  forms: { gen: šalátu, instr: šalátom }
+  tags: [noun.masc, food]
+
+- id: sk.w.ryza
+  text: ryža
+  en: [rice]
+  pos: noun
+  gender: f
+  forms: { acc: ryžu, gen: ryže, instr: ryžou }
+  tags: [noun.fem, food]
+
+- id: sk.w.zemiaky
+  text: zemiaky
+  en: [potatoes]
+  pos: noun
+  gender: m
+  tags: [noun.masc, food]
+  note: Plural. One potato is zemiak.
+
+- id: sk.w.jablko
+  text: jablko
+  en: [apple]
+  pos: noun
+  gender: n
+  forms: { gen: jablka, instr: jablkom }
+  tags: [noun.neut, food]
+
+# Ordering
+- id: sk.w.chcem
+  text: chcem
+  en: [I want]
+  pos: verb
+  forms: { neg: nechcem, 2sg: chceš, 3sg: chce }
+  tags: [verb.present, verb.chciet]
+
+- id: sk.w.chcete
+  text: chcete
+  en: [you want (formal)]
+  pos: verb
+  tags: [verb.present, verb.chciet, formal]
+
+- id: sk.w.prosim-si
+  text: prosím si
+  en: [I would like]
+  pos: phrase
+  tags: [politeness, verb.present]
+  note: The usual polite way to order. What you order is in the accusative.
+
+- id: sk.w.dam-si
+  text: dám si
+  en: [I will have]
+  pos: phrase
+  forms: { question_formal: si dáte, question_informal: si dáš }
+  tags: [verb.present, food]
+  note: Literally "I will give myself". Used when ordering or choosing food and drink.
+
+- id: sk.w.ucet
+  text: účet
+  en: [bill, check]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+
+- id: sk.w.este
+  text: ešte
+  en: [another, more, still]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.ranajky
+  text: raňajky
+  en: [breakfast]
+  pos: noun
+  gender: f
+  tags: [noun.fem, food]
+  note: Plural only.
+
+- id: sk.w.obed
+  text: obed
+  en: [lunch]
+  pos: noun
+  gender: m
+  tags: [noun.masc, food]
+
+- id: sk.w.vecera
+  text: večera
+  en: [dinner, supper]
+  pos: noun
+  gender: f
+  forms: { acc: večeru }
+  tags: [noun.fem, food]
+
+- id: sk.w.hladny
+  text: hladný
+  en: [hungry]
+  pos: adjective
+  forms: { f: hladná, n: hladné }
+  tags: [adjective.agreement]
+
+- id: sk.w.smadny
+  text: smädný
+  en: [thirsty]
+  pos: adjective
+  forms: { f: smädná, n: smädné }
+  tags: [adjective.agreement]
+
+- id: sk.w.dnes
+  text: dnes
+  en: [today]
+  pos: adverb
+  tags: [adverb, time]
+
+- id: sk.w.na
+  text: na
+  en: [for, on, at]
+  pos: preposition
+  tags: [preposition.na]
+  note: With a meal it means "for" and takes the accusative (na obed, na večeru).
+
+# I like it
+- id: sk.w.rad
+  text: rád
+  en: [glad, gladly]
+  pos: adjective
+  forms: { f: rada }
+  tags: [likes, adjective.agreement]
+  note: Mám rád (a man) or mám rada (a woman) means "I like".
+
+- id: sk.w.chuti
+  text: chutí
+  en: [tastes good]
+  pos: verb
+  tags: [likes, verb.present]
+  note: Only for food and drink. Chutí mi to means "I like how it tastes".
+
+- id: sk.w.paci-sa-mi
+  text: páči sa mi
+  en: [I like]
+  pos: phrase
+  forms: { inverted: sa mi páči }
+  tags: [likes, reflexive]
+  note: Literally "it pleases me". The thing you like is the subject.
+
+- id: sk.w.mi
+  text: mi
+  en: [to me, me]
+  pos: pronoun
+  tags: [pronoun.personal, case.dative]
+
+- id: sk.w.ovocie
+  text: ovocie
+  en: [fruit]
+  pos: noun
+  gender: n
+  tags: [noun.neut, food]
+
+- id: sk.w.zelenina
+  text: zelenina
+  en: [vegetables]
+  pos: noun
+  gender: f
+  forms: { acc: zeleninu, instr: zeleninou }
+  tags: [noun.fem, food]
+
+# With milk
+- id: sk.w.s
+  text: s
+  en: [with]
+  pos: preposition
+  forms: { before_cluster: so }
+  tags: [preposition.s]
+  note: Followed by the instrumental. Becomes so before s, z, š and ž.
+
+- id: sk.w.cukor
+  text: cukor
+  en: [sugar]
+  pos: noun
+  gender: m
+  forms: { gen: cukru, instr: cukrom }
+  tags: [noun.masc, food]
+
+- id: sk.w.citron
+  text: citrón
+  en: [lemon]
+  pos: noun
+  gender: m
+  forms: { gen: citróna, instr: citrónom }
+  tags: [noun.masc, food]
+
+- id: sk.w.bez
+  text: bez
+  en: [without]
+  pos: preposition
+  tags: [case.genitive]
+  note: Followed by the genitive, like z.
+
+- id: sk.w.maslo
+  text: maslo
+  en: [butter]
+  pos: noun
+  gender: n
+  forms: { gen: masla, instr: maslom }
+  tags: [noun.neut, food]
+
+- id: sk.w.dzus
+  text: džús
+  en: [juice]
+  pos: noun
+  gender: m
+  forms: { gen: džúsu, instr: džúsom }
+  tags: [noun.masc, drink]
+  note: Dž is one sound, like the j in "juice".

@@ -16,7 +16,7 @@
     "content:report": "tsx scripts/review-report.ts",
     "audio": "tsx scripts/generate-audio.ts",
     "postinstall": "npm run content:build",
-    "web:build": "expo export --platform web --output-dir dist",
+    "web:build": "expo export --platform web --output-dir dist && tsx scripts/finish-web.ts",
     "test:web": "playwright test",
     "audio:import": "tsx scripts/import-recordings.ts"
   },

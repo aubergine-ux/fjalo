@@ -3,13 +3,33 @@ version: 1
 name: Albanian
 special_keys: [ë, ç]
 # Proper names used in sentences. They keep their capital letter on word tiles.
-names: [Ana, Ben, Shqipëria, Kosova, Anglia, Amerika]
+names: [Ana, Ben, Shqipëria, Shqipëri, Kosova, Anglia, Amerika, Tiranë, Tirana]
 
 units:
   - id: sq.u.greetings
     dir: 01-greetings
     title: Greetings
     description: Say hello, ask how someone is, and introduce yourself.
+  - id: sq.u.numbers
+    dir: 02-numbers
+    title: Numbers
+    description: Count to a hundred, say your age, ask the price and tell the time.
+  - id: sq.u.family
+    dir: 03-family
+    title: Family
+    description: Talk about your family, say what is yours, and describe people.
+  - id: sq.u.food
+    dir: 04-food
+    title: Food
+    description: Order food and drink, and say what you like.
+  - id: sq.u.travel
+    dir: 05-travel
+    title: Travel basics
+    description: Find your way around town, buy a ticket, and talk about plans.
+  - id: sq.u.daily-routine
+    dir: 06-daily-routine
+    title: Daily routine
+    description: Describe your day and say what you did yesterday.
 
 # Every tag used on a word, sentence or drill must be listed here.
 tags:
@@ -33,3 +53,31 @@ tags:
   - preposition.nga
   - country
   - language
+  - number
+  - numeral.gender
+  - noun.plural
+  - age
+  - price
+  - time
+  - verb.kam
+  - family
+  - pronoun.demonstrative
+  - adjective.agreement
+  - food
+  - verb.dua
+  - verb.pelqen
+  - verb.imperative
+  - preposition
+  - preposition.ne
+  - preposition.te
+  - preposition.me
+  - place
+  - direction
+  - transport
+  - verb.future
+  - day
+  - routine
+  - verb.reflexive
+  - verb.aorist
+  - verb.imperfect
+  - frequency

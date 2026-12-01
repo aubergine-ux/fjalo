@@ -49,3 +49,205 @@
     - [feminine in -ë, Kosovë, Kosova, Kosovo]
     - [feminine in -e, mësuese, mësuesja, teacher]
     - [feminine in stressed -i, Shqipëri, Shqipëria, Albania]
+
+- id: sq.r.kam-present
+  title: "kam (to have), present"
+  group: Verbs
+  head: [Person, Form]
+  rows:
+    - [unë, kam]
+    - [ti, ke]
+    - [ai / ajo, ka]
+    - [ne, kemi]
+    - [ju, keni]
+    - [ata / ato, kanë]
+
+- id: sq.r.dua-present
+  title: "dua (to want), present"
+  group: Verbs
+  head: [Person, Form]
+  rows:
+    - [unë, dua]
+    - [ti, do]
+    - [ai / ajo, do]
+    - [ne, duam]
+    - [ju, doni]
+    - [ata / ato, duan]
+
+- id: sq.r.ha-pi-present
+  title: "ha (to eat) and pi (to drink), present"
+  group: Verbs
+  head: [Person, ha, pi]
+  rows:
+    - [unë, ha, pi]
+    - [ti, ha, pi]
+    - [ai / ajo, ha, pi]
+    - [ne, hamë, pimë]
+    - [ju, hani, pini]
+    - [ata / ato, hanë, pinë]
+
+- id: sq.r.punoj
+  title: "punoj (to work): a regular -oj verb"
+  group: Verbs
+  note: Most verbs that end in -oj follow this pattern.
+  head: [Person, Present, Simple past, Future]
+  rows:
+    - [unë, punoj, punova, do të punoj]
+    - [ti, punon, punove, do të punosh]
+    - [ai / ajo, punon, punoi, do të punojë]
+    - [ne, punojmë, punuam, do të punojmë]
+    - [ju, punoni, punuat, do të punoni]
+    - [ata / ato, punojnë, punuan, do të punojnë]
+
+- id: sq.r.shkoj
+  title: "shkoj (to go)"
+  group: Verbs
+  head: [Person, Present, Simple past, Future]
+  rows:
+    - [unë, shkoj, shkova, do të shkoj]
+    - [ti, shkon, shkove, do të shkosh]
+    - [ai / ajo, shkon, shkoi, do të shkojë]
+    - [ne, shkojmë, shkuam, do të shkojmë]
+    - [ju, shkoni, shkuat, do të shkoni]
+    - [ata / ato, shkojnë, shkuan, do të shkojnë]
+
+- id: sq.r.vij
+  title: "vij (to come)"
+  group: Verbs
+  note: Irregular in every tense.
+  head: [Person, Present, Simple past, Future]
+  rows:
+    - [unë, vij, erdha, do të vij]
+    - [ti, vjen, erdhe, do të vish]
+    - [ai / ajo, vjen, erdhi, do të vijë]
+    - [ne, vijmë, erdhëm, do të vijmë]
+    - [ju, vini, erdhët, do të vini]
+    - [ata / ato, vijnë, erdhën, do të vijnë]
+
+- id: sq.r.jam-kam-other-tenses
+  title: "jam and kam: past and future"
+  group: Verbs
+  note: The past shown here is the imperfect, the usual way to say "was" and "had".
+  head: [Person, Was, Will be, Had, Will have]
+  rows:
+    - [unë, isha, do të jem, kisha, do të kem]
+    - [ti, ishe, do të jesh, kishe, do të kesh]
+    - [ai / ajo, ishte, do të jetë, kishte, do të ketë]
+    - [ne, ishim, do të jemi, kishim, do të kemi]
+    - [ju, ishit, do të jeni, kishit, do të keni]
+    - [ata / ato, ishin, do të jenë, kishin, do të kenë]
+
+- id: sq.r.reflexive-present
+  title: "zgjohem (to wake up): verbs in -hem"
+  group: Verbs
+  head: [Person, Form]
+  rows:
+    - [unë, zgjohem]
+    - [ti, zgjohesh]
+    - [ai / ajo, zgjohet]
+    - [ne, zgjohemi]
+    - [ju, zgjoheni]
+    - [ata / ato, zgjohen]
+
+- id: sq.r.plurals
+  title: Singular and plural
+  group: Nouns
+  note: Plural endings vary. Learn the plural together with the noun.
+  head: [A / one, Several, The (plural), Meaning]
+  rows:
+    - [libër, libra, librat, book]
+    - [çantë, çanta, çantat, bag]
+    - [mollë, mollë, mollët, apple]
+    - [shok, shokë, shokët, friend]
+    - [motër, motra, motrat, sister]
+    - [vajzë, vajza, vajzat, girl]
+    - [vëlla, vëllezër, vëllezërit, brother]
+    - [djalë, djem, djemtë, boy]
+    - [fëmijë, fëmijë, fëmijët, child]
+    - [natë, net, netët, night]
+
+- id: sq.r.cases-masculine
+  title: "Cases: libër (book), masculine"
+  group: Nouns
+  note: The genitive and dative share one form. The genitive also needs a linking word in front, such as i or e.
+  head: [Case, Indefinite, Definite]
+  rows:
+    - [nominative (subject), një libër, libri]
+    - [accusative (object), një libër, librin]
+    - [genitive and dative, një libri, librit]
+    - [ablative, një libri, librit]
+
+- id: sq.r.cases-feminine
+  title: "Cases: vajzë (girl), feminine"
+  group: Nouns
+  note: The genitive and dative share one form. The genitive also needs a linking word in front, such as i or e.
+  head: [Case, Indefinite, Definite]
+  rows:
+    - [nominative (subject), një vajzë, vajza]
+    - [accusative (object), një vajzë, vajzën]
+    - [genitive and dative, një vajze, vajzës]
+    - [ablative, një vajze, vajzës]
+
+- id: sq.r.possessives
+  title: Possessives
+  group: Pronouns
+  note: The possessive follows the noun, which takes its definite form.
+  head: [Owner, Masculine noun, Feminine noun]
+  rows:
+    - [my, vëllai im, motra ime]
+    - [your (ti), vëllai yt, motra jote]
+    - [his, vëllai i tij, motra e tij]
+    - [her, vëllai i saj, motra e saj]
+    - [our, vëllai ynë, motra jonë]
+    - [your (ju), vëllai juaj, motra juaj]
+    - [their, vëllai i tyre, motra e tyre]
+
+- id: sq.r.adjectives
+  title: Adjectives with a linking word
+  group: Adjectives
+  note: The linking word is i for a masculine noun and e for a feminine noun.
+  head: [Masculine, Feminine, Meaning]
+  rows:
+    - [i mirë, e mirë, good]
+    - [i madh, e madhe, big]
+    - [i vogël, e vogël, small]
+    - [i gjatë, e gjatë, "tall, long"]
+    - [i ri, e re, "young, new"]
+    - [i vjetër, e vjetër, old]
+    - [i bukur, e bukur, beautiful]
+    - [i ftohtë, e ftohtë, cold]
+    - [i ngrohtë, e ngrohtë, warm]
+    - [i hapur, e hapur, open]
+    - [i mbyllur, e mbyllur, closed]
+
+- id: sq.r.numbers
+  title: Numbers
+  group: Numbers
+  head: [Number, Albanian, Number, Albanian]
+  rows:
+    - ["0", zero, "20", njëzet]
+    - ["1", një, "21", njëzet e një]
+    - ["2", dy, "30", tridhjetë]
+    - ["3", tre / tri, "40", dyzet]
+    - ["4", katër, "50", pesëdhjetë]
+    - ["5", pesë, "60", gjashtëdhjetë]
+    - ["6", gjashtë, "70", shtatëdhjetë]
+    - ["7", shtatë, "80", tetëdhjetë]
+    - ["8", tetë, "90", nëntëdhjetë]
+    - ["9", nëntë, "100", njëqind]
+    - ["10", dhjetë, "200", dyqind]
+    - ["11", njëmbëdhjetë, "500", pesëqind]
+    - ["12", dymbëdhjetë, "1000", një mijë]
+
+- id: sq.r.days
+  title: Days of the week
+  group: Time
+  head: [English, Albanian, On that day]
+  rows:
+    - [Monday, e hënë, të hënën]
+    - [Tuesday, e martë, të martën]
+    - [Wednesday, e mërkurë, të mërkurën]
+    - [Thursday, e enjte, të enjten]
+    - [Friday, e premte, të premten]
+    - [Saturday, e shtunë, të shtunën]
+    - [Sunday, e diel, të dielën]

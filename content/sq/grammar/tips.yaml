@@ -69,3 +69,290 @@
       en: My name is Ben. (subject)
     - example: "Si e ke emr{in}?"
       en: What is your name? (object)
+
+- id: sq.g.plural-numbers
+  title: More than one
+  blocks:
+    - p: After any number above one the noun is plural. Albanian has several plural endings, so it is best to learn the plural together with the noun.
+    - table:
+        head: [One, More, Meaning]
+        rows:
+          - [një libër, "dy libr{a}", book]
+          - [një çantë, "dy çant{a}", bag]
+          - [një lek, "dy lek{ë}", lek]
+          - [një mollë, dy mollë, apple]
+    - p: "The number three has two forms: {tre} with masculine nouns and {tri} with feminine nouns."
+    - example: "{tre} libra, {tri} çanta"
+      en: three books, three bags
+    - p: "Një means both \"one\" and \"a\": një libër is \"one book\" or \"a book\"."
+
+- id: sq.g.numbers-pattern
+  title: Building numbers
+  blocks:
+    - p: "From 11 to 19, Albanian says \"one on ten\", \"two on ten\" and so on: the number, then {mbëdhjetë}."
+    - table:
+        head: [Number, Albanian]
+        rows:
+          - ["11", "një{mbëdhjetë}"]
+          - ["12", "dy{mbëdhjetë}"]
+          - ["13", "tre{mbëdhjetë}"]
+          - ["14", "katër{mbëdhjetë}"]
+          - ["15", "pesë{mbëdhjetë}"]
+          - ["16", "gjashtë{mbëdhjetë}"]
+          - ["17", "shtatë{mbëdhjetë}"]
+          - ["18", "tetë{mbëdhjetë}"]
+          - ["19", "nëntë{mbëdhjetë}"]
+    - p: "The tens are the number plus {dhjetë}: tri{dhjetë} (30), pesë{dhjetë} (50). Twenty and forty are different. They count in scores: një{zet} (20), dy{zet} (40)."
+    - p: "Tens and ones are joined with {e}, \"and\"."
+    - example: "njëzet {e} një, tridhjetë {e} pesë"
+      en: twenty-one, thirty-five
+    - p: "Hundreds end in {qind}: një{qind} (100), dy{qind} (200), pesë{qind} (500)."
+    - p: "In the north of Albania and in Kosovo (Gheg speech) you will hear {nji} for një."
+
+- id: sq.g.age
+  title: Saying your age
+  blocks:
+    - p: To give an age, use jam, the number, and the word vjeç. English says "years old" in the same place.
+    - example: "Jam njëzet vjeç."
+      en: I am twenty years old. (said by a man)
+    - example: "Jam njëzet vjeç{e}."
+      en: I am twenty years old. (said by a woman)
+    - p: "Vjeç agrees with the person whose age it is. For a woman or a girl it takes {-e}."
+    - example: "Sa vjeç je? Sa vjeç{e} je?"
+      en: How old are you? (to a man, to a woman)
+    - p: "Sa means \"how many\" or \"how much\". You will use it for prices too: Sa kushton?"
+
+- id: sq.g.time
+  title: Telling the time
+  blocks:
+    - p: "To ask the time, say Sa është ora? The answer starts with Ora është and the hour."
+    - table:
+        head: [Albanian, Time]
+        rows:
+          - ["Ora është dy.", "2:00"]
+          - ["Ora është dy {e} një çerek.", "2:15"]
+          - ["Ora është dy {e} gjysmë.", "2:30"]
+          - ["Ora është tre {pa} një çerek.", "2:45"]
+          - ["Ora është tre {pa} dhjetë.", "2:50"]
+    - p: "{E} adds minutes to the hour. {Pa}, \"without\", takes them away from the next hour."
+    - p: "For prices, ask Sa kushton? The currency is the lek, which becomes lek{ë} after a number: dyqind lekë."
+
+- id: sq.g.possessives
+  title: My, your, his, her
+  blocks:
+    - p: "The word for \"my\" or \"your\" comes after the noun, and the noun takes its definite form. Albanian says \"the brother my\": vëllai im."
+    - table:
+        head: [Owner, With a masculine noun, With a feminine noun]
+        rows:
+          - [my, "vëllai {im}", "motra {ime}"]
+          - [your, "vëllai {yt}", "motra {jote}"]
+          - [his, "vëllai {i tij}", "motra {e tij}"]
+          - [her, "vëllai {i saj}", "motra {e saj}"]
+    - p: The form depends on the thing owned, not on the owner. A man and a woman both say motra ime, because motër is feminine.
+    - p: "For \"his\" and \"her\", the first small word agrees with the thing owned ({i} for masculine, {e} for feminine). The second word says whose it is: tij for him, saj for her."
+    - p: "To point at someone, use {ky} for a man and {kjo} for a woman."
+    - example: "{Ky} është vëllai im. {Kjo} është motra ime."
+      en: This is my brother. This is my sister.
+
+- id: sq.g.kam
+  title: "Kam: to have"
+  blocks:
+    - table:
+        head: [Person, Form, Meaning]
+        rows:
+          - [unë, "{kam}", I have]
+          - [ti, "{ke}", you have]
+          - [ai / ajo, "{ka}", he / she has]
+          - [ne, "{kemi}", we have]
+          - [ju, "{keni}", you have (polite or plural)]
+          - [ata / ato, "{kanë}", they have]
+    - example: "Ne {kemi} dy fëmijë."
+      en: We have two children.
+    - p: "Ata is \"they\" for men or a mixed group. Ato is for women only."
+    - p: "Ka also means \"there is\" or \"there are\"."
+    - example: "{Ka} një dyqan këtu?"
+      en: Is there a shop here?
+    - p: "You already know the forms of jam for these persons: ne {jemi}, ata {janë}."
+
+- id: sq.g.adjectives
+  title: Adjectives and their little word
+  blocks:
+    - p: "Most Albanian adjectives come after the noun and need a small linking word in front of them: {i} for a masculine noun, {e} for a feminine noun."
+    - table:
+        head: [Masculine, Feminine, Meaning]
+        rows:
+          - ["{i} gjatë", "{e} gjatë", tall]
+          - ["{i} vogël", "{e} vogël", small]
+          - ["{i} bukur", "{e} bukur", beautiful]
+          - ["{i} madh", "{e} madh{e}", big]
+          - ["{i} ri", "{e} r{e}", "young, new"]
+    - example: "Vëllai im është {i} gjatë."
+      en: My brother is tall.
+    - example: "Motra ime është {e} gjatë."
+      en: My sister is tall.
+    - p: "A few adjectives also change their own ending in the feminine: madh becomes madh{e}, ri becomes r{e}."
+    - p: "The linking word stays when the adjective follows a noun directly: një shok {i} mirë, a good friend."
+
+- id: sq.g.ha-pi
+  title: Eating, drinking, wanting
+  blocks:
+    - p: Ha (eat) and pi (drink) are easy. The form is the same for unë, ti and ai or ajo.
+    - table:
+        head: [Person, Eat, Drink, Want]
+        rows:
+          - [unë, ha, pi, dua]
+          - [ti, ha, pi, do]
+          - [ai / ajo, ha, pi, do]
+          - [ne, "ha{më}", "pi{më}", "dua{m}"]
+          - [ju, "ha{ni}", "pi{ni}", "do{ni}"]
+          - [ata / ato, "ha{në}", "pi{në}", "dua{n}"]
+    - p: Because the forms are the same, the pronoun is used more often with these verbs.
+    - example: "Unë pi kafe. Ti pi çaj?"
+      en: I drink coffee. Do you drink tea?
+    - p: "The meals take {për}: për mëngjes, për drekë, për darkë."
+    - p: The present tense covers both "I eat" and "I am eating".
+
+- id: sq.g.accusative
+  title: The object of the verb
+  blocks:
+    - p: "When a definite noun is the object of the verb (the thing you eat, drink or want), its ending changes. This form is called the accusative."
+    - table:
+        head: [As the subject, As the object, Meaning]
+        rows:
+          - ["buk{a}", "buk{ën}", the bread]
+          - ["sallat{a}", "sallat{ën}", the salad]
+          - ["kaf{ja}", "kaf{en}", the coffee]
+          - ["uj{i}", "uj{in}", the water]
+          - ["çaj{i}", "çaj{in}", the tea]
+    - p: "Masculine {-i} becomes {-in}. Feminine {-a} becomes {-ën}."
+    - example: "Buk{a} është e mirë."
+      en: The bread is good. (subject)
+    - example: "Ana ha buk{ën}."
+      en: Ana is eating the bread. (object)
+    - p: "An indefinite object does not change: Dua një kafe. Dua bukë."
+    - p: "With a definite object you will often hear a small {e} before the verb: Ana e ha bukën. Both ways are accepted here."
+
+- id: sq.g.pelqen
+  title: "Më pëlqen: I like"
+  blocks:
+    - p: "Albanian does not say \"I like coffee\". It says \"coffee pleases me\": Më pëlqen kafja."
+    - p: "The thing you like is the subject of the sentence, so it takes its definite form, and it is not in the accusative."
+    - example: "Më pëlqen kafj{a}."
+      en: I like coffee.
+    - p: "If you like several things, the verb is plural."
+    - example: "Më pëlqe{jnë} frutat."
+      en: I like fruit.
+    - table:
+        head: [Who likes it, One thing, Several things]
+        rows:
+          - [I, "{më} pëlqen", "{më} pëlqejnë"]
+          - [you, "{të} pëlqen", "{të} pëlqejnë"]
+    - p: "For the negative, nuk goes first: Nuk më pëlqen mishi."
+
+- id: sq.g.prepositions
+  title: Going, coming and small words
+  blocks:
+    - p: "Each preposition decides the form of the noun after it."
+    - table:
+        head: [Word, Meaning, Noun form, Example]
+        rows:
+          - ["{në}", "in, at, to a place", basic form, "në hotel, në punë"]
+          - ["{te}", "to or at a person", definite, "te nëna ime"]
+          - ["{nga}", from, definite, "nga puna, nga Shqipëria"]
+          - ["{me}", "with, by", basic form, "me autobus, me qumësht"]
+    - p: "The verbs shkoj (go) and vij (come) share one form for ti and for ai or ajo."
+    - table:
+        head: [Person, Go, Come]
+        rows:
+          - [unë, "shko{j}", "vi{j}"]
+          - [ti, "shko{n}", "vje{n}"]
+          - [ai / ajo, "shko{n}", "vje{n}"]
+          - [ne, "shko{jmë}", "vi{jmë}"]
+          - [ju, "shko{ni}", "vi{ni}"]
+          - [ata / ato, "shko{jnë}", "vi{jnë}"]
+    - p: "The present tense also means \"I am going\": Shkoj në punë."
+
+- id: sq.g.future
+  title: "Do të: the future"
+  blocks:
+    - p: "To talk about the future, put {do të} in front of the verb."
+    - table:
+        head: [Person, Will go, Will be]
+        rows:
+          - [unë, "do të shko{j}", "do të je{m}"]
+          - [ti, "do të shko{sh}", "do të je{sh}"]
+          - [ai / ajo, "do të shko{jë}", "do të je{të}"]
+          - [ne, "do të shko{jmë}", "do të je{mi}"]
+          - [ju, "do të shko{ni}", "do të je{ni}"]
+          - [ata / ato, "do të shko{jnë}", "do të je{në}"]
+    - p: "For regular verbs, only two forms differ from the present: ti takes {-sh} and ai or ajo takes {-jë}."
+    - example: "Nesër {do të} shkoj në plazh."
+      en: Tomorrow I will go to the beach.
+    - p: "Some common verbs change more. Vij becomes do të vij, do të vish, do të vijë."
+    - p: "In the north of Albania and in Kosovo (Gheg speech) the future is usually built differently, with kam me: kam me shkue."
+
+- id: sq.g.days
+  title: Days of the week
+  blocks:
+    - p: The days are written without a capital letter, and each one starts with the small word e.
+    - table:
+        head: [Day, Albanian, On that day]
+        rows:
+          - [Monday, e hënë, "{të} hën{ën}"]
+          - [Tuesday, e martë, "{të} mart{ën}"]
+          - [Wednesday, e mërkurë, "{të} mërkur{ën}"]
+          - [Thursday, e enjte, "{të} enjt{en}"]
+          - [Friday, e premte, "{të} premt{en}"]
+          - [Saturday, e shtunë, "{të} shtun{ën}"]
+          - [Sunday, e diel, "{të} diel{ën}"]
+    - example: "Sot është e shtunë."
+      en: Today is Saturday.
+    - example: "{Të} shtun{ën} shkoj në treg."
+      en: On Saturday I go to the market.
+    - p: "Parts of the day: në mëngjes (in the morning), pasdite (in the afternoon), në mbrëmje (in the evening)."
+
+- id: sq.g.reflexive
+  title: Things you do to yourself
+  blocks:
+    - p: "Verbs for actions you do to yourself, such as waking up, washing and getting dressed, have their own set of endings."
+    - table:
+        head: [Person, Wake up, Wash]
+        rows:
+          - [unë, "zgjoh{em}", "lah{em}"]
+          - [ti, "zgjoh{esh}", "lah{esh}"]
+          - [ai / ajo, "zgjoh{et}", "lah{et}"]
+          - [ne, "zgjoh{emi}", "lah{emi}"]
+          - [ju, "zgjoh{eni}", "lah{eni}"]
+          - [ata / ato, "zgjoh{en}", "lah{en}"]
+    - p: "Compare washing yourself with washing something else."
+    - example: "Lah{em}."
+      en: I wash (myself).
+    - example: "La{j} dhëmbët."
+      en: I brush my teeth.
+    - p: "To say at what time, use në orën and the hour: Zgjohem në orën shtatë."
+
+- id: sq.g.aorist
+  title: The simple past
+  blocks:
+    - p: "For something that happened and is finished, Albanian uses the simple past. Verbs that end in -oj swap that ending for a new set."
+    - table:
+        head: [Person, Worked, Went]
+        rows:
+          - [unë, "pun{ova}", "shk{ova}"]
+          - [ti, "pun{ove}", "shk{ove}"]
+          - [ai / ajo, "pun{oi}", "shk{oi}"]
+          - [ne, "pun{uam}", "shk{uam}"]
+          - [ju, "pun{uat}", "shk{uat}"]
+          - [ata / ato, "pun{uan}", "shk{uan}"]
+    - example: "Dje pun{ova} gjithë ditën."
+      en: Yesterday I worked all day.
+    - p: "The most common verbs are irregular and have to be learned one by one."
+    - table:
+        head: [Present, Past, Meaning]
+        rows:
+          - [ha, hëngra, I ate]
+          - [pi, piva, I drank]
+          - [vij, erdha, I came]
+          - [bëj, bëra, I did]
+          - [jam, isha, I was]
+    - p: "The negative works as always: Dje nuk punova."

@@ -40,6 +40,8 @@ export interface Sentence {
   id: string;
   text: string;
   en: string;
+  /** Short label shown with the prompt, such as "formal" or "to a woman". */
+  context?: string;
   accept: string[];
   acceptEn: string[];
   words: string[];
@@ -125,6 +127,8 @@ export interface CourseBundle {
   version: number;
   name: string;
   alphabetExtra: string[];
+  /** Proper names that keep their capital letter on word tiles. */
+  names: string[];
   units: Unit[];
   skills: Record<string, Skill>;
   lessons: Record<string, Lesson>;

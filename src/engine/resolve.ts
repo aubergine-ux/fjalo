@@ -182,9 +182,17 @@ function stripEdges(token: string): string {
   return token.replace(/^[.,!?;:"“”„«»()…–—]+|[.,!?;:"“”„«»()…–—]+$/g, '');
 }
 
+/** Sentence words as tiles. The first word loses its capital unless it is a name, so it gives nothing away. */
+function ownTiles(answer: string, names: readonly string[]): string[] {
+  return displayTokens(answer)
+    .map(stripEdges)
+    .filter(Boolean)
+    .map((t, i) => (i === 0 && t !== 'I' && !t.startsWith("I'") && !names.includes(t) ? t.toLowerCase() : t));
+}
+
 /** Word tiles for a sentence: its own words plus a few distractors, shuffled. */
-function tilesFor(answer: string, pool: string[], rand: () => number, extra: string[] = []): string[] {
-  const own = displayTokens(answer).map(stripEdges).filter(Boolean);
+function tilesFor(answer: string, pool: string[], rand: () => number, names: readonly string[], extra: string[] = []): string[] {
+  const own = ownTiles(answer, names);
   const taken = new Set(own.map((t) => normalize(t)));
   const distractors: string[] = [];
   for (const candidate of [...extra, ...shuffle(pool, rand)]) {
@@ -202,7 +210,7 @@ function lessonPool(ctx: ResolveContext, exceptId: string, english: boolean): st
   for (const w of Object.values(ctx.bundle.words)) {
     if (w.id === exceptId) continue;
     const text = english ? w.en[0] : formOf(w, ctx.dialect).text;
-    if (!text.includes(' ')) out.push(text);
+    if (!/[\s(]/.test(text)) out.push(text);
   }
   return out;
 }
@@ -293,7 +301,7 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
       promptIsTarget: !toTarget,
       audio: toTarget ? undefined : audio,
       input,
-      tiles: input === 'tiles' ? tilesFor(answer.primary, lessonPool(ctx, item.id, !toTarget), rand, distractors) : [],
+      tiles: input === 'tiles' ? tilesFor(answer.primary, lessonPool(ctx, item.id, !toTarget), rand, bundle.names, distractors) : [],
       answer,
       audioMissing,
     };
@@ -359,12 +367,11 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
       };
     }
     case 'reorder': {
-      const own = displayTokens(form.text).map(stripEdges).filter(Boolean);
       return {
         ...base,
         kind: 'reorder',
         en,
-        tiles: shuffle(own, rand),
+        tiles: shuffle(ownTiles(form.text, bundle.names), rand),
         answer: targetAnswer(ctx, item, form),
         audio,
       };

@@ -111,7 +111,8 @@
     "stopListening": "Ndalo dëgjimin",
     "micDenied": "Fjalo ka nevojë për mikrofonin për ushtrimet e të folurit.",
     "cantSpeak": "Nuk mund të flas tani",
-    "listenTap": "Prek atë që dëgjon"
+    "listenTap": "Prek atë që dëgjon",
+    "translateTiles": "Përktheje këtë fjali"
   },
   "context": {
     "formal": "me mirësjellje",

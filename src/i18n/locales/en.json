@@ -111,7 +111,8 @@
     "stopListening": "Stop listening",
     "micDenied": "Fjalo needs microphone access for speaking exercises.",
     "cantSpeak": "I can't speak right now",
-    "listenTap": "Tap what you hear"
+    "listenTap": "Tap what you hear",
+    "translateTiles": "Translate this sentence"
   },
   "context": {
     "formal": "formal",

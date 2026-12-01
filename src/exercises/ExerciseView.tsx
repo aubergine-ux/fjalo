@@ -32,6 +32,7 @@ interface Props {
 export function instructionKey(exercise: Resolved): string {
   switch (exercise.kind) {
     case 'translate':
+      if (exercise.input === 'tiles') return 'exercise.translateTiles';
       return exercise.promptIsTarget ? 'exercise.translateToEnglish' : `exercise.translateTo.${exercise.answer.lang}`;
     case 'choice':
       return exercise.promptIsTarget ? 'exercise.choose' : 'exercise.chooseTarget';

@@ -104,7 +104,9 @@ export async function solveSession(page: Page, bundle: Bundle, options: SolveOpt
     }
 
     const instruction = (await page.getByTestId('instruction').textContent()) ?? '';
-    const toEnglish = /English|meaning|hear\?/.test(instruction);
+    // Tile exercises share one instruction, so the direction is read from the prompt's language.
+    const promptText = (await page.getByTestId('prompt-text').count()) ? ((await page.getByTestId('prompt-text').textContent()) ?? '') : '';
+    const toEnglish = /English|meaning|hear\?/.test(instruction) || (/Translate this/.test(instruction) && !!item && promptText === item.text);
     const hasInput = (await page.getByTestId('answer-input').count()) > 0;
     const hasTiles = (await page.locator('[data-testid^="tile-"]').count()) > 0;
     const hasOptions = (await page.getByTestId('option-1').count()) > 0;

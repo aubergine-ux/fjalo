@@ -117,7 +117,8 @@
     "stopListening": "Zastaviť počúvanie",
     "micDenied": "Fjalo potrebuje prístup k mikrofónu na cvičenia hovorenia.",
     "cantSpeak": "Teraz nemôžem hovoriť",
-    "listenTap": "Ťuknite na to, čo počujete"
+    "listenTap": "Ťuknite na to, čo počujete",
+    "translateTiles": "Preložte túto vetu"
   },
   "context": {
     "formal": "vykanie",

@@ -205,10 +205,20 @@ function tilesFor(answer: string, pool: string[], rand: () => number, names: rea
   return shuffle([...own, ...distractors], rand);
 }
 
-function lessonPool(ctx: ResolveContext, exceptId: string, english: boolean): string[] {
+/**
+ * Words that can serve as wrong tiles: only ones the learner has met by the time they
+ * reach this item, plus a few that come right after it. Words are stored in course order.
+ */
+function lessonPool(ctx: ResolveContext, item: Word | Sentence, english: boolean): string[] {
+  const all = Object.values(ctx.bundle.words);
+  const own = new Set(isSentence(item) ? item.words : [item.id]);
+  let last = 0;
+  all.forEach((w, i) => {
+    if (own.has(w.id)) last = i;
+  });
   const out: string[] = [];
-  for (const w of Object.values(ctx.bundle.words)) {
-    if (w.id === exceptId) continue;
+  for (const w of all.slice(0, last + 8)) {
+    if (own.has(w.id)) continue;
     const text = english ? w.en[0] : formOf(w, ctx.dialect).text;
     if (!/[\s(]/.test(text)) out.push(text);
   }
@@ -306,7 +316,7 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
       promptIsTarget: !toTarget,
       audio: toTarget ? undefined : audio,
       input,
-      tiles: input === 'tiles' ? tilesFor(answer.primary, lessonPool(ctx, item.id, !toTarget), rand, bundle.names, distractors) : [],
+      tiles: input === 'tiles' ? tilesFor(answer.primary, lessonPool(ctx, item, !toTarget), rand, bundle.names, distractors) : [],
       answer,
       audioMissing,
     };
@@ -340,7 +350,7 @@ export function resolveExercise(spec: ExerciseSpec, ctx: ResolveContext): Resolv
         audio,
         en,
         answer: targetAnswer(ctx, item, form),
-        tiles: spec.input === 'tiles' ? tilesFor(form.text, lessonPool(ctx, item.id, false), rand, bundle.names) : [],
+        tiles: spec.input === 'tiles' ? tilesFor(form.text, lessonPool(ctx, item, false), rand, bundle.names) : [],
       };
     case 'listen_choose': {
       if (!audio) return asChoice('to-en', spec.options, true);

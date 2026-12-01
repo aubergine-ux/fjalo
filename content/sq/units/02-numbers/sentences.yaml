@@ -1,0 +1,491 @@
+# Zero to ten
+- id: sq.s.num-001
+  text: "Një, dy, tre."
+  en: "One, two, three."
+  accept_en: ["1, 2, 3."]
+  tags: [number]
+
+- id: sq.s.num-002
+  text: "Katër dhe pesë."
+  en: "Four and five."
+  accept_en: ["4 and 5."]
+  tags: [number, conjunction]
+
+- id: sq.s.num-003
+  text: "Po, dy."
+  en: "Yes, two."
+  tags: [number]
+
+- id: sq.s.num-004
+  text: "Jo, tre."
+  en: "No, three."
+  tags: [number, negation]
+
+- id: sq.s.num-005
+  text: "Zero, një, dy."
+  en: "Zero, one, two."
+  accept_en: ["0, 1, 2."]
+  tags: [number]
+
+- id: sq.s.num-006
+  text: "Tre, katër, pesë."
+  en: "Three, four, five."
+  accept_en: ["3, 4, 5."]
+  tags: [number]
+
+- id: sq.s.num-010
+  text: "Gjashtë dhe shtatë."
+  en: "Six and seven."
+  accept_en: ["6 and 7."]
+  tags: [number, conjunction]
+
+- id: sq.s.num-011
+  text: "Tetë, nëntë, dhjetë."
+  en: "Eight, nine, ten."
+  accept_en: ["8, 9, 10."]
+  tags: [number]
+
+- id: sq.s.num-012
+  text: "Jo, nëntë."
+  en: "No, nine."
+  tags: [number, negation]
+
+- id: sq.s.num-013
+  text: "Po, dhjetë."
+  en: "Yes, ten."
+  tags: [number]
+
+- id: sq.s.num-014
+  text: "Pesë, gjashtë, shtatë."
+  en: "Five, six, seven."
+  accept_en: ["5, 6, 7."]
+  tags: [number]
+
+- id: sq.s.num-015
+  text: "Dy dhe tetë."
+  en: "Two and eight."
+  accept_en: ["2 and 8."]
+  tags: [number, conjunction]
+
+- id: sq.s.num-016
+  text: "Dhjetë, faleminderit."
+  en: "Ten, thank you."
+  accept_en: ["Ten, thanks."]
+  tags: [number, politeness]
+
+
+# Counting things
+- id: sq.s.num-020
+  text: "Kam një libër."
+  en: "I have a book."
+  accept: ["Unë kam një libër."]
+  accept_en: ["I have one book.", "I have got a book."]
+  tags: [statement, verb.kam, number]
+
+- id: sq.s.num-021
+  text: "Kam dy libra."
+  en: "I have two books."
+  accept: ["Unë kam dy libra."]
+  accept_en: ["I have got two books."]
+  feedback:
+    - when: ["libër", "libri"]
+      say: "After a number above one the noun is plural: libra, not {given}."
+  tags: [statement, verb.kam, noun.plural]
+
+- id: sq.s.num-022
+  text: "Sa libra ke?"
+  en: "How many books do you have?"
+  context: informal
+  accept: ["Sa libra ke ti?"]
+  accept_en: ["How many books have you got?"]
+  feedback:
+    - when: ["libër"]
+      say: "After sa, \"how many\", the noun is plural: libra."
+  tags: [question, verb.kam, noun.plural]
+
+- id: sq.s.num-023
+  text: "Kam tri çanta."
+  en: "I have three bags."
+  accept: ["Unë kam tri çanta."]
+  feedback:
+    - when: ["tre"]
+      say: "Çantë is feminine, and \"three\" has a feminine form: tri çanta."
+  tags: [statement, verb.kam, numeral.gender, noun.plural]
+
+- id: sq.s.num-024
+  text: "Ke një çantë?"
+  en: "Do you have a bag?"
+  context: informal
+  accept: ["A ke një çantë?", "Ti ke një çantë?", "Ke çantë?"]
+  accept_en: ["Have you got a bag?"]
+  tags: [question, verb.kam]
+
+- id: sq.s.num-025
+  text: "Kam pesë mollë."
+  en: "I have five apples."
+  accept: ["Unë kam pesë mollë."]
+  tags: [statement, verb.kam, noun.plural]
+
+- id: sq.s.num-026
+  text: "Sa mollë ke?"
+  en: "How many apples do you have?"
+  context: informal
+  accept: ["Sa mollë ke ti?"]
+  accept_en: ["How many apples have you got?"]
+  tags: [question, verb.kam, noun.plural]
+
+- id: sq.s.num-027
+  text: "Tre libra dhe tri çanta."
+  en: "Three books and three bags."
+  tags: [number, numeral.gender, noun.plural]
+
+- id: sq.s.num-030
+  text: "Kam katër libra."
+  en: "I have four books."
+  accept: ["Unë kam katër libra."]
+  feedback:
+    - when: ["libër", "libri"]
+      say: "After a number above one the noun is plural: libra, not {given}."
+  tags: [statement, verb.kam, noun.plural]
+
+- id: sq.s.num-031
+  text: "Ke dy çanta?"
+  en: "Do you have two bags?"
+  context: informal
+  accept: ["A ke dy çanta?", "Ti ke dy çanta?"]
+  accept_en: ["Have you got two bags?"]
+  tags: [question, verb.kam, noun.plural]
+
+- id: sq.s.num-032
+  text: "Kam tri mollë dhe një libër."
+  en: "I have three apples and a book."
+  accept: ["Unë kam tri mollë dhe një libër."]
+  accept_en: ["I have three apples and one book."]
+  feedback:
+    - when: ["tre"]
+      say: "Mollë is feminine, so \"three\" is tri: tri mollë."
+  tags: [statement, verb.kam, numeral.gender]
+
+- id: sq.s.num-033
+  text: "Nuk kam çantë."
+  en: "I do not have a bag."
+  accept: ["Unë nuk kam çantë.", "S'kam çantë.", "Nuk kam një çantë."]
+  accept_en: ["I have no bag.", "I have not got a bag."]
+  feedback:
+    - say: "Nuk goes directly before the verb."
+  tags: [statement, negation, verb.kam]
+
+- id: sq.s.num-034
+  text: "Ben, sa çanta ke?"
+  en: "Ben, how many bags do you have?"
+  context: informal
+  tags: [question, verb.kam, noun.plural]
+
+- id: sq.s.num-035
+  text: "Kam tre libra."
+  en: "I have three books."
+  accept: ["Unë kam tre libra."]
+  feedback:
+    - when: ["tri"]
+      say: "Libër is masculine, so \"three\" is tre: tre libra."
+  tags: [statement, verb.kam, numeral.gender, noun.plural]
+
+
+# Up to a hundred
+- id: sq.s.num-040
+  text: "Njëzet e një."
+  en: "Twenty-one."
+  accept_en: ["Twenty one.", "21."]
+  tags: [number]
+
+- id: sq.s.num-041
+  text: "Tridhjetë e pesë."
+  en: "Thirty-five."
+  accept_en: ["Thirty five.", "35."]
+  tags: [number]
+
+- id: sq.s.num-042
+  text: "Kam njëmbëdhjetë libra."
+  en: "I have eleven books."
+  accept: ["Unë kam njëmbëdhjetë libra."]
+  accept_en: ["I have 11 books."]
+  tags: [statement, verb.kam, number]
+
+- id: sq.s.num-043
+  text: "Kam dymbëdhjetë mollë."
+  en: "I have twelve apples."
+  accept: ["Unë kam dymbëdhjetë mollë."]
+  accept_en: ["I have 12 apples."]
+  tags: [statement, verb.kam, number]
+
+- id: sq.s.num-044
+  text: "Pesëmbëdhjetë dhe pesë."
+  en: "Fifteen and five."
+  accept_en: ["15 and 5."]
+  tags: [number, conjunction]
+
+- id: sq.s.num-045
+  text: "Njëzet e dy çanta."
+  en: "Twenty-two bags."
+  accept_en: ["Twenty two bags.", "22 bags."]
+  tags: [number, noun.plural]
+
+- id: sq.s.num-046
+  text: "Tridhjetë e tre."
+  en: "Thirty-three."
+  accept_en: ["Thirty three.", "33."]
+  tags: [number]
+
+- id: sq.s.num-050
+  text: "Dyzet e katër."
+  en: "Forty-four."
+  accept_en: ["Forty four.", "44."]
+  tags: [number]
+
+- id: sq.s.num-051
+  text: "Pesëdhjetë e gjashtë."
+  en: "Fifty-six."
+  accept_en: ["Fifty six.", "56."]
+  tags: [number]
+
+- id: sq.s.num-052
+  text: "Gjashtëdhjetë e shtatë."
+  en: "Sixty-seven."
+  accept_en: ["Sixty seven.", "67."]
+  tags: [number]
+
+- id: sq.s.num-053
+  text: "Shtatëdhjetë e tetë."
+  en: "Seventy-eight."
+  accept_en: ["Seventy eight.", "78."]
+  tags: [number]
+
+- id: sq.s.num-054
+  text: "Tetëdhjetë e nëntë."
+  en: "Eighty-nine."
+  accept_en: ["Eighty nine.", "89."]
+  tags: [number]
+
+- id: sq.s.num-055
+  text: "Nëntëdhjetë e nëntë."
+  en: "Ninety-nine."
+  accept_en: ["Ninety nine.", "99."]
+  tags: [number]
+
+- id: sq.s.num-056
+  text: "Njëqind libra."
+  en: "One hundred books."
+  accept_en: ["A hundred books.", "100 books."]
+  tags: [number, noun.plural]
+
+- id: sq.s.num-057
+  text: "Njëqind e dhjetë."
+  en: "One hundred and ten."
+  accept_en: ["One hundred ten.", "A hundred and ten.", "110."]
+  tags: [number]
+
+
+# How old?
+- id: sq.s.num-060
+  text: "Sa vjeç je?"
+  en: "How old are you?"
+  context: "to a man"
+  accept: ["Sa vjeç je ti?"]
+  feedback:
+    - when: ["vjeçe"]
+      say: "Vjeçe is for a woman or girl. To a man, say vjeç."
+  tags: [question, age, informal]
+
+- id: sq.s.num-061
+  text: "Sa vjeçe je?"
+  en: "How old are you?"
+  context: "to a woman"
+  accept: ["Sa vjeçe je ti?"]
+  feedback:
+    - when: ["vjeç"]
+      say: "Vjeç is for a man or boy. To a woman, say vjeçe."
+  tags: [question, age, informal]
+
+- id: sq.s.num-062
+  text: "Jam njëzet vjeç."
+  en: "I am twenty years old."
+  context: male
+  accept: ["Unë jam njëzet vjeç."]
+  accept_en: ["I am twenty.", "I am 20 years old.", "I am 20."]
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-063
+  text: "Jam tridhjetë vjeçe."
+  en: "I am thirty years old."
+  context: female
+  accept: ["Unë jam tridhjetë vjeçe."]
+  accept_en: ["I am thirty.", "I am 30 years old.", "I am 30."]
+  feedback:
+    - when: ["vjeç"]
+      say: "A woman says vjeçe."
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-064
+  text: "Ai është dyzet vjeç."
+  en: "He is forty years old."
+  accept_en: ["He is forty.", "He is 40 years old.", "He is 40."]
+  feedback:
+    - when: ["vjeçe"]
+      say: "Ai is masculine, so use vjeç."
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-065
+  text: "Ajo është pesë vjeçe."
+  en: "She is five years old."
+  accept_en: ["She is five.", "She is 5 years old.", "She is 5."]
+  feedback:
+    - when: ["vjeç"]
+      say: "Ajo is feminine, so use vjeçe."
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-066
+  text: "Ben është njëzet e një vjeç."
+  en: "Ben is twenty-one years old."
+  accept_en: ["Ben is twenty one years old.", "Ben is twenty-one.", "Ben is twenty one.", "Ben is 21 years old.", "Ben is 21."]
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-068
+  text: "Ajo është vetëm dhjetë vjeçe."
+  en: "She is only ten years old."
+  accept_en: ["She is only ten.", "She is just ten years old.", "She is only 10 years old."]
+  tags: [statement, age, verb.jam]
+
+- id: sq.s.num-069
+  text: "Sa vjeç jeni?"
+  en: "How old are you?"
+  context: formal
+  accept: ["Sa vjeç jeni ju?", "Sa vjeçe jeni?", "Sa vjeçe jeni ju?"]
+  feedback:
+    - when: ["je"]
+      say: "Je goes with ti. The polite form is jeni."
+  tags: [question, age, formal]
+
+
+# Prices and time
+- id: sq.s.num-070
+  text: "Sa kushton?"
+  en: "How much does it cost?"
+  accept_en: ["How much is it?", "How much does this cost?", "How much is this?", "How much?"]
+  tags: [question, price]
+
+- id: sq.s.num-071
+  text: "Sa kushton libri?"
+  en: "How much does the book cost?"
+  accept_en: ["How much is the book?"]
+  feedback:
+    - when: ["libër"]
+      say: "\"The book\" is the subject of the sentence, so it is definite: libri."
+  tags: [question, price, definite.nominative]
+
+- id: sq.s.num-072
+  text: "Kushton dyqind lekë."
+  en: "It costs two hundred lek."
+  accept_en: ["It costs 200 lek.", "It is two hundred lek.", "It costs two hundred leks.", "It is 200 lek."]
+  feedback:
+    - when: ["lek"]
+      say: "After a number the plural is used: dyqind lekë."
+  tags: [statement, price, number]
+
+- id: sq.s.num-073
+  text: "Libri kushton pesëqind lekë."
+  en: "The book costs five hundred lek."
+  accept_en: ["The book costs 500 lek.", "The book is five hundred lek.", "The book costs five hundred leks."]
+  tags: [statement, price, definite.nominative]
+
+- id: sq.s.num-074
+  text: "Çanta kushton njëqind euro."
+  en: "The bag costs one hundred euros."
+  accept_en: ["The bag costs a hundred euros.", "The bag costs 100 euros.", "The bag costs one hundred euro.", "The bag is one hundred euros."]
+  tags: [statement, price, definite.nominative]
+
+- id: sq.s.num-075
+  text: "Është shumë shtrenjtë."
+  en: "It is very expensive."
+  accept_en: ["That is very expensive.", "This is very expensive."]
+  tags: [statement, price]
+
+- id: sq.s.num-076
+  text: "Nuk është shtrenjtë."
+  en: "It is not expensive."
+  accept: ["S'është shtrenjtë."]
+  accept_en: ["That is not expensive.", "This is not expensive."]
+  tags: [statement, price, negation]
+
+- id: sq.s.num-077
+  text: "Është lirë."
+  en: "It is cheap."
+  accept_en: ["That is cheap.", "This is cheap.", "It is inexpensive."]
+  tags: [statement, price]
+
+- id: sq.s.num-078
+  text: "Sa kushton çanta?"
+  en: "How much does the bag cost?"
+  accept_en: ["How much is the bag?"]
+  tags: [question, price, definite.nominative]
+
+- id: sq.s.num-080
+  text: "Sa është ora?"
+  en: "What time is it?"
+  accept_en: ["What is the time?"]
+  tags: [question, time]
+
+- id: sq.s.num-081
+  text: "Ora është dy."
+  en: "It is two o'clock."
+  accept: ["Është ora dy."]
+  accept_en: ["It is two.", "It is 2 o'clock.", "The time is two o'clock."]
+  tags: [statement, time]
+
+- id: sq.s.num-082
+  text: "Ora është tre e gjysmë."
+  en: "It is half past three."
+  accept: ["Është ora tre e gjysmë."]
+  accept_en: ["It is three thirty.", "It is 3:30."]
+  tags: [statement, time]
+
+- id: sq.s.num-083
+  text: "Ora është pesë e një çerek."
+  en: "It is a quarter past five."
+  accept: ["Ora është pesë e çerek.", "Është ora pesë e një çerek."]
+  accept_en: ["It is quarter past five.", "It is five fifteen.", "It is 5:15."]
+  tags: [statement, time]
+
+- id: sq.s.num-084
+  text: "Ora është gjashtë pa një çerek."
+  en: "It is a quarter to six."
+  accept: ["Ora është gjashtë pa çerek.", "Është ora gjashtë pa një çerek."]
+  accept_en: ["It is quarter to six.", "It is five forty-five.", "It is 5:45."]
+  tags: [statement, time]
+
+- id: sq.s.num-085
+  text: "Tani ora është tetë."
+  en: "It is eight o'clock now."
+  accept: ["Ora është tetë tani.", "Tani është ora tetë."]
+  accept_en: ["Now it is eight o'clock.", "It is eight now.", "Now it is eight."]
+  tags: [statement, time]
+
+- id: sq.s.num-086
+  text: "Ora është dhjetë pa dhjetë."
+  en: "It is ten to ten."
+  accept: ["Është ora dhjetë pa dhjetë."]
+  accept_en: ["It is ten minutes to ten.", "It is nine fifty.", "It is 9:50."]
+  tags: [statement, time]
+
+- id: sq.s.num-087
+  text: "Ora është nëntë e njëzet."
+  en: "It is twenty past nine."
+  accept: ["Është ora nëntë e njëzet."]
+  accept_en: ["It is nine twenty.", "It is twenty minutes past nine.", "It is 9:20."]
+  tags: [statement, time]
+
+- id: sq.s.num-088
+  text: "Pesë minuta, ju lutem."
+  en: "Five minutes, please."
+  accept_en: ["5 minutes, please."]
+  tags: [time, politeness]
+

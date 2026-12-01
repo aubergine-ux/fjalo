@@ -1,0 +1,306 @@
+# Zero to ten
+- id: sq.w.zero
+  text: "zero"
+  en: ["zero"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.nje
+  text: "një"
+  en: ["one", "a", "an"]
+  pos: numeral
+  tags: [number]
+  note: "Also the word for \"a\": një libër is \"a book\" or \"one book\"."
+
+- id: sq.w.dy
+  text: "dy"
+  en: ["two"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.tre
+  text: "tre"
+  en: ["three"]
+  pos: numeral
+  tags: [number, numeral.gender]
+  note: "With feminine nouns it becomes tri."
+
+- id: sq.w.kater
+  text: "katër"
+  en: ["four"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.pese
+  text: "pesë"
+  en: ["five"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.gjashte
+  text: "gjashtë"
+  en: ["six"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.shtate
+  text: "shtatë"
+  en: ["seven"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.tete
+  text: "tetë"
+  en: ["eight"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.nente
+  text: "nëntë"
+  en: ["nine"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.dhjete
+  text: "dhjetë"
+  en: ["ten"]
+  pos: numeral
+  tags: [number]
+
+
+# Counting things
+- id: sq.w.liber
+  text: "libër"
+  en: ["book"]
+  pos: noun
+  gender: m
+  forms: { def_nom: "libri", pl: "libra" }
+  tags: [noun.masc]
+
+- id: sq.w.cante
+  text: "çantë"
+  en: ["bag"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "çanta" }
+  tags: [noun.fem]
+  note: "The plural is also çanta."
+
+- id: sq.w.molle
+  text: "mollë"
+  en: ["apple"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "molla", def_pl: "mollët", abl: "molle" }
+  tags: [noun.fem]
+  note: "The plural is the same as the singular: një mollë, dy mollë."
+
+- id: sq.w.kam
+  text: "kam"
+  en: ["I have"]
+  pos: verb
+  tags: [verb.kam]
+
+- id: sq.w.ke
+  text: "ke"
+  en: ["you have"]
+  pos: verb
+  tags: [verb.kam, informal]
+  note: "For one person you address as ti."
+
+- id: sq.w.sa
+  text: "sa"
+  en: ["how many", "how much"]
+  pos: adverb
+  tags: [question]
+
+- id: sq.w.tri
+  text: "tri"
+  en: ["three (feminine)"]
+  pos: numeral
+  tags: [number, numeral.gender]
+  note: "Used with feminine nouns: tri çanta. With masculine nouns use tre."
+
+
+# Up to a hundred
+- id: sq.w.njembedhjete
+  text: "njëmbëdhjetë"
+  en: ["eleven"]
+  pos: numeral
+  tags: [number]
+  note: "Literally \"one on ten\". All numbers from 11 to 19 are built this way."
+
+- id: sq.w.dymbedhjete
+  text: "dymbëdhjetë"
+  en: ["twelve"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.pesembedhjete
+  text: "pesëmbëdhjetë"
+  en: ["fifteen"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.njezet
+  text: "njëzet"
+  en: ["twenty"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.tridhjete
+  text: "tridhjetë"
+  en: ["thirty"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.dyzet
+  text: "dyzet"
+  en: ["forty"]
+  pos: numeral
+  tags: [number]
+  note: "Twenty and forty are built on an old word for \"a score\": një-zet, dy-zet."
+
+- id: sq.w.pesedhjete
+  text: "pesëdhjetë"
+  en: ["fifty"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.gjashtedhjete
+  text: "gjashtëdhjetë"
+  en: ["sixty"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.shtatedhjete
+  text: "shtatëdhjetë"
+  en: ["seventy"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.tetedhjete
+  text: "tetëdhjetë"
+  en: ["eighty"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.nentedhjete
+  text: "nëntëdhjetë"
+  en: ["ninety"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.njeqind
+  text: "njëqind"
+  en: ["one hundred", "a hundred"]
+  pos: numeral
+  tags: [number]
+
+
+# How old?
+- id: sq.w.vjec
+  text: "vjeç"
+  en: ["years old"]
+  pos: adjective
+  forms: { f: "vjeçe" }
+  tags: [age]
+  note: "Vjeç for a man or boy, vjeçe for a woman or girl."
+
+- id: sq.w.tani
+  text: "tani"
+  en: ["now"]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.vetem
+  text: "vetëm"
+  en: ["only", "just"]
+  pos: adverb
+  tags: [adverb]
+
+
+# Prices and time
+- id: sq.w.lek
+  text: "lek"
+  en: ["lek"]
+  pos: noun
+  gender: m
+  forms: { pl: "lekë" }
+  tags: [noun.masc, price]
+  note: "The Albanian currency. After a number it is lekë."
+
+- id: sq.w.kushton
+  text: "kushton"
+  en: ["costs", "it costs"]
+  pos: verb
+  tags: [verb.present, price]
+
+- id: sq.w.shtrenjte
+  text: "shtrenjtë"
+  en: ["expensive"]
+  pos: adverb
+  tags: [adverb, price]
+
+- id: sq.w.lire
+  text: "lirë"
+  en: ["cheap"]
+  pos: adverb
+  tags: [adverb, price]
+
+- id: sq.w.dyqind
+  text: "dyqind"
+  en: ["two hundred"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.peseqind
+  text: "pesëqind"
+  en: ["five hundred"]
+  pos: numeral
+  tags: [number]
+
+- id: sq.w.euro
+  text: "euro"
+  en: ["euro", "euros"]
+  pos: noun
+  gender: m
+  tags: [noun.masc, price]
+
+- id: sq.w.ore
+  text: "orë"
+  en: ["hour", "clock", "o'clock"]
+  pos: noun
+  gender: f
+  forms: { def_nom: "ora", def_acc: "orën" }
+  tags: [noun.fem, time]
+
+- id: sq.w.gjysme
+  text: "gjysmë"
+  en: ["half"]
+  pos: noun
+  gender: f
+  tags: [noun.fem, time]
+
+- id: sq.w.cerek
+  text: "çerek"
+  en: ["quarter"]
+  pos: noun
+  gender: m
+  tags: [noun.masc, time]
+
+- id: sq.w.pa
+  text: "pa"
+  en: ["without", "to (with time)"]
+  pos: preposition
+  tags: [time]
+  note: "Ora është gjashtë pa dhjetë is \"ten to six\", literally \"six without ten\"."
+
+- id: sq.w.minute
+  text: "minutë"
+  en: ["minute"]
+  pos: noun
+  gender: f
+  forms: { pl: "minuta" }
+  tags: [noun.fem, time]
+

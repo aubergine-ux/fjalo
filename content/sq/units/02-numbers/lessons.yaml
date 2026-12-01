@@ -1,0 +1,89 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.zero-ten
+    title: "Zero to ten"
+    icon: numbers
+    lessons:
+      - id: sq.l.num-1
+        words: [sq.w.zero, sq.w.nje, sq.w.dy, sq.w.tre, sq.w.kater, sq.w.pese]
+        sentences: [sq.s.num-001, sq.s.num-002, sq.s.num-003, sq.s.num-004, sq.s.num-005, sq.s.num-006]
+      - id: sq.l.num-2
+        words: [sq.w.gjashte, sq.w.shtate, sq.w.tete, sq.w.nente, sq.w.dhjete]
+        sentences: [sq.s.num-010, sq.s.num-011, sq.s.num-012, sq.s.num-013, sq.s.num-014, sq.s.num-015, sq.s.num-016]
+
+  - id: sq.sk.counting
+    title: "Counting things"
+    icon: book
+    tip: sq.g.plural-numbers
+    lessons:
+      - id: sq.l.count-1
+        words: [sq.w.liber, sq.w.cante, sq.w.molle, sq.w.kam, sq.w.ke, sq.w.sa, sq.w.tri]
+        sentences: [sq.s.num-020, sq.s.num-021, sq.s.num-022, sq.s.num-023, sq.s.num-024, sq.s.num-025, sq.s.num-026, sq.s.num-027]
+      - id: sq.l.count-2
+        sentences: [sq.s.num-030, sq.s.num-031, sq.s.num-032, sq.s.num-033, sq.s.num-034, sq.s.num-035]
+        exercises:
+          - type: choose_ending
+            item: sq.s.num-021
+            blank: "libra"
+            options: ["libër", "libri"]
+            tag: noun.plural
+            explain: "After a number above one the noun is plural: libër becomes libra."
+          - type: choose_ending
+            item: sq.s.num-023
+            blank: "tri"
+            options: ["tre", "një"]
+            tag: numeral.gender
+            explain: "Çantë is feminine, so \"three\" takes its feminine form: tri çanta."
+          - type: choose_ending
+            item: sq.s.num-035
+            blank: "tre"
+            options: ["tri", "një"]
+            tag: numeral.gender
+            explain: "Libër is masculine, so \"three\" is tre: tre libra."
+
+  - id: sq.sk.hundred
+    title: "Up to a hundred"
+    icon: star
+    tip: sq.g.numbers-pattern
+    lessons:
+      - id: sq.l.hund-1
+        words: [sq.w.njembedhjete, sq.w.dymbedhjete, sq.w.pesembedhjete, sq.w.njezet, sq.w.tridhjete]
+        sentences: [sq.s.num-040, sq.s.num-041, sq.s.num-042, sq.s.num-043, sq.s.num-044, sq.s.num-045, sq.s.num-046]
+      - id: sq.l.hund-2
+        words: [sq.w.dyzet, sq.w.pesedhjete, sq.w.gjashtedhjete, sq.w.shtatedhjete, sq.w.tetedhjete, sq.w.nentedhjete, sq.w.njeqind]
+        sentences: [sq.s.num-050, sq.s.num-051, sq.s.num-052, sq.s.num-053, sq.s.num-054, sq.s.num-055, sq.s.num-056, sq.s.num-057]
+
+  - id: sq.sk.age
+    title: "How old?"
+    icon: calendar
+    tip: sq.g.age
+    lessons:
+      - id: sq.l.age-1
+        words: [sq.w.vjec, sq.w.tani, sq.w.vetem]
+        sentences: [sq.s.num-060, sq.s.num-061, sq.s.num-062, sq.s.num-063, sq.s.num-064, sq.s.num-065, sq.s.num-066, sq.s.num-068, sq.s.num-069]
+        exercises:
+          - type: choose_ending
+            item: sq.s.num-065
+            blank: "vjeçe"
+            options: ["vjeç", "vjet"]
+            tag: age
+            explain: "Ajo is feminine, so the word takes -e: pesë vjeçe."
+          - type: choose_ending
+            item: sq.s.num-064
+            blank: "vjeç"
+            options: ["vjeçe", "vjet"]
+            tag: age
+            explain: "Ai is masculine, so the word has no ending: dyzet vjeç."
+
+  - id: sq.sk.prices-time
+    title: "Prices and time"
+    icon: clock
+    tip: sq.g.time
+    lessons:
+      - id: sq.l.price-1
+        words: [sq.w.lek, sq.w.kushton, sq.w.shtrenjte, sq.w.lire, sq.w.dyqind, sq.w.peseqind, sq.w.euro]
+        sentences: [sq.s.num-070, sq.s.num-071, sq.s.num-072, sq.s.num-073, sq.s.num-074, sq.s.num-075, sq.s.num-076, sq.s.num-077, sq.s.num-078]
+      - id: sq.l.time-1
+        words: [sq.w.ore, sq.w.gjysme, sq.w.cerek, sq.w.pa, sq.w.minute]
+        sentences: [sq.s.num-080, sq.s.num-081, sq.s.num-082, sq.s.num-083, sq.s.num-084, sq.s.num-085, sq.s.num-086, sq.s.num-087, sq.s.num-088]

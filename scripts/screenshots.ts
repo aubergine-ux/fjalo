@@ -183,11 +183,11 @@ async function capture(browser: Browser, target: Target, theme: 'light' | 'dark'
 async function hero(browser: Browser) {
   const videoDir = fs.mkdtempSync(path.join(os.tmpdir(), 'fjalo-hero-'));
   const context = await browser.newContext({
-    viewport: { width: 390, height: 844 },
+    viewport: { width: 390, height: 640 },
     colorScheme: 'light',
     isMobile: true,
     hasTouch: true,
-    recordVideo: { dir: videoDir, size: { width: 390, height: 844 } },
+    recordVideo: { dir: videoDir, size: { width: 390, height: 640 } },
   });
   const page = await context.newPage();
   await seed(page, 'sk');
@@ -233,7 +233,7 @@ async function hero(browser: Browser) {
   const out = path.join(ROOT, 'docs/images/hero.gif');
   execFileSync('ffmpeg', [
     '-loglevel', 'error', '-y', '-sseof', `-${seconds}`, '-i', video, '-ss', '3.4',
-    '-vf', 'fps=12,scale=320:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer:bayer_scale=4',
+    '-vf', 'fps=12,scale=360:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer:bayer_scale=4',
     out,
   ]);
   console.log(`hero.gif ${(fs.statSync(out).size / 1048576).toFixed(1)} MB`);

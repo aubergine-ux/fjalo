@@ -1,0 +1,629 @@
+# Days of the week
+- id: sk.s.day-001
+  text: Dnes je pondelok.
+  en: Today is Monday.
+  accept: [Je pondelok.]
+  accept_en: [It is Monday today., It is Monday.]
+  tags: [statement, day]
+
+- id: sk.s.day-002
+  text: Zajtra je utorok.
+  en: Tomorrow is Tuesday.
+  accept: [Zajtra bude utorok.]
+  accept_en: [It is Tuesday tomorrow.]
+  tags: [statement, day]
+
+- id: sk.s.day-003
+  text: Dnes je streda.
+  en: Today is Wednesday.
+  accept: [Je streda.]
+  accept_en: [It is Wednesday today., It is Wednesday.]
+  tags: [statement, day]
+
+- id: sk.s.day-004
+  text: Zajtra je štvrtok.
+  en: Tomorrow is Thursday.
+  accept: [Zajtra bude štvrtok.]
+  accept_en: [It is Thursday tomorrow.]
+  tags: [statement, day]
+
+- id: sk.s.day-005
+  text: Dnes je piatok.
+  en: Today is Friday.
+  accept: [Je piatok.]
+  accept_en: [It is Friday today., It is Friday.]
+  tags: [statement, day]
+
+- id: sk.s.day-006
+  text: Zajtra je sobota.
+  en: Tomorrow is Saturday.
+  accept: [Zajtra bude sobota.]
+  accept_en: [It is Saturday tomorrow.]
+  tags: [statement, day]
+
+- id: sk.s.day-007
+  text: Dnes je nedeľa.
+  en: Today is Sunday.
+  accept: [Je nedeľa.]
+  accept_en: [It is Sunday today., It is Sunday.]
+  tags: [statement, day]
+
+- id: sk.s.day-008
+  text: Dnes nie je sobota.
+  en: Today is not Saturday.
+  accept_en: [It is not Saturday today.]
+  tags: [statement, negation, day]
+
+- id: sk.s.day-010
+  text: V pondelok pracujem.
+  en: I work on Monday.
+  accept: [Pracujem v pondelok.]
+  accept_en: [On Monday I work., I am working on Monday., I work on Mondays.]
+  tags: [statement, verb.present, day, preposition.v, routine]
+
+- id: sk.s.day-011
+  text: V sobotu nepracujem.
+  en: I do not work on Saturday.
+  accept: [Nepracujem v sobotu.]
+  accept_en: [On Saturday I do not work., I am not working on Saturday., I do not work on Saturdays.]
+  feedback:
+    - when: [sobota, sobote]
+      say: "\"On\" a day is v with the accusative: v sobotu, not v {given}."
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nepracujem."
+  tags: [statement, negation, verb.present, day, preposition.v, case.accusative, routine]
+
+- id: sk.s.day-012
+  text: V nedeľu mám voľno.
+  en: I am free on Sunday.
+  accept: [Mám voľno v nedeľu.]
+  accept_en: [I have Sunday off., On Sunday I am free., I have the day off on Sunday., On Sunday I have the day off., I am off on Sunday.]
+  feedback:
+    - when: [nedeľa, nedeli]
+      say: "\"On\" a day is v with the accusative: v nedeľu, not v {given}."
+  tags: [statement, verb.mat, day, preposition.v, case.accusative, routine]
+
+- id: sk.s.day-013
+  text: Pracujem každý deň.
+  en: I work every day.
+  accept: [Každý deň pracujem.]
+  accept_en: [Every day I work.]
+  tags: [statement, verb.present, routine, time]
+
+- id: sk.s.day-014
+  text: Víkend je sobota a nedeľa.
+  en: The weekend is Saturday and Sunday.
+  accept_en: [A weekend is Saturday and Sunday., Weekend is Saturday and Sunday.]
+  tags: [statement, day, conjunction]
+
+- id: sk.s.day-015
+  text: Týždeň má sedem dní.
+  en: A week has seven days.
+  accept_en: [The week has seven days., A week has 7 days., There are seven days in a week.]
+  tags: [statement, time, verb.mat, number.agreement]
+
+- id: sk.s.day-016
+  text: Vo štvrtok idem do Bratislavy.
+  en: I am going to Bratislava on Thursday.
+  accept: [Idem do Bratislavy vo štvrtok.]
+  accept_en: [On Thursday I am going to Bratislava., I go to Bratislava on Thursday.]
+  feedback:
+    - when: [v]
+      say: "Before a cluster such as štv-, v becomes vo so it can be pronounced: vo štvrtok."
+  tags: [statement, verb.ist, day, preposition.v, preposition.do]
+
+- id: sk.s.day-017
+  text: Pracuješ v piatok?
+  en: Do you work on Friday?
+  context: informal
+  accept: [V piatok pracuješ?, Ty pracuješ v piatok?]
+  accept_en: [Are you working on Friday?, Do you work on Fridays?]
+  tags: [question, verb.present, day, preposition.v, informal]
+
+# My day
+- id: sk.s.day-020
+  text: Vstávam skoro.
+  en: I get up early.
+  accept: [Skoro vstávam., Ja vstávam skoro., Vstávam zavčasu.]
+  accept_en: [I wake up early., I am getting up early.]
+  tags: [statement, verb.present, routine, rhythmic]
+
+- id: sk.s.day-021
+  text: Ráno vstávam skoro.
+  en: I get up early in the morning.
+  accept: [Vstávam skoro ráno., Ráno skoro vstávam.]
+  accept_en: [In the morning I get up early.]
+  tags: [statement, verb.present, routine, time]
+
+- id: sk.s.day-022
+  text: V sobotu vstávam neskoro.
+  en: On Saturday I get up late.
+  accept: [Vstávam neskoro v sobotu., V sobotu neskoro vstávam.]
+  accept_en: [I get up late on Saturday., On Saturdays I get up late., I get up late on Saturdays.]
+  feedback:
+    - when: [sobota, sobote]
+      say: "\"On\" a day is v with the accusative: v sobotu."
+  tags: [statement, verb.present, routine, day, case.accusative]
+
+- id: sk.s.day-023
+  text: Ráno sa umývam.
+  en: I wash in the morning.
+  accept: [Umývam sa ráno.]
+  accept_en: [In the morning I wash., I wash myself in the morning., I get washed in the morning., In the morning I wash myself.]
+  feedback:
+    - say: "Sa never starts a sentence. It takes the second place: ráno sa umývam, or umývam sa."
+  tags: [statement, verb.present, reflexive, routine]
+
+- id: sk.s.day-024
+  text: Potom sa obliekam.
+  en: Then I get dressed.
+  accept_en: [Then I dress., Afterwards I get dressed., Then I am getting dressed.]
+  feedback:
+    - say: "Sa takes the second place in the sentence, right after potom: potom sa obliekam."
+  tags: [statement, verb.present, reflexive, routine]
+
+- id: sk.s.day-025
+  text: Každý deň raňajkujem.
+  en: I have breakfast every day.
+  accept: [Raňajkujem každý deň.]
+  accept_en: [I eat breakfast every day., Every day I have breakfast., Every day I eat breakfast.]
+  tags: [statement, verb.present, routine, time]
+
+- id: sk.s.day-026
+  text: Vstávam, umývam sa a raňajkujem.
+  en: I get up, wash and have breakfast.
+  accept_en: ["I get up, wash myself and have breakfast.", "I get up, I wash and I have breakfast.", "I get up, get washed and have breakfast."]
+  tags: [statement, verb.present, reflexive, routine]
+
+- id: sk.s.day-027
+  text: Kedy vstávaš?
+  en: When do you get up?
+  context: informal
+  accept: [Kedy ty vstávaš?]
+  accept_en: [What time do you get up?, When do you wake up?]
+  tags: [question, verb.present, routine, informal]
+
+- id: sk.s.day-030
+  text: Obedujem v práci.
+  en: I have lunch at work.
+  accept: [V práci obedujem.]
+  accept_en: [I eat lunch at work., I am having lunch at work.]
+  tags: [statement, verb.present, routine, preposition.v, case.locative]
+
+- id: sk.s.day-031
+  text: Večeriam doma.
+  en: I have dinner at home.
+  accept: [Doma večeriam.]
+  accept_en: [I eat dinner at home., I am having dinner at home., I have supper at home.]
+  feedback:
+    - when: [domov]
+      say: "Domov means \"homewards\". Being at home is doma."
+  tags: [statement, verb.present, routine]
+
+- id: sk.s.day-032
+  text: Večer čítam knihu.
+  en: In the evening I read a book.
+  accept: [Čítam knihu večer., Večer si čítam knihu.]
+  accept_en: [I read a book in the evening., I am reading a book in the evening., In the evening I am reading a book.]
+  feedback:
+    - when: [kniha]
+      say: "The book is the object, so it is in the accusative: knihu."
+  tags: [statement, verb.present, routine, case.accusative, rhythmic]
+
+- id: sk.s.day-033
+  text: Učím sa po slovensky.
+  en: I am learning Slovak.
+  accept: [Ja sa učím po slovensky., Učím sa slovenčinu.]
+  accept_en: [I am studying Slovak., I learn Slovak., I study Slovak.]
+  tags: [statement, verb.present, reflexive, language]
+
+- id: sk.s.day-034
+  text: V noci spím.
+  en: I sleep at night.
+  accept: [Spím v noci.]
+  accept_en: [At night I sleep., I am sleeping at night.]
+  tags: [statement, verb.present, routine, preposition.v, case.locative]
+
+- id: sk.s.day-035
+  text: Večer som doma.
+  en: I am at home in the evening.
+  accept: [Som večer doma., Som doma večer.]
+  accept_en: [In the evening I am at home., I am home in the evening., In the evening I am home.]
+  tags: [statement, verb.byt, routine]
+
+- id: sk.s.day-036
+  text: Každý deň sa učím.
+  en: I study every day.
+  accept: [Učím sa každý deň.]
+  accept_en: [I learn every day., Every day I study., Every day I learn.]
+  feedback:
+    - say: "Sa takes the second place in the sentence, after \"každý deň\": každý deň sa učím."
+  tags: [statement, verb.present, reflexive, routine]
+
+- id: sk.s.day-037
+  text: Čo čítaš?
+  en: What are you reading?
+  context: informal
+  accept: [Čo ty čítaš?]
+  accept_en: [What do you read?]
+  tags: [question, verb.present, informal]
+
+# Yesterday
+- id: sk.s.day-040
+  text: Včera som bol doma.
+  en: I was at home yesterday.
+  context: male
+  accept: [Včera som bola doma., Bol som včera doma., Bola som včera doma., Včera som doma bol.]
+  accept_en: [Yesterday I was at home., I was home yesterday., Yesterday I was home.]
+  feedback:
+    - when: [je]
+      say: "Je is the present, and it is not the form for \"I\". The past of som is bol som (a man) or bola som (a woman)."
+    - say: "In the past tense, \"I\" keeps the helper som, and it takes the second place: včera som bol doma."
+  tags: [statement, verb.past, verb.byt]
+
+- id: sk.s.day-041
+  text: Včera som bola v práci.
+  en: I was at work yesterday.
+  context: female
+  accept: [Včera som bol v práci., Bola som včera v práci., Bol som včera v práci.]
+  accept_en: [Yesterday I was at work.]
+  feedback:
+    - say: "A woman says bola som, a man says bol som."
+  tags: [statement, verb.past, verb.byt, case.locative]
+
+- id: sk.s.day-042
+  text: Čo si robil včera?
+  en: What did you do yesterday?
+  context: male
+  accept: [Čo si robila včera?, Čo si včera robil?, Čo si včera robila?]
+  accept_en: [What were you doing yesterday?]
+  feedback:
+    - when: [robíš]
+      say: "Robíš is the present. The past is robil si (to a man) or robila si (to a woman)."
+  tags: [question, verb.past, informal]
+
+- id: sk.s.day-043
+  text: Včera som pracoval.
+  en: I worked yesterday.
+  context: male
+  accept: [Včera som pracovala., Pracoval som včera., Pracovala som včera.]
+  accept_en: [Yesterday I worked., I was working yesterday.]
+  feedback:
+    - when: [pracujem]
+      say: "Pracujem is the present. The past is pracoval som (a man) or pracovala som (a woman)."
+  tags: [statement, verb.past, routine]
+
+- id: sk.s.day-044
+  text: Peter bol v škole.
+  en: Peter was at school.
+  accept_en: [Peter was in school., Peter was at the school.]
+  feedback:
+    - when: [bola]
+      say: "Peter is a man, so the past form is bol."
+    - when: [je]
+      say: "Je is the present. The past is bol."
+  tags: [statement, verb.past, verb.byt, case.locative]
+
+- id: sk.s.day-045
+  text: Jana bola doma.
+  en: Jana was at home.
+  accept_en: [Jana was home.]
+  feedback:
+    - when: [bol]
+      say: "Jana is a woman, so the past form ends in -a: bola."
+    - when: [je]
+      say: "Je is the present. The past is bola."
+  tags: [statement, verb.past, verb.byt]
+
+- id: sk.s.day-046
+  text: Čo robíš?
+  en: What are you doing?
+  context: informal
+  accept: [Čo ty robíš?]
+  accept_en: [What do you do?]
+  tags: [question, verb.present, informal]
+
+- id: sk.s.day-047
+  text: Mal som voľno.
+  en: I had the day off.
+  context: male
+  accept: [Mala som voľno., Ja som mal voľno., Ja som mala voľno.]
+  accept_en: [I was free., I had a day off., I had time off., I was off.]
+  tags: [statement, verb.past, verb.mat, routine]
+
+- id: sk.s.day-050
+  text: Včera som čítal knihu.
+  en: I read a book yesterday.
+  context: male
+  accept: [Včera som čítala knihu., Čítal som včera knihu., Čítala som včera knihu.]
+  accept_en: [Yesterday I read a book., I was reading a book yesterday., Yesterday I was reading a book.]
+  tags: [statement, verb.past, case.accusative]
+
+- id: sk.s.day-051
+  text: Spala som dobre.
+  en: I slept well.
+  context: female
+  accept: [Spal som dobre., Dobre som spala., Dobre som spal.]
+  feedback:
+    - say: "A woman says spala som, a man says spal som."
+  tags: [statement, verb.past, routine]
+
+- id: sk.s.day-052
+  text: Jedol som rybu s ryžou.
+  en: I ate fish with rice.
+  context: male
+  accept: [Jedla som rybu s ryžou.]
+  accept_en: [I had fish with rice., I was eating fish with rice., I ate fish and rice.]
+  tags: [statement, verb.past, food, case.accusative, case.instrumental]
+
+- id: sk.s.day-053
+  text: Pila som čaj.
+  en: I drank tea.
+  context: female
+  accept: [Pil som čaj.]
+  accept_en: [I was drinking tea., I had tea., I drank some tea.]
+  tags: [statement, verb.past, drink]
+
+- id: sk.s.day-054
+  text: Išiel som do práce.
+  en: I went to work.
+  context: male
+  accept: [Išla som do práce., Šiel som do práce., Šla som do práce.]
+  accept_en: [I was going to work.]
+  tags: [statement, verb.past, verb.ist, preposition.do, case.genitive]
+
+- id: sk.s.day-055
+  text: Jana išla do školy.
+  en: Jana went to school.
+  accept: [Jana šla do školy.]
+  accept_en: [Jana was going to school.]
+  feedback:
+    - when: [išiel]
+      say: "Jana is a woman, so the past form is išla."
+  tags: [statement, verb.past, verb.ist, preposition.do, case.genitive]
+
+- id: sk.s.day-056
+  text: Peter jedol polievku.
+  en: Peter ate soup.
+  accept_en: [Peter was eating soup., Peter had soup., Peter ate the soup.]
+  feedback:
+    - when: [jedla]
+      say: "Peter is a man, so the past form is jedol."
+  tags: [statement, verb.past, food, case.accusative]
+
+- id: sk.s.day-057
+  text: Včera sme boli v Bratislave.
+  en: We were in Bratislava yesterday.
+  accept: [Boli sme včera v Bratislave., Včera sme v Bratislave boli.]
+  accept_en: [Yesterday we were in Bratislava.]
+  feedback:
+    - when: [bol, bola]
+      say: "\"We\" is more than one person, so the past form is plural: boli sme."
+  tags: [statement, verb.past, verb.byt, case.locative]
+
+# Doing and finishing
+- id: sk.s.day-060
+  text: Píšem list.
+  en: I am writing a letter.
+  accept: [Ja píšem list.]
+  accept_en: [I write a letter.]
+  tags: [statement, verb.present, aspect]
+
+- id: sk.s.day-061
+  text: Zajtra napíšem list.
+  en: I will write a letter tomorrow.
+  accept: [List napíšem zajtra., Napíšem list zajtra.]
+  accept_en: [Tomorrow I will write a letter., I am going to write a letter tomorrow.]
+  feedback:
+    - when: [píšem]
+      say: "Píšem means the writing is going on now. For one finished letter in the future, use the perfective napíšem."
+  tags: [statement, verb.future, aspect]
+
+- id: sk.s.day-062
+  text: Robím úlohu.
+  en: I am doing my homework.
+  accept: [Ja robím úlohu., Robím si úlohu.]
+  accept_en: [I am doing homework., I am doing the homework., I do my homework., I am doing a task.]
+  feedback:
+    - when: [úloha]
+      say: "The homework is the object, so it is in the accusative: úlohu."
+  tags: [statement, verb.present, aspect, case.accusative]
+
+- id: sk.s.day-063
+  text: Urobím to zajtra.
+  en: I will do it tomorrow.
+  accept: [Zajtra to urobím.]
+  accept_en: [Tomorrow I will do it., I will get it done tomorrow., I am going to do it tomorrow.]
+  feedback:
+    - when: [robím]
+      say: "Robím means I am doing it now. To say it will get done, use the perfective urobím."
+  tags: [statement, verb.future, aspect]
+
+- id: sk.s.day-064
+  text: Kupujem chlieb.
+  en: I am buying bread.
+  accept: [Ja kupujem chlieb.]
+  accept_en: [I buy bread.]
+  tags: [statement, verb.present, aspect, food]
+
+- id: sk.s.day-065
+  text: Kúpim chlieb a mlieko.
+  en: I will buy bread and milk.
+  accept: [Kúpim mlieko a chlieb.]
+  accept_en: [I am going to buy bread and milk., I will buy milk and bread.]
+  feedback:
+    - when: [kupujem]
+      say: "Kupujem means I am buying now. One finished purchase in the future is the perfective kúpim."
+  tags: [statement, verb.future, aspect, food]
+
+- id: sk.s.day-066
+  text: Čo kupuješ?
+  en: What are you buying?
+  context: informal
+  accept: [Čo ty kupuješ?]
+  accept_en: [What do you buy?]
+  tags: [question, verb.present, aspect, informal]
+
+- id: sk.s.day-067
+  text: Zajtra kúpim lístok.
+  en: I will buy a ticket tomorrow.
+  accept: [Lístok kúpim zajtra., Kúpim lístok zajtra.]
+  accept_en: [Tomorrow I will buy a ticket., I am going to buy a ticket tomorrow.]
+  feedback:
+    - when: [kupujem]
+      say: "One finished purchase in the future is the perfective kúpim."
+  tags: [statement, verb.future, aspect, transport]
+
+- id: sk.s.day-070
+  text: Písal som list.
+  en: I was writing a letter.
+  context: male
+  accept: [Písala som list., Ja som písal list.]
+  accept_en: [I wrote a letter.]
+  feedback:
+    - when: [napísal, napísala]
+      say: "Napísal means the letter got finished. For writing that was going on, use písal."
+  tags: [statement, verb.past, aspect]
+
+- id: sk.s.day-071
+  text: Napísal som list.
+  en: I wrote a letter.
+  context: male
+  accept: [Napísala som list., Ja som napísal list.]
+  accept_en: [I have written a letter., I finished writing a letter., I have written the letter.]
+  feedback:
+    - when: [písal, písala]
+      say: "Písal means the writing was going on. For a finished letter, use the perfective napísal."
+  tags: [statement, verb.past, aspect]
+
+- id: sk.s.day-072
+  text: Už som urobil úlohu.
+  en: I have already done my homework.
+  context: male
+  accept: [Už som urobila úlohu., Úlohu som už urobil., Úlohu som už urobila., Už som si urobil úlohu.]
+  accept_en: [I already did my homework., I have already done the homework., I have done my homework already., I have already finished my homework.]
+  feedback:
+    - when: [robil, robila]
+      say: "\"Already done\" is a finished action, so use the perfective: urobil."
+  tags: [statement, verb.past, aspect, case.accusative]
+
+- id: sk.s.day-073
+  text: Kúpil som lístok.
+  en: I bought a ticket.
+  context: male
+  accept: [Kúpila som lístok., Ja som kúpil lístok.]
+  accept_en: [I have bought a ticket., I bought the ticket.]
+  tags: [statement, verb.past, aspect, transport]
+
+- id: sk.s.day-074
+  text: Jana kúpila chlieb.
+  en: Jana bought bread.
+  accept_en: [Jana has bought bread., Jana bought the bread., Jana bought some bread.]
+  feedback:
+    - when: [kúpil]
+      say: "Jana is a woman, so the past form ends in -a: kúpila."
+  tags: [statement, verb.past, aspect, food]
+
+- id: sk.s.day-075
+  text: Celý deň som pracoval.
+  en: I worked all day.
+  context: male
+  accept: [Celý deň som pracovala., Pracoval som celý deň., Pracovala som celý deň.]
+  accept_en: [I was working all day., I worked the whole day., I worked all day long.]
+  tags: [statement, verb.past, routine]
+
+- id: sk.s.day-076
+  text: Peter napísal list.
+  en: Peter wrote a letter.
+  accept_en: [Peter has written a letter., Peter wrote the letter.]
+  feedback:
+    - when: [napísala]
+      say: "Peter is a man, so the past form is napísal."
+  tags: [statement, verb.past, aspect]
+
+- id: sk.s.day-077
+  text: Čo si kúpil?
+  en: What did you buy?
+  context: male
+  accept: [Čo si kúpila?, Čo si ty kúpil?]
+  accept_en: [What have you bought?]
+  tags: [question, verb.past, aspect, informal]
+
+# Tomorrow
+- id: sk.s.day-080
+  text: Zajtra budem doma.
+  en: I will be at home tomorrow.
+  accept: [Budem zajtra doma., Zajtra doma budem.]
+  accept_en: [Tomorrow I will be at home., I will be home tomorrow., Tomorrow I will be home.]
+  feedback:
+    - when: [som]
+      say: "Som is the present. The future of byť is budem."
+  tags: [statement, verb.future, verb.byt]
+
+- id: sk.s.day-081
+  text: Zajtra budem pracovať.
+  en: I will work tomorrow.
+  accept: [Budem zajtra pracovať., Zajtra pracovať budem.]
+  accept_en: [I will be working tomorrow., Tomorrow I will work., I am going to work tomorrow., Tomorrow I will be working.]
+  feedback:
+    - when: [pracujem]
+      say: "After budem the verb is in the infinitive: budem pracovať."
+    - say: "The future of an ongoing action is budem with the infinitive: budem pracovať."
+  tags: [statement, verb.future, routine]
+
+- id: sk.s.day-082
+  text: Čo budeš robiť zajtra?
+  en: What will you do tomorrow?
+  context: informal
+  accept: [Čo budeš zajtra robiť?, Čo zajtra budeš robiť?]
+  accept_en: [What are you going to do tomorrow?, What will you be doing tomorrow?, What are you doing tomorrow?]
+  feedback:
+    - when: [robíš]
+      say: "After budeš the verb is in the infinitive: budeš robiť."
+  tags: [question, verb.future, informal]
+
+- id: sk.s.day-083
+  text: Večer budem čítať.
+  en: I will read in the evening.
+  accept: [Budem čítať večer., Večer si budem čítať.]
+  accept_en: [In the evening I will read., I will be reading in the evening., I am going to read in the evening.]
+  feedback:
+    - when: [čítam]
+      say: "After budem the verb is in the infinitive: budem čítať."
+  tags: [statement, verb.future, routine]
+
+- id: sk.s.day-084
+  text: V nedeľu budem spať.
+  en: I will sleep on Sunday.
+  accept: [Budem spať v nedeľu.]
+  accept_en: [On Sunday I will sleep., I am going to sleep on Sunday., I will be sleeping on Sunday.]
+  feedback:
+    - when: [spím]
+      say: "After budem the verb is in the infinitive: budem spať."
+  tags: [statement, verb.future, routine, day]
+
+- id: sk.s.day-085
+  text: Peter bude v škole.
+  en: Peter will be at school.
+  accept_en: [Peter will be in school., Peter is going to be at school.]
+  feedback:
+    - when: [je]
+      say: "Je is the present. The future is bude."
+  tags: [statement, verb.future, verb.byt, case.locative]
+
+- id: sk.s.day-086
+  text: Zajtra bude pondelok.
+  en: Tomorrow will be Monday.
+  accept: [Zajtra je pondelok.]
+  accept_en: [It will be Monday tomorrow., Tomorrow is Monday.]
+  tags: [statement, verb.future, day]
+
+- id: sk.s.day-087
+  text: Zajtra nebudem pracovať.
+  en: I will not work tomorrow.
+  accept: [Nebudem zajtra pracovať., Zajtra pracovať nebudem.]
+  accept_en: [I will not be working tomorrow., Tomorrow I will not work., I am not going to work tomorrow., I am not working tomorrow.]
+  feedback:
+    - when: [nie]
+      say: "The negative is one word: nebudem."
+  tags: [statement, negation, verb.future, routine]

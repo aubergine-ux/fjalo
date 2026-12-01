@@ -1,0 +1,395 @@
+# Days of the week
+- id: sk.w.pondelok
+  text: pondelok
+  en: [Monday]
+  pos: noun
+  gender: m
+  tags: [noun.masc, day]
+  note: Days of the week are written with a small letter.
+
+- id: sk.w.utorok
+  text: utorok
+  en: [Tuesday]
+  pos: noun
+  gender: m
+  tags: [noun.masc, day]
+
+- id: sk.w.streda
+  text: streda
+  en: [Wednesday]
+  pos: noun
+  gender: f
+  forms: { acc: stredu }
+  tags: [noun.fem, day]
+
+- id: sk.w.stvrtok
+  text: štvrtok
+  en: [Thursday]
+  pos: noun
+  gender: m
+  tags: [noun.masc, day]
+
+- id: sk.w.piatok
+  text: piatok
+  en: [Friday]
+  pos: noun
+  gender: m
+  tags: [noun.masc, day]
+
+- id: sk.w.sobota
+  text: sobota
+  en: [Saturday]
+  pos: noun
+  gender: f
+  forms: { acc: sobotu }
+  tags: [noun.fem, day]
+
+- id: sk.w.nedela
+  text: nedeľa
+  en: [Sunday]
+  pos: noun
+  gender: f
+  forms: { acc: nedeľu }
+  tags: [noun.fem, day]
+
+- id: sk.w.tyzden
+  text: týždeň
+  en: [week]
+  pos: noun
+  gender: m
+  tags: [noun.masc, time]
+
+- id: sk.w.vikend
+  text: víkend
+  en: [weekend]
+  pos: noun
+  gender: m
+  tags: [noun.masc, time]
+
+- id: sk.w.kazdy
+  text: každý
+  en: [every, each]
+  pos: determiner
+  forms: { f: každá, n: každé }
+  tags: [adjective.agreement, time]
+
+- id: sk.w.pracujem
+  text: pracujem
+  en: [I work]
+  pos: verb
+  forms: { 2sg: pracuješ, 3sg: pracuje, neg: nepracujem }
+  tags: [verb.present, routine]
+
+- id: sk.w.volno
+  text: voľno
+  en: [time off, free time]
+  pos: noun
+  gender: n
+  tags: [noun.neut, routine]
+  note: Mám voľno means "I am free" or "I have the day off".
+
+# My day
+- id: sk.w.vstavam
+  text: vstávam
+  en: [I get up]
+  pos: verb
+  forms: { 2sg: vstávaš }
+  tags: [verb.present, routine]
+
+- id: sk.w.ranajkujem
+  text: raňajkujem
+  en: [I have breakfast]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sk.w.umyvam-sa
+  text: umývam sa
+  en: [I wash, I wash myself]
+  pos: phrase
+  forms: { inverted: sa umývam }
+  tags: [verb.present, reflexive, routine]
+
+- id: sk.w.obliekam-sa
+  text: obliekam sa
+  en: [I get dressed]
+  pos: phrase
+  forms: { inverted: sa obliekam }
+  tags: [verb.present, reflexive, routine]
+
+- id: sk.w.skoro
+  text: skoro
+  en: [early]
+  pos: adverb
+  tags: [adverb, time]
+
+- id: sk.w.neskoro
+  text: neskoro
+  en: [late]
+  pos: adverb
+  tags: [adverb, time]
+
+- id: sk.w.obedujem
+  text: obedujem
+  en: [I have lunch]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sk.w.veceriam
+  text: večeriam
+  en: [I have dinner]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sk.w.ucim-sa
+  text: učím sa
+  en: [I learn, I study]
+  pos: phrase
+  forms: { inverted: sa učím }
+  tags: [verb.present, reflexive, routine]
+
+- id: sk.w.citam
+  text: čítam
+  en: [I read, I am reading]
+  pos: verb
+  forms: { 2sg: čítaš }
+  tags: [verb.present, routine, rhythmic]
+  note: The ending is a short -am because čít- is already long.
+
+- id: sk.w.spim
+  text: spím
+  en: [I sleep]
+  pos: verb
+  tags: [verb.present, routine]
+
+- id: sk.w.doma
+  text: doma
+  en: [at home]
+  pos: adverb
+  tags: [adverb, place]
+  note: Doma is where you are; domov is where you are going.
+
+- id: sk.w.kniha
+  text: kniha
+  en: [book]
+  pos: noun
+  gender: f
+  forms: { acc: knihu }
+  tags: [noun.fem]
+
+# Yesterday
+- id: sk.w.bol
+  text: bol
+  en: [was]
+  pos: verb
+  forms: { f: bola, n: bolo, pl: boli }
+  tags: [verb.past, verb.byt]
+  note: Bol for a man, bola for a woman, bolo for a neuter noun, boli for several.
+
+- id: sk.w.robim
+  text: robím
+  en: [I do, I am doing, I make]
+  pos: verb
+  forms: { 2sg: robíš }
+  tags: [verb.present, routine]
+
+- id: sk.w.robil
+  text: robil
+  en: [did, was doing]
+  pos: verb
+  forms: { f: robila, pl: robili }
+  tags: [verb.past]
+
+- id: sk.w.mal
+  text: mal
+  en: [had]
+  pos: verb
+  forms: { f: mala, pl: mali }
+  tags: [verb.past, verb.mat]
+
+- id: sk.w.pracoval
+  text: pracoval
+  en: [worked]
+  pos: verb
+  forms: { f: pracovala, pl: pracovali }
+  tags: [verb.past]
+
+- id: sk.w.vcera
+  text: včera
+  en: [yesterday]
+  pos: adverb
+  tags: [adverb, time]
+
+- id: sk.w.cital
+  text: čítal
+  en: [read (past), was reading]
+  pos: verb
+  forms: { f: čítala }
+  tags: [verb.past]
+
+- id: sk.w.spal
+  text: spal
+  en: [slept]
+  pos: verb
+  forms: { f: spala }
+  tags: [verb.past]
+
+- id: sk.w.jedol
+  text: jedol
+  en: [ate]
+  pos: verb
+  forms: { f: jedla }
+  tags: [verb.past]
+
+- id: sk.w.pil
+  text: pil
+  en: [drank]
+  pos: verb
+  forms: { f: pila }
+  tags: [verb.past]
+
+- id: sk.w.isiel
+  text: išiel
+  en: [went]
+  pos: verb
+  forms: { f: išla, pl: išli }
+  tags: [verb.past, verb.ist]
+  note: The past of idem. A woman says išla.
+
+- id: sk.w.sme
+  text: sme
+  en: [we are]
+  pos: verb
+  tags: [verb.byt]
+  note: Also the helper for "we" in the past tense (boli sme).
+
+# Doing and finishing
+- id: sk.w.pisem
+  text: píšem
+  en: [I write, I am writing]
+  pos: verb
+  tags: [verb.present, aspect]
+
+- id: sk.w.napisem
+  text: napíšem
+  en: [I will write]
+  pos: verb
+  tags: [verb.future, aspect]
+  note: Perfective. It looks like a present form, but it means a finished action in the future.
+
+- id: sk.w.urobim
+  text: urobím
+  en: [I will do, I will get done]
+  pos: verb
+  tags: [verb.future, aspect]
+  note: Perfective partner of robím.
+
+- id: sk.w.kupujem
+  text: kupujem
+  en: [I buy, I am buying]
+  pos: verb
+  forms: { 2sg: kupuješ }
+  tags: [verb.present, aspect]
+
+- id: sk.w.kupim
+  text: kúpim
+  en: [I will buy]
+  pos: verb
+  tags: [verb.future, aspect]
+  note: Perfective partner of kupujem.
+
+- id: sk.w.list
+  text: list
+  en: [letter]
+  pos: noun
+  gender: m
+  tags: [noun.masc]
+
+- id: sk.w.uloha
+  text: úloha
+  en: [homework, task]
+  pos: noun
+  gender: f
+  forms: { acc: úlohu }
+  tags: [noun.fem]
+
+- id: sk.w.pisal
+  text: písal
+  en: [was writing]
+  pos: verb
+  forms: { f: písala }
+  tags: [verb.past, aspect]
+
+- id: sk.w.napisal
+  text: napísal
+  en: [wrote, has written]
+  pos: verb
+  forms: { f: napísala }
+  tags: [verb.past, aspect]
+  note: Perfective. The writing is finished.
+
+- id: sk.w.urobil
+  text: urobil
+  en: [finished, has done]
+  pos: verb
+  forms: { f: urobila }
+  tags: [verb.past, aspect]
+  note: Perfective partner of robil.
+
+- id: sk.w.kupil
+  text: kúpil
+  en: [bought]
+  pos: verb
+  forms: { f: kúpila }
+  tags: [verb.past, aspect]
+
+- id: sk.w.cely
+  text: celý
+  en: [whole, all]
+  pos: adjective
+  forms: { f: celá, n: celé }
+  tags: [adjective.agreement]
+
+# Tomorrow
+- id: sk.w.budem
+  text: budem
+  en: [I will be, I will]
+  pos: verb
+  forms: { neg: nebudem }
+  tags: [verb.future, verb.byt]
+
+- id: sk.w.budes
+  text: budeš
+  en: [you will be, you will]
+  pos: verb
+  tags: [verb.future, verb.byt, informal]
+
+- id: sk.w.bude
+  text: bude
+  en: [will be, will]
+  pos: verb
+  tags: [verb.future, verb.byt]
+  note: He, she or it will be.
+
+- id: sk.w.pracovat
+  text: pracovať
+  en: [to work]
+  pos: verb
+  tags: [verb.future, routine]
+
+- id: sk.w.citat
+  text: čítať
+  en: [to read]
+  pos: verb
+  tags: [verb.future, routine]
+
+- id: sk.w.robit
+  text: robiť
+  en: [to do, to make]
+  pos: verb
+  tags: [verb.future, routine]
+
+- id: sk.w.spat
+  text: spať
+  en: [to sleep]
+  pos: verb
+  tags: [verb.future, routine]

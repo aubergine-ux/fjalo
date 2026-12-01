@@ -1,0 +1,142 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.days
+    title: Days of the week
+    icon: calendar
+    lessons:
+      - id: sk.l.days-1
+        words: [sk.w.pondelok, sk.w.utorok, sk.w.streda, sk.w.stvrtok, sk.w.piatok, sk.w.sobota, sk.w.nedela]
+        sentences: [sk.s.day-001, sk.s.day-002, sk.s.day-003, sk.s.day-004, sk.s.day-005, sk.s.day-006, sk.s.day-007, sk.s.day-008]
+      - id: sk.l.days-2
+        words: [sk.w.tyzden, sk.w.vikend, sk.w.kazdy, sk.w.pracujem, sk.w.volno]
+        sentences: [sk.s.day-010, sk.s.day-011, sk.s.day-012, sk.s.day-013, sk.s.day-014, sk.s.day-015, sk.s.day-016, sk.s.day-017]
+        exercises:
+          - type: choose_ending
+            item: sk.s.day-011
+            blank: sobotu
+            options: [sobota, soboty]
+            tag: case.accusative
+            explain: "\"On\" a day is v with the accusative. Feminine -a becomes -u: v sobotu."
+          - type: fill_blank
+            item: sk.s.day-016
+            blank: Vo
+            options: [V, Na]
+            tag: preposition.v
+            explain: "Before a cluster such as štv-, v becomes vo: vo štvrtok."
+
+  - id: sk.sk.my-day
+    title: My day
+    icon: sun
+    tip: sk.g.reflexive
+    lessons:
+      - id: sk.l.myday-1
+        words: [sk.w.vstavam, sk.w.ranajkujem, sk.w.umyvam-sa, sk.w.obliekam-sa, sk.w.skoro, sk.w.neskoro]
+        sentences: [sk.s.day-020, sk.s.day-021, sk.s.day-022, sk.s.day-023, sk.s.day-024, sk.s.day-025, sk.s.day-026, sk.s.day-027]
+      - id: sk.l.myday-2
+        words: [sk.w.obedujem, sk.w.veceriam, sk.w.ucim-sa, sk.w.citam, sk.w.spim, sk.w.doma, sk.w.kniha]
+        sentences: [sk.s.day-030, sk.s.day-031, sk.s.day-032, sk.s.day-033, sk.s.day-034, sk.s.day-035, sk.s.day-036, sk.s.day-037]
+        exercises:
+          - type: fill_blank
+            item: sk.s.day-031
+            blank: doma
+            options: [domov, dom]
+            tag: routine
+            explain: "Doma is where you are. Domov is where you are going: idem domov, som doma."
+
+  - id: sk.sk.past
+    title: Yesterday
+    icon: moon
+    tip: sk.g.past
+    lessons:
+      - id: sk.l.past-1
+        words: [sk.w.bol, sk.w.robim, sk.w.robil, sk.w.mal, sk.w.pracoval, sk.w.vcera]
+        sentences: [sk.s.day-040, sk.s.day-041, sk.s.day-042, sk.s.day-043, sk.s.day-044, sk.s.day-045, sk.s.day-046, sk.s.day-047]
+      - id: sk.l.past-2
+        words: [sk.w.cital, sk.w.spal, sk.w.jedol, sk.w.pil, sk.w.isiel, sk.w.sme]
+        sentences: [sk.s.day-050, sk.s.day-051, sk.s.day-052, sk.s.day-053, sk.s.day-054, sk.s.day-055, sk.s.day-056, sk.s.day-057]
+        exercises:
+          - type: choose_ending
+            item: sk.s.day-045
+            blank: bola
+            options: [bol, bolo]
+            tag: verb.past
+            explain: "The past form agrees with the subject. Jana is a woman, so it ends in -a: bola."
+          - type: choose_ending
+            item: sk.s.day-044
+            blank: bol
+            options: [bola, boli]
+            tag: verb.past
+            explain: "The past form agrees with the subject. Peter is one man: bol."
+          - type: fill_blank
+            item: sk.s.day-043
+            blank: som
+            options: [si, je]
+            tag: verb.past
+            explain: "In the past tense, \"I\" and \"you\" need a helper: pracoval som, pracoval si. \"He\" and \"she\" do not: pracoval, pracovala."
+          - type: choose_ending
+            item: sk.s.day-055
+            blank: išla
+            options: [išiel, išli]
+            tag: verb.past
+            explain: "Jana is a woman, so the past of ísť is išla. A man is išiel, several people are išli."
+
+  - id: sk.sk.aspect
+    title: Doing and finishing
+    icon: book
+    tip: sk.g.aspect
+    lessons:
+      - id: sk.l.aspect-1
+        words: [sk.w.pisem, sk.w.napisem, sk.w.urobim, sk.w.kupujem, sk.w.kupim, sk.w.list, sk.w.uloha]
+        sentences: [sk.s.day-060, sk.s.day-061, sk.s.day-062, sk.s.day-063, sk.s.day-064, sk.s.day-065, sk.s.day-066, sk.s.day-067]
+        exercises:
+          - type: fill_blank
+            item: sk.s.day-061
+            blank: napíšem
+            options: [píšem, robím]
+            tag: aspect
+            explain: "One finished letter in the future needs the perfective verb: napíšem. Píšem means I am writing now."
+          - type: fill_blank
+            item: sk.s.day-065
+            blank: Kúpim
+            options: [Kupujem, Robím]
+            tag: aspect
+            explain: "A single purchase that will be completed is perfective: kúpim. Kupujem means I am buying now, or I buy regularly."
+      - id: sk.l.aspect-2
+        words: [sk.w.pisal, sk.w.napisal, sk.w.urobil, sk.w.kupil, sk.w.cely]
+        sentences: [sk.s.day-070, sk.s.day-071, sk.s.day-072, sk.s.day-073, sk.s.day-074, sk.s.day-075, sk.s.day-076, sk.s.day-077]
+        exercises:
+          - type: fill_blank
+            item: sk.s.day-072
+            blank: urobil
+            options: [robil, robím]
+            tag: aspect
+            explain: "\"Already done\" is a finished result, so the verb is perfective: urobil. Robil only says the work was going on."
+          - type: fill_blank
+            item: sk.s.day-076
+            blank: napísal
+            options: [písal, napísala]
+            tag: aspect
+            explain: "The letter is finished, and Peter is a man: napísal."
+
+  - id: sk.sk.future
+    title: Tomorrow
+    icon: clock
+    tip: sk.g.future
+    lessons:
+      - id: sk.l.future-1
+        words: [sk.w.budem, sk.w.budes, sk.w.bude, sk.w.pracovat, sk.w.citat, sk.w.robit, sk.w.spat]
+        sentences: [sk.s.day-080, sk.s.day-081, sk.s.day-082, sk.s.day-083, sk.s.day-084, sk.s.day-085, sk.s.day-086, sk.s.day-087]
+        exercises:
+          - type: fill_blank
+            item: sk.s.day-081
+            blank: pracovať
+            options: [pracujem, pracoval]
+            tag: verb.future
+            explain: "After budem the verb stays in the infinitive: budem pracovať."
+          - type: fill_blank
+            item: sk.s.day-082
+            blank: budeš
+            options: [budem, bude]
+            tag: verb.future
+            explain: "The question is to \"you\": ja budem, ty budeš, on bude."

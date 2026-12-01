@@ -4,30 +4,45 @@
   en: "Today is Monday."
   accept_en: ["It is Monday today."]
   tags: [statement, day]
+  gheg:
+    text: "Sot âsht e hënë."
+    patterns: [nasal-a]
 
 - id: sq.s.day-002
   text: "Nesër është e martë."
   en: "Tomorrow is Tuesday."
   accept_en: ["It is Tuesday tomorrow."]
   tags: [statement, day]
+  gheg:
+    text: "Nesër âsht e martë."
+    patterns: [nasal-a]
 
 - id: sq.s.day-003
   text: "Sot është e enjte."
   en: "Today is Thursday."
   accept_en: ["It is Thursday today."]
   tags: [statement, day]
+  gheg:
+    text: "Sot âsht e enjte."
+    patterns: [nasal-a]
 
 - id: sq.s.day-004
   text: "Nesër është e mërkurë."
   en: "Tomorrow is Wednesday."
   accept_en: ["It is Wednesday tomorrow."]
   tags: [statement, day]
+  gheg:
+    text: "Nesër âsht e mërkurë."
+    patterns: [nasal-a]
 
 - id: sq.s.day-005
   text: "Sot është e premte."
   en: "Today is Friday."
   accept_en: ["It is Friday today."]
   tags: [statement, day]
+  gheg:
+    text: "Sot âsht e premte."
+    patterns: [nasal-a]
 
 - id: sq.s.day-006
   text: "Çfarë dite është sot?"
@@ -35,12 +50,18 @@
   accept: ["Ç'ditë është sot?", "Çfarë dite është?"]
   accept_en: ["What day is today?", "What day is it?"]
   tags: [question, day]
+  gheg:
+    text: "Çka dite âsht sot?"
+    patterns: [nasal-a, lexical]
 
 - id: sq.s.day-007
   text: "Dita është e bukur."
   en: "The day is beautiful."
   accept_en: ["It is a beautiful day.", "The day is nice."]
   tags: [statement, day, adjective.agreement]
+  gheg:
+    text: "Dita âsht e bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.day-008
   text: "E hënë, e martë, e mërkurë."
@@ -61,12 +82,18 @@
   en: "Today is Saturday."
   accept_en: ["It is Saturday today."]
   tags: [statement, day]
+  gheg:
+    text: "Sot âsht e shtunë."
+    patterns: [nasal-a]
 
 - id: sq.s.day-012
   text: "Nesër është e diel."
   en: "Tomorrow is Sunday."
   accept_en: ["It is Sunday tomorrow."]
   tags: [statement, day]
+  gheg:
+    text: "Nesër âsht e diel."
+    patterns: [nasal-a]
 
 - id: sq.s.day-013
   text: "Më pëlqen fundjava."
@@ -111,6 +138,9 @@
   accept: ["Pasdite unë pi një kafe.", "Pi një kafe pasdite."]
   accept_en: ["In the afternoon I have a coffee.", "I drink a coffee in the afternoon.", "I have a coffee in the afternoon."]
   tags: [statement, day, verb.present]
+  gheg:
+    text: "Pasdite pi nji kafe."
+    patterns: [nji]
 
 
 # My day
@@ -140,6 +170,9 @@
   accept: ["Unë punoj në një bankë.", "Punoj në bankë."]
   accept_en: ["I work at a bank."]
   tags: [statement, verb.present, routine]
+  gheg:
+    text: "Punoj në nji bankë."
+    patterns: [nji]
 
 - id: sq.s.day-024
   text: "Fle vonë."
@@ -228,6 +261,9 @@
   en: "Then I read a book."
   accept_en: ["Afterwards I read a book.", "After that I read a book."]
   tags: [statement, verb.present, routine]
+  gheg:
+    text: "Pastaj lexoj nji libër."
+    patterns: [nji]
 
 - id: sq.s.day-037
   text: "Çdo mbrëmje lexoj."
@@ -280,6 +316,9 @@
   en: "I go to bed at eleven o'clock."
   accept_en: ["I go to bed at eleven.", "I go to bed at 11 o'clock."]
   tags: [statement, verb.present, routine, time]
+  gheg:
+    text: "Shkoj në shtrat në orën njimbëdhjetë."
+    patterns: [nji]
 
 - id: sq.s.day-046
   text: "Pasdite dëgjoj muzikë dhe pushoj."
@@ -324,6 +363,9 @@
     - when: ["lexoj"]
       say: "Mbrëmë tells you this is in the past: lexova, not {given}."
   tags: [statement, verb.aorist]
+  gheg:
+    text: "Mbrëmë lexova nji libër."
+    patterns: [nji]
 
 - id: sq.s.day-053
   text: "Mbrëmë gatova peshk."
@@ -372,6 +414,9 @@
   context: informal
   accept: ["Çfarë bëre ti dje?", "Ç'bëre dje?", "Dje çfarë bëre?"]
   tags: [question, verb.aorist, informal]
+  gheg:
+    text: "Çka bëre dje?"
+    patterns: [lexical]
 
 - id: sq.s.day-061
   text: "Nuk bëra asgjë."
@@ -392,6 +437,9 @@
   en: "I drank a coffee with a friend."
   accept_en: ["I had a coffee with a friend."]
   tags: [statement, verb.aorist]
+  gheg:
+    text: "Piva nji kafe me nji shok."
+    patterns: [nji]
 
 - id: sq.s.day-064
   text: "Erdha me autobus."
@@ -443,6 +491,9 @@
   text: "Ajo hëngri një mollë."
   en: "She ate an apple."
   tags: [statement, verb.aorist]
+  gheg:
+    text: "Ajo hëngri nji mollë."
+    patterns: [nji]
 
 - id: sq.s.day-073
   text: "Ai piu dy kafe."
@@ -456,11 +507,17 @@
   accept: ["Dje erdhi nëna ime.", "Nëna ime dje erdhi."]
   accept_en: ["Yesterday my mother came.", "My mum came yesterday.", "My mom came yesterday."]
   tags: [statement, verb.aorist]
+  gheg:
+    text: "Nâna ime erdhi dje."
+    patterns: [nasal-a]
 
 - id: sq.s.day-075
   text: "Ai lexoi një libër."
   en: "He read a book."
   tags: [statement, verb.aorist]
+  gheg:
+    text: "Ai lexoi nji libër."
+    patterns: [nji]
 
 
 # Always, sometimes, never

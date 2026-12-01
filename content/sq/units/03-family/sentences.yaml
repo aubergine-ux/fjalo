@@ -5,6 +5,9 @@
   accept: ["Unë kam një vëlla."]
   accept_en: ["I have one brother.", "I have got a brother."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Kam nji vëlla."
+    patterns: [nji]
 
 - id: sq.s.fam-002
   text: "Kam një motër."
@@ -12,6 +15,9 @@
   accept: ["Unë kam një motër."]
   accept_en: ["I have one sister.", "I have got a sister."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Kam nji motër."
+    patterns: [nji]
 
 - id: sq.s.fam-003
   text: "Ana ka një vëlla."
@@ -21,6 +27,9 @@
     - when: ["kam"]
       say: "Kam is \"I have\". For Ana, use ka."
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Ana ka nji vëlla."
+    patterns: [nji]
 
 - id: sq.s.fam-004
   text: "Ben ka dy motra."
@@ -37,6 +46,9 @@
   accept: ["Unë kam një vëlla dhe një motër."]
   accept_en: ["I have one brother and one sister."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Kam nji vëlla dhe nji motër."
+    patterns: [nji]
 
 - id: sq.s.fam-006
   text: "Nuk kam vëlla."
@@ -52,18 +64,27 @@
   accept: ["A ke një motër?", "Ke motër?", "Ti ke një motër?"]
   accept_en: ["Have you got a sister?"]
   tags: [question, verb.kam, family, informal]
+  gheg:
+    text: "Ke nji motër?"
+    patterns: [nji]
 
 - id: sq.s.fam-008
   text: "Nëna është mësuese."
   en: "Mother is a teacher."
   accept_en: ["My mother is a teacher.", "The mother is a teacher.", "Mum is a teacher.", "Mom is a teacher."]
   tags: [statement, verb.jam, family, definite.nominative]
+  gheg:
+    text: "Nâna âsht mësuese."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-009
   text: "Babai është nga Shqipëria."
   en: "Father is from Albania."
   accept_en: ["My father is from Albania.", "The father is from Albania.", "Dad is from Albania."]
   tags: [statement, verb.jam, family, definite.nominative]
+  gheg:
+    text: "Babai âsht nga Shqipëria."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-010
   text: "Ne kemi dy fëmijë."
@@ -78,12 +99,18 @@
   accept: ["Ne kemi një djalë dhe një vajzë."]
   accept_en: ["We have a boy and a girl.", "We have one son and one daughter."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Kemi nji djalë dhe nji vajzë."
+    patterns: [nji]
 
 - id: sq.s.fam-012
   text: "Ana ka një gjysh dhe një gjyshe."
   en: "Ana has a grandfather and a grandmother."
   accept_en: ["Ana has a grandpa and a grandma."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Ana ka nji gjysh dhe nji gjyshe."
+    patterns: [nji]
 
 - id: sq.s.fam-013
   text: "Ajo ka tre fëmijë."
@@ -96,6 +123,9 @@
   en: "He has a daughter."
   accept_en: ["He has a girl.", "He has one daughter."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Ai ka nji vajzë."
+    patterns: [nji]
 
 - id: sq.s.fam-015
   text: "Kam një djalë."
@@ -103,6 +133,9 @@
   accept: ["Unë kam një djalë."]
   accept_en: ["I have a boy.", "I have one son."]
   tags: [statement, verb.kam, family]
+  gheg:
+    text: "Kam nji djalë."
+    patterns: [nji]
 
 - id: sq.s.fam-016
   text: "Vajza është pesë vjeçe."
@@ -112,6 +145,9 @@
     - when: ["vjeç"]
       say: "Vajzë is feminine, so use vjeçe."
   tags: [statement, age, definite.nominative]
+  gheg:
+    text: "Vajza âsht pesë vjeçe."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-017
   text: "Djali është tetë vjeç."
@@ -121,6 +157,9 @@
     - when: ["vjeçe"]
       say: "Djalë is masculine, so use vjeç."
   tags: [statement, age, definite.nominative]
+  gheg:
+    text: "Djali âsht tetë vjeç."
+    patterns: [nasal-a]
 
 
 # Mine and yours
@@ -135,6 +174,9 @@
     - when: ["vëlla"]
       say: "Before im the noun takes its definite form: vëllai im."
   tags: [statement, possessive, pronoun.demonstrative]
+  gheg:
+    text: "Ky âsht vëllai im."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-021
   text: "Kjo është motra ime."
@@ -147,6 +189,9 @@
     - when: ["ky"]
       say: "Ky points at a man or a masculine thing. For a woman, use kjo."
   tags: [statement, possessive, pronoun.demonstrative]
+  gheg:
+    text: "Kjo âsht motra ime."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-022
   text: "Kjo është nëna ime."
@@ -156,6 +201,9 @@
     - when: ["im"]
       say: "Nënë is feminine, so \"my\" is ime."
   tags: [statement, possessive, pronoun.demonstrative]
+  gheg:
+    text: "Kjo âsht nâna ime."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-023
   text: "Ky është babai im."
@@ -165,6 +213,9 @@
     - when: ["ime"]
       say: "Baba is masculine, so \"my\" is im."
   tags: [statement, possessive, pronoun.demonstrative]
+  gheg:
+    text: "Ky âsht babai im."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-024
   text: "Kush është ky?"
@@ -175,6 +226,9 @@
     - when: ["kjo"]
       say: "Kjo points at a woman. For a man, use ky."
   tags: [question, pronoun.demonstrative]
+  gheg:
+    text: "Kush âsht ky?"
+    patterns: [nasal-a]
 
 - id: sq.s.fam-025
   text: "Kush është kjo?"
@@ -185,6 +239,9 @@
     - when: ["ky"]
       say: "Ky points at a man. For a woman, use kjo."
   tags: [question, pronoun.demonstrative]
+  gheg:
+    text: "Kush âsht kjo?"
+    patterns: [nasal-a]
 
 - id: sq.s.fam-026
   text: "Ky është vëllai yt?"
@@ -196,6 +253,9 @@
     - when: ["jote"]
       say: "Vëlla is masculine, so \"your\" is yt."
   tags: [question, possessive, informal]
+  gheg:
+    text: "Ky âsht vëllai yt?"
+    patterns: [nasal-a]
 
 - id: sq.s.fam-027
   text: "Kjo është motra jote?"
@@ -207,6 +267,9 @@
     - when: ["yt"]
       say: "Motër is feminine, so \"your\" is jote."
   tags: [question, possessive, informal]
+  gheg:
+    text: "Kjo âsht motra jote?"
+    patterns: [nasal-a]
 
 - id: sq.s.fam-028
   text: "Kjo është familja ime."
@@ -215,6 +278,9 @@
     - when: ["im"]
       say: "Familje is feminine, so \"my\" is ime."
   tags: [statement, possessive, family]
+  gheg:
+    text: "Kjo âsht familja ime."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-030
   text: "Vëllai im quhet Ben."
@@ -237,6 +303,9 @@
     - when: ["yt"]
       say: "Nënë is feminine, so \"your\" is jote."
   tags: [question, possessive, informal]
+  gheg:
+    text: "Si quhet nâna jote?"
+    patterns: [nasal-a]
 
 - id: sq.s.fam-033
   text: "Si quhet vëllai yt?"
@@ -268,6 +337,9 @@
     - when: ["i"]
       say: "The small word agrees with the thing owned. Motër is feminine: motra e tij."
   tags: [statement, possessive]
+  gheg:
+    text: "Motra e tij âsht mësuese."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-036
   text: "Burri i saj është mësues."
@@ -276,6 +348,9 @@
     - when: ["tij"]
       say: "I tij means \"his\". \"Her\" is i saj."
   tags: [statement, possessive]
+  gheg:
+    text: "Burri i saj âsht mësues."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-037
   text: "Gruaja e tij quhet Ana."
@@ -285,12 +360,18 @@
     - when: ["saj"]
       say: "E saj means \"her\". \"His\" is e tij."
   tags: [statement, possessive]
+  gheg:
+    text: "Grueja e tij quhet Ana."
+    patterns: [ua-ue]
 
 - id: sq.s.fam-038
   text: "Babai i tij është nga Kosova."
   en: "His father is from Kosovo."
   accept_en: ["His dad is from Kosovo."]
   tags: [statement, possessive, preposition.nga]
+  gheg:
+    text: "Babai i tij âsht nga Kosova."
+    patterns: [nasal-a]
 
 
 # To have
@@ -309,6 +390,9 @@
   context: "about women"
   accept_en: ["They have got a house.", "They have a home."]
   tags: [statement, verb.kam]
+  gheg:
+    text: "Ato kanë nji shtëpi."
+    patterns: [nji]
 
 - id: sq.s.fam-042
   text: "Keni fëmijë?"
@@ -327,17 +411,26 @@
   accept: ["Ne kemi një qen."]
   accept_en: ["We have got a dog."]
   tags: [statement, verb.kam]
+  gheg:
+    text: "Kemi nji qen."
+    patterns: [nji]
 
 - id: sq.s.fam-044
   text: "Ajo ka një mace."
   en: "She has a cat."
   accept_en: ["She has got a cat."]
   tags: [statement, verb.kam]
+  gheg:
+    text: "Ajo ka nji mace."
+    patterns: [nji]
 
 - id: sq.s.fam-045
   text: "Ata kanë një qen dhe një mace."
   en: "They have a dog and a cat."
   tags: [statement, verb.kam]
+  gheg:
+    text: "Ata kanë nji qen dhe nji mace."
+    patterns: [nji]
 
 - id: sq.s.fam-046
   text: "Ke një qen?"
@@ -346,6 +439,9 @@
   accept: ["A ke një qen?", "Ke qen?", "Ti ke një qen?"]
   accept_en: ["Have you got a dog?"]
   tags: [question, verb.kam, informal]
+  gheg:
+    text: "Ke nji qen?"
+    patterns: [nji]
 
 - id: sq.s.fam-047
   text: "Nuk kemi mace."
@@ -365,6 +461,9 @@
   text: "Ben është shoku im."
   en: "Ben is my friend."
   tags: [statement, possessive, verb.jam]
+  gheg:
+    text: "Ben âsht shoku im."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-053
   text: "Ana është shoqja ime."
@@ -373,6 +472,9 @@
     - when: ["shoku"]
       say: "For a woman, use the feminine form: shoqja ime."
   tags: [statement, possessive, verb.jam]
+  gheg:
+    text: "Ana âsht shoqja ime."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-054
   text: "Ne jemi shokë."
@@ -394,6 +496,9 @@
     - when: ["vëlla", "vëllai"]
       say: "After a number above one the noun is plural. Vëlla has an irregular plural: vëllezër."
   tags: [statement, verb.kam, noun.plural]
+  gheg:
+    text: "Kam dy vëllezër dhe nji motër."
+    patterns: [nji]
 
 
 # Describing people
@@ -404,6 +509,9 @@
     - when: ["e"]
       say: "Vëlla is masculine, so the adjective takes i: i gjatë."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Vëllai im âsht i gjatë."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-061
   text: "Motra ime është e gjatë."
@@ -412,6 +520,9 @@
     - when: ["i"]
       say: "Motër is feminine, so the adjective takes e: e gjatë."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Motra ime âsht e gjatë."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-062
   text: "Shtëpia është e madhe."
@@ -421,6 +532,9 @@
     - when: ["madh"]
       say: "Shtëpi is feminine: e madhe."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Shtëpia âsht e madhe."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-063
   text: "Qeni është i vogël."
@@ -430,11 +544,17 @@
     - when: ["e"]
       say: "Qen is masculine, so the adjective takes i: i vogël."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Qeni âsht i vogël."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-064
   text: "Libri është i vjetër."
   en: "The book is old."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Libri âsht i vjetër."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-065
   text: "Shtëpia është e vjetër."
@@ -443,6 +563,9 @@
     - when: ["i"]
       say: "Shtëpi is feminine, so the adjective takes e: e vjetër."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Shtëpia âsht e vjetër."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-066
   text: "Nëna ime është e re."
@@ -452,12 +575,18 @@
     - when: ["ri"]
       say: "Nënë is feminine. The feminine of i ri is e re."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Nâna ime âsht e re."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-067
   text: "Djali është i vogël."
   en: "The boy is small."
   accept_en: ["The boy is little.", "The son is small.", "The boy is young."]
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Djali âsht i vogël."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-068
   text: "Macja është e vogël."
@@ -467,12 +596,18 @@
     - when: ["i"]
       say: "Mace is feminine, so the adjective takes e: e vogël."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Macja âsht e vogël."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-070
   text: "Ajo është shumë e bukur."
   en: "She is very beautiful."
   accept_en: ["She is very pretty."]
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Ajo âsht shumë e bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-071
   text: "Ai është një shok i mirë."
@@ -480,6 +615,9 @@
   feedback:
     - say: "The adjective comes after the noun: një shok i mirë."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Ai âsht nji shok i mirë."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.fam-072
   text: "Ana është një shoqe e mirë."
@@ -488,6 +626,9 @@
     - when: ["i"]
       say: "Shoqe is feminine, so the adjective takes e: e mirë."
   tags: [statement, adjective.agreement]
+  gheg:
+    text: "Ana âsht nji shoqe e mirë."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.fam-073
   text: "Jam shumë i lumtur."
@@ -508,6 +649,9 @@
   en: "The house is small but beautiful."
   accept_en: ["The house is small but nice.", "The house is little but beautiful.", "The house is small but pretty."]
   tags: [statement, adjective.agreement, conjunction]
+  gheg:
+    text: "Shtëpia âsht e vogël, por e bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.fam-076
   text: "Vëllai im i madh quhet Ben."
@@ -520,4 +664,7 @@
   en: "My little sister is five years old."
   accept_en: ["My younger sister is five years old.", "My little sister is five.", "My younger sister is five."]
   tags: [statement, adjective.agreement, possessive, age]
+  gheg:
+    text: "Motra ime e vogël âsht pesë vjeçe."
+    patterns: [nasal-a]
 

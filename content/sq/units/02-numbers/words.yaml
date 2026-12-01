@@ -11,6 +11,9 @@
   pos: numeral
   tags: [number]
   note: "Also the word for \"a\": një libër is \"a book\" or \"one book\"."
+  gheg:
+    text: "nji"
+    patterns: [nji]
 
 - id: sq.w.dy
   text: "dy"
@@ -129,6 +132,9 @@
   pos: numeral
   tags: [number]
   note: "Literally \"one on ten\". All numbers from 11 to 19 are built this way."
+  gheg:
+    text: "njimbëdhjetë"
+    patterns: [nji]
 
 - id: sq.w.dymbedhjete
   text: "dymbëdhjetë"
@@ -147,6 +153,9 @@
   en: ["twenty"]
   pos: numeral
   tags: [number]
+  gheg:
+    text: "njizet"
+    patterns: [nji]
 
 - id: sq.w.tridhjete
   text: "tridhjetë"
@@ -196,6 +205,9 @@
   en: ["one hundred", "a hundred"]
   pos: numeral
   tags: [number]
+  gheg:
+    text: "njiqind"
+    patterns: [nji]
 
 
 # How old?
@@ -212,6 +224,9 @@
   en: ["now"]
   pos: adverb
   tags: [adverb]
+  gheg:
+    text: "tash"
+    patterns: [lexical]
 
 - id: sq.w.vetem
   text: "vetëm"

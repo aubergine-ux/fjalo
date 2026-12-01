@@ -42,6 +42,9 @@
   en: ["here"]
   pos: adverb
   tags: [adverb]
+  gheg:
+    text: "qitu"
+    patterns: [lexical]
 
 - id: sq.w.atje
   text: "atje"

@@ -53,6 +53,9 @@
   en: ["what"]
   pos: pronoun
   tags: [question]
+  gheg:
+    text: "çka"
+    patterns: [lexical]
 
 - id: sq.w.e-shtune
   text: "e shtunë"

@@ -356,3 +356,49 @@
           - [bëj, bëra, I did]
           - [jam, isha, I was]
     - p: "The negative works as always: Dje nuk punova."
+
+- id: sq.g.gheg-sounds
+  title: "North and south: two sounds to listen for"
+  blocks:
+    - p: "Most Albanian words are the same everywhere. Two regular sound differences explain a large share of the rest."
+    - table:
+        head: [Standard, Gheg, Meaning]
+        rows:
+          - ["emë{r}", "emë{n}", name]
+          - ["Shqipë{r}i", "Shqip{n}i", Albania]
+          - ["{ë}shtë", "{â}sht", is]
+          - ["n{ë}në", "n{â}në", mother]
+    - p: "Where the standard language has r between vowels, Gheg often has n. Where the standard has a stressed ë, Gheg often has the nasal vowel â, which sounds close to o in Prishtina."
+    - p: "Gheg has no synthesized voice, so Gheg sentences are shown as text until a native speaker has recorded them."
+
+- id: sq.g.gheg-words
+  title: "North and south: everyday words"
+  blocks:
+    - p: "A handful of very common words differ. Each side understands the other's."
+    - table:
+        head: [Standard, Gheg, Meaning]
+        rows:
+          - [si, qysh, how]
+          - [çfarë, çka, what]
+          - [tani, tash, now]
+          - [këtu, qitu, here]
+          - ["nj{ë}", "nj{i}", one / a]
+    - example: "Qysh je? Due nj{i} kafe."
+      en: "How are you? I want a coffee. (Gheg)"
+    - example: "Si je? Dua nj{ë} kafe."
+      en: "The same in Standard Albanian."
+
+- id: sq.g.gheg-verbs
+  title: "North and south: verbs"
+  blocks:
+    - p: "A few verb forms change, and Gheg has an infinitive that the standard language lacks."
+    - table:
+        head: [Standard, Gheg, Meaning]
+        rows:
+          - ["du{a}", "du{e}", I want]
+          - ["ti k{e}", "ti k{i}", you have]
+          - ["dua {të punoj}", "due {me punue}", I want to work]
+          - ["{do të} punoj", "{kam me} punue", I will work]
+          - ["kam punua{r}", "kam punu{e}", I have worked]
+    - p: "The infinitive is me plus a short participle: me punue (to work), me shkue (to go), me bâ (to do). After want, can and must, Gheg uses it where the standard language uses të."
+    - p: "Possessives and comparisons differ slightly too: emri im is emni jem, and më mirë is ma mirë."

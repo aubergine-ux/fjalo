@@ -5,6 +5,9 @@
   accept: ["Unë dua një kafe."]
   accept_en: ["I want one coffee.", "I would like a coffee."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due nji kafe."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-002
   text: "Dua ujë."
@@ -12,6 +15,9 @@
   accept: ["Unë dua ujë."]
   accept_en: ["I want some water.", "I would like water.", "I would like some water."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due ujë."
+    patterns: [verb-forms]
 
 - id: sq.s.food-003
   text: "Dua një çaj, ju lutem."
@@ -19,6 +25,9 @@
   accept: ["Ju lutem, dua një çaj."]
   accept_en: ["I would like a tea, please.", "I want one tea, please."]
   tags: [statement, verb.dua, food, politeness]
+  gheg:
+    text: "Due nji çaj, ju lutem."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-004
   text: "Bukë dhe ujë, ju lutem."
@@ -30,6 +39,9 @@
   en: "A coffee, please."
   accept_en: ["One coffee, please."]
   tags: [food, politeness]
+  gheg:
+    text: "Nji kafe, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.food-006
   text: "Dua kafe me qumësht."
@@ -37,6 +49,9 @@
   accept: ["Dua një kafe me qumësht.", "Unë dua kafe me qumësht."]
   accept_en: ["I want a coffee with milk.", "I would like coffee with milk.", "I would like a coffee with milk."]
   tags: [statement, verb.dua, food, preposition.me]
+  gheg:
+    text: "Due kafe me qumësht."
+    patterns: [verb-forms]
 
 - id: sq.s.food-007
   text: "Çaj me qumësht?"
@@ -49,6 +64,9 @@
   accept: ["Unë nuk dua kafe.", "S'dua kafe."]
   accept_en: ["I do not want a coffee.", "I do not want any coffee."]
   tags: [statement, negation, verb.dua, food]
+  gheg:
+    text: "Nuk due kafe."
+    patterns: [verb-forms]
 
 - id: sq.s.food-010
   text: "Do mish apo peshk?"
@@ -64,6 +82,9 @@
   accept: ["Unë dua peshk."]
   accept_en: ["I want the fish.", "I would like fish."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due peshk."
+    patterns: [verb-forms]
 
 - id: sq.s.food-012
   text: "Dua një sallatë."
@@ -71,6 +92,9 @@
   accept: ["Unë dua një sallatë."]
   accept_en: ["I would like a salad."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due nji sallatë."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-013
   text: "Bukë me djathë."
@@ -84,6 +108,9 @@
   accept: ["Unë dua një supë."]
   accept_en: ["I want soup.", "I would like a soup.", "I want some soup."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due nji supë."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-015
   text: "Do një kafe?"
@@ -92,6 +119,9 @@
   accept: ["A do një kafe?", "Do kafe?"]
   accept_en: ["Would you like a coffee?", "Do you want coffee?"]
   tags: [question, verb.dua, food, informal]
+  gheg:
+    text: "Do nji kafe?"
+    patterns: [nji]
 
 - id: sq.s.food-016
   text: "Nuk dua mish."
@@ -99,6 +129,9 @@
   accept: ["Unë nuk dua mish.", "S'dua mish."]
   accept_en: ["I do not want any meat."]
   tags: [statement, negation, verb.dua, food]
+  gheg:
+    text: "Nuk due mish."
+    patterns: [verb-forms]
 
 - id: sq.s.food-017
   text: "Mish apo sallatë?"
@@ -174,6 +207,9 @@
   accept: ["A pimë një kafe?", "Pimë një kafe bashkë?"]
   accept_en: ["Shall we drink a coffee?", "Shall we get a coffee?", "Should we have a coffee?", "Do we drink a coffee?"]
   tags: [question, verb.present, food]
+  gheg:
+    text: "Pimë nji kafe?"
+    patterns: [nji]
 
 - id: sq.s.food-032
   text: "Ne pimë verë."
@@ -197,6 +233,9 @@
     - when: ["mollë"]
       say: "\"Apple juice\" is lëng molle, with a special form of mollë."
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due nji lëng molle."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-035
   text: "Hamë shpesh peshk."
@@ -225,6 +264,9 @@
   text: "Një tavolinë për dy, ju lutem."
   en: "A table for two, please."
   tags: [food, politeness]
+  gheg:
+    text: "Nji tavolinë për dy, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.food-041
   text: "Menunë, ju lutem."
@@ -265,6 +307,9 @@
   text: "Ky restorant është shumë i mirë."
   en: "This restaurant is very good."
   tags: [statement, adjective.agreement, pronoun.demonstrative]
+  gheg:
+    text: "Ky restorant âsht shumë i mirë."
+    patterns: [nasal-a]
 
 - id: sq.s.food-047
   text: "Dua diçka tjetër."
@@ -272,24 +317,36 @@
   accept: ["Unë dua diçka tjetër."]
   accept_en: ["I would like something else."]
   tags: [statement, verb.dua]
+  gheg:
+    text: "Due diçka tjetër."
+    patterns: [verb-forms]
 
 - id: sq.s.food-050
   text: "Do të doja një kafe, ju lutem."
   en: "I would like a coffee, please."
   accept_en: ["I would like one coffee, please."]
   tags: [verb.dua, food, politeness]
+  gheg:
+    text: "Do të doja nji kafe, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.food-051
   text: "Një gotë ujë, ju lutem."
   en: "A glass of water, please."
   accept_en: ["One glass of water, please."]
   tags: [food, politeness]
+  gheg:
+    text: "Nji gotë ujë, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.food-052
   text: "Një shishe verë, ju lutem."
   en: "A bottle of wine, please."
   accept_en: ["One bottle of wine, please."]
   tags: [food, politeness]
+  gheg:
+    text: "Nji shishe verë, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.food-053
   text: "Dua një akullore."
@@ -297,6 +354,9 @@
   accept: ["Unë dua një akullore."]
   accept_en: ["I would like an ice cream.", "I want ice cream."]
   tags: [statement, verb.dua, food]
+  gheg:
+    text: "Due nji akullore."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.food-054
   text: "Uji është i ftohtë."
@@ -305,6 +365,9 @@
     - when: ["e"]
       say: "Ujë is masculine, so the adjective takes i: i ftohtë."
   tags: [statement, adjective.agreement, definite.nominative]
+  gheg:
+    text: "Uji âsht i ftohtë."
+    patterns: [nasal-a]
 
 - id: sq.s.food-055
   text: "Supa është e ngrohtë."
@@ -314,6 +377,9 @@
     - when: ["i"]
       say: "Supë is feminine, so the adjective takes e: e ngrohtë."
   tags: [statement, adjective.agreement, definite.nominative]
+  gheg:
+    text: "Supa âsht e ngrohtë."
+    patterns: [nasal-a]
 
 - id: sq.s.food-056
   text: "Kafja është e ftohtë!"
@@ -322,18 +388,27 @@
     - when: ["i"]
       say: "Kafe is feminine, so the adjective takes e: e ftohtë."
   tags: [statement, adjective.agreement, definite.nominative]
+  gheg:
+    text: "Kafja âsht e ftohtë!"
+    patterns: [nasal-a]
 
 - id: sq.s.food-057
   text: "Do të doja një ëmbëlsirë."
   en: "I would like a dessert."
   accept_en: ["I would like dessert."]
   tags: [verb.dua, food, politeness]
+  gheg:
+    text: "Do të doja nji ëmbëlsirë."
+    patterns: [nji]
 
 - id: sq.s.food-058
   text: "Një gotë verë dhe një birrë."
   en: "A glass of wine and a beer."
   accept_en: ["One glass of wine and one beer."]
   tags: [food]
+  gheg:
+    text: "Nji gotë verë dhe nji birrë."
+    patterns: [nji]
 
 
 # The object
@@ -366,6 +441,9 @@
     - when: ["llogaria", "llogari"]
       say: "The bill is what you want, so it is the object: llogarinë, not {given}."
   tags: [statement, definite.accusative, verb.dua]
+  gheg:
+    text: "Due llogarinë."
+    patterns: [verb-forms]
 
 - id: sq.s.food-063
   text: "Ajo pi çajin."
@@ -395,6 +473,9 @@
     - when: ["bukën"]
       say: "Here the bread is the subject, so it stays in the nominative: buka."
   tags: [statement, definite.nominative, adjective.agreement]
+  gheg:
+    text: "Buka âsht e mirë."
+    patterns: [nasal-a]
 
 - id: sq.s.food-066
   text: "Kafja është shumë e mirë."
@@ -404,6 +485,9 @@
     - when: ["kafen"]
       say: "Here the coffee is the subject, so it stays in the nominative: kafja."
   tags: [statement, definite.nominative, adjective.agreement]
+  gheg:
+    text: "Kafja âsht shumë e mirë."
+    patterns: [nasal-a]
 
 - id: sq.s.food-070
   text: "Më jepni kripën, ju lutem."
@@ -443,6 +527,9 @@
     - when: ["kafja", "kafe"]
       say: "The coffee is the object: kafen, not {given}."
   tags: [statement, definite.accusative, verb.dua]
+  gheg:
+    text: "E due kafen pa sheqer."
+    patterns: [verb-forms]
 
 - id: sq.s.food-074
   text: "Ajo ha sallatën."
@@ -519,6 +606,9 @@
   en: "The fish is tasty."
   accept_en: ["The fish is delicious."]
   tags: [statement, adjective.agreement, food]
+  gheg:
+    text: "Peshku âsht i shijshëm."
+    patterns: [nasal-a]
 
 - id: sq.s.food-088
   text: "Më pëlqejnë mollët."

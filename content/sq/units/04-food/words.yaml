@@ -44,6 +44,9 @@
   en: ["I want"]
   pos: verb
   tags: [verb.dua]
+  gheg:
+    text: "due"
+    patterns: [verb-forms]
 
 - id: sq.w.me
   text: "me"

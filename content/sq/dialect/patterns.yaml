@@ -74,6 +74,14 @@
     - { standard: më mirë, gheg: ma mirë, en: better }
     - { standard: më ngadalë, gheg: ma kadalë, en: more slowly }
 
+- id: nji
+  title: "një or nji"
+  summary: "The word for one and for a or an, një, is nji in Gheg. The same change shows up inside other numbers."
+  examples:
+    - { standard: një kafe, gheg: nji kafe, en: a coffee }
+    - { standard: njëzet, gheg: njizet, en: twenty }
+    - { standard: njëqind, gheg: njiqind, en: one hundred }
+
 - id: lexical
   title: Different words
   summary: "Some everyday words are simply different in the north. Everyone understands the standard word, and these are the ones you will hear in Kosovo."

@@ -1,0 +1,71 @@
+# Exercises here show the other dialect on purpose (dialect: standard).
+skills:
+  - id: sq.sk.south.sounds
+    title: "Sounds: r for n, ë for â"
+    icon: ear
+    tip: sq.g.gheg-sounds
+    lessons:
+      - id: sq.l.south-sounds-1
+        exercises:
+          - { type: match, words: [sq.w.si, sq.w.emer, sq.w.im, sq.w.eshte, sq.w.shqiperi] }
+          - { type: listen_type, item: sq.s.greet-043, dialect: standard }
+          - { type: translate, item: sq.s.greet-044, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.greet-052, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.greet-055, dialect: standard }
+          - { type: translate, item: sq.s.greet-060, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.greet-061, direction: to-en, input: type, dialect: standard }
+      - id: sq.l.south-sounds-2
+        exercises:
+          - { type: match, words: [sq.w.ngadale, sq.w.nje, sq.w.njembedhjete, sq.w.njezet, sq.w.njeqind] }
+          - { type: listen_type, item: sq.s.greet-063, dialect: standard }
+          - { type: translate, item: sq.s.greet-064, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.greet-065, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.num-064, dialect: standard }
+          - { type: translate, item: sq.s.num-065, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.num-066, direction: to-en, input: type, dialect: standard }
+  - id: sq.sk.south.words
+    title: "Everyday words"
+    icon: chat
+    tip: sq.g.gheg-words
+    lessons:
+      - id: sq.l.south-words-1
+        exercises:
+          - { type: match, words: [sq.w.si, sq.w.emer, sq.w.im, sq.w.eshte, sq.w.shqiperi] }
+          - { type: listen_type, item: sq.s.greet-020, dialect: standard }
+          - { type: translate, item: sq.s.greet-027, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.greet-028, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.greet-035, dialect: standard }
+          - { type: translate, item: sq.s.greet-084, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.num-001, direction: to-en, input: type, dialect: standard }
+      - id: sq.l.south-words-2
+        exercises:
+          - { type: match, words: [sq.w.ngadale, sq.w.nje, sq.w.njembedhjete, sq.w.njezet, sq.w.njeqind] }
+          - { type: listen_type, item: sq.s.num-005, dialect: standard }
+          - { type: translate, item: sq.s.num-020, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.num-024, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.num-032, dialect: standard }
+          - { type: translate, item: sq.s.num-040, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.num-042, direction: to-en, input: type, dialect: standard }
+  - id: sq.sk.south.verbs
+    title: "Verbs and small words"
+    icon: book
+    tip: sq.g.gheg-verbs
+    lessons:
+      - id: sq.l.south-verbs-1
+        exercises:
+          - { type: match, words: [sq.w.si, sq.w.emer, sq.w.im, sq.w.eshte, sq.w.shqiperi] }
+          - { type: listen_type, item: sq.s.fam-037, dialect: standard }
+          - { type: translate, item: sq.s.food-001, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.food-002, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.food-003, dialect: standard }
+          - { type: translate, item: sq.s.food-006, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.food-008, direction: to-en, input: type, dialect: standard }
+      - id: sq.l.south-verbs-2
+        exercises:
+          - { type: match, words: [sq.w.ngadale, sq.w.nje, sq.w.njembedhjete, sq.w.njezet, sq.w.njeqind] }
+          - { type: listen_type, item: sq.s.food-011, dialect: standard }
+          - { type: translate, item: sq.s.food-012, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.food-014, direction: to-en, input: type, dialect: standard }
+          - { type: listen_type, item: sq.s.food-016, dialect: standard }
+          - { type: translate, item: sq.s.food-034, direction: to-en, input: tiles, dialect: standard }
+          - { type: translate, item: sq.s.food-047, direction: to-en, input: type, dialect: standard }

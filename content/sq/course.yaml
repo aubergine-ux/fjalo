@@ -31,6 +31,19 @@ units:
     title: Daily routine
     description: Describe your day and say what you did yesterday.
 
+  - id: sq.u.northern
+    dir: 07-northern-speech
+    title: Understanding northern speech
+    description: Optional. Train your ear and eye for Gheg, as spoken in Kosovo and northern Albania.
+    optional: true
+    dialect: standard
+  - id: sq.u.southern
+    dir: 08-standard-speech
+    title: Understanding Standard Albanian
+    description: Optional. The standard forms you will meet in writing, on television and in the south.
+    optional: true
+    dialect: gheg
+
 # Every tag used on a word, sentence or drill must be listed here.
 tags:
   - greeting

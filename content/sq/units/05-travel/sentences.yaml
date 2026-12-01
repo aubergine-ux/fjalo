@@ -6,33 +6,51 @@
     - when: ["hotel"]
       say: "You are asking about a specific hotel, so it is definite: hoteli."
   tags: [question, place, definite.nominative]
+  gheg:
+    text: "Ku âsht hoteli?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-002
   text: "Hoteli është këtu."
   en: "The hotel is here."
   tags: [statement, place, definite.nominative]
+  gheg:
+    text: "Hoteli âsht qitu."
+    patterns: [nasal-a, lexical]
 
 - id: sq.s.trav-003
   text: "Ku është stacioni?"
   en: "Where is the station?"
   tags: [question, place, definite.nominative]
+  gheg:
+    text: "Ku âsht stacioni?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-004
   text: "Stacioni është atje."
   en: "The station is there."
   accept_en: ["The station is over there."]
   tags: [statement, place, definite.nominative]
+  gheg:
+    text: "Stacioni âsht atje."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-005
   text: "Ku është restoranti?"
   en: "Where is the restaurant?"
   tags: [question, place, definite.nominative]
+  gheg:
+    text: "Ku âsht restoranti?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-006
   text: "Qyteti është shumë i bukur."
   en: "The city is very beautiful."
   accept_en: ["The town is very beautiful.", "The city is very nice.", "The town is very nice."]
   tags: [statement, place, adjective.agreement]
+  gheg:
+    text: "Qyteti âsht shumë i bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-007
   text: "Rruga është e gjatë."
@@ -42,6 +60,9 @@
     - when: ["i"]
       say: "Rrugë is feminine, so the adjective takes e: e gjatë."
   tags: [statement, place, adjective.agreement]
+  gheg:
+    text: "Rruga âsht e gjatë."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-008
   text: "Ku jeni?"
@@ -71,17 +92,26 @@
     - when: ["tregu"]
       say: "After në the noun usually stays in its basic form: në treg."
   tags: [statement, preposition.ne, place]
+  gheg:
+    text: "Ajo âsht në treg."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-012
   text: "Ku është banka?"
   en: "Where is the bank?"
   tags: [question, place, definite.nominative]
+  gheg:
+    text: "Ku âsht banka?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-013
   text: "Farmacia është afër."
   en: "The pharmacy is nearby."
   accept_en: ["The pharmacy is near.", "The pharmacy is close.", "The pharmacy is close by."]
   tags: [statement, place, direction]
+  gheg:
+    text: "Farmacia âsht afër."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-014
   text: "Ka një dyqan këtu?"
@@ -89,12 +119,18 @@
   accept: ["A ka një dyqan këtu?", "Ka dyqan këtu?", "Këtu ka një dyqan?"]
   accept_en: ["Is there a store here?", "Is there a shop around here?"]
   tags: [question, place, verb.kam]
+  gheg:
+    text: "Ka nji dyqan qitu?"
+    patterns: [lexical, nji]
 
 - id: sq.s.trav-015
   text: "Spitali është afër."
   en: "The hospital is nearby."
   accept_en: ["The hospital is near.", "The hospital is close.", "The hospital is close by."]
   tags: [statement, place, direction]
+  gheg:
+    text: "Spitali âsht afër."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-016
   text: "Ai është në bankë."
@@ -104,6 +140,9 @@
     - when: ["banka"]
       say: "After në the noun usually stays in its basic form: në bankë."
   tags: [statement, preposition.ne, place]
+  gheg:
+    text: "Ai âsht në bankë."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-017
   text: "Jam në qytet."
@@ -148,6 +187,9 @@
   accept: ["A është larg?"]
   accept_en: ["Is it far away?"]
   tags: [question, direction]
+  gheg:
+    text: "Âsht larg?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-025
   text: "Nuk është larg."
@@ -155,12 +197,18 @@
   accept: ["S'është larg."]
   accept_en: ["It is not far away."]
   tags: [statement, negation, direction]
+  gheg:
+    text: "Nuk âsht larg."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-026
   text: "Është shumë afër."
   en: "It is very close."
   accept_en: ["It is very near."]
   tags: [statement, direction]
+  gheg:
+    text: "Âsht shumë afër."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-027
   text: "Hoteli është majtas."
@@ -168,6 +216,9 @@
   accept: ["Hoteli është në të majtë."]
   accept_en: ["The hotel is to the left.", "The hotel is left."]
   tags: [statement, direction, place]
+  gheg:
+    text: "Hoteli âsht majtas."
+    patterns: [nasal-a]
 
 
 # Going places
@@ -222,6 +273,9 @@
   en: "The sea is very beautiful."
   accept_en: ["The sea is very nice."]
   tags: [statement, place, adjective.agreement]
+  gheg:
+    text: "Deti âsht shumë i bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-037
   text: "Shkojmë në restorant."
@@ -257,6 +311,9 @@
     - when: ["në"]
       say: "For going to a person, use te: te nëna ime."
   tags: [statement, verb.present, preposition.te]
+  gheg:
+    text: "Shkoj te nâna ime."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-043
   text: "Shkoj në punë me autobus."
@@ -372,6 +429,9 @@
   en: "A ticket to Tirana, please."
   accept_en: ["One ticket to Tirana, please.", "A ticket for Tirana, please."]
   tags: [transport, politeness]
+  gheg:
+    text: "Nji biletë për Tiranë, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.trav-061
   text: "Sa kushton bileta?"
@@ -407,6 +467,9 @@
   text: "Ku është aeroporti?"
   en: "Where is the airport?"
   tags: [question, place, transport]
+  gheg:
+    text: "Ku âsht aeroporti?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-067
   text: "Dua dy bileta për Tiranë."
@@ -414,6 +477,9 @@
   accept: ["Unë dua dy bileta për Tiranë."]
   accept_en: ["I would like two tickets to Tirana.", "I want two tickets for Tirana."]
   tags: [statement, verb.dua, transport, noun.plural]
+  gheg:
+    text: "Due dy bileta për Tiranë."
+    patterns: [verb-forms]
 
 - id: sq.s.trav-068
   text: "Kam një valixhe."
@@ -421,6 +487,9 @@
   accept: ["Unë kam një valixhe."]
   accept_en: ["I have one suitcase."]
   tags: [statement, verb.kam, transport]
+  gheg:
+    text: "Kam nji valixhe."
+    patterns: [nji]
 
 - id: sq.s.trav-070
   text: "Një biletë vajtje-ardhje, ju lutem."
@@ -428,6 +497,9 @@
   accept: ["Një biletë vajtje ardhje, ju lutem."]
   accept_en: ["A round-trip ticket, please.", "A round trip ticket, please.", "One return ticket, please."]
   tags: [transport, politeness]
+  gheg:
+    text: "Nji biletë vajtje-ardhje, ju lutem."
+    patterns: [nji]
 
 - id: sq.s.trav-071
   text: "Kam një rezervim."
@@ -435,6 +507,9 @@
   accept: ["Unë kam një rezervim."]
   accept_en: ["I have a booking."]
   tags: [statement, verb.kam, transport]
+  gheg:
+    text: "Kam nji rezervim."
+    patterns: [nji]
 
 - id: sq.s.trav-072
   text: "Dua një dhomë për dy net."
@@ -445,6 +520,9 @@
     - when: ["natë"]
       say: "The plural of natë is irregular: dy net."
   tags: [statement, verb.dua, place]
+  gheg:
+    text: "Due nji dhomë për dy net."
+    patterns: [verb-forms, nji]
 
 - id: sq.s.trav-073
   text: "Ku është pasaporta ime?"
@@ -453,6 +531,9 @@
     - when: ["im"]
       say: "Pasaportë is feminine, so \"my\" is ime."
   tags: [question, possessive, transport]
+  gheg:
+    text: "Ku âsht pasaporta ime?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-074
   text: "Banka është e mbyllur."
@@ -461,6 +542,9 @@
     - when: ["i"]
       say: "Bankë is feminine, so the adjective takes e: e mbyllur."
   tags: [statement, adjective.agreement, place]
+  gheg:
+    text: "Banka âsht e mbyllur."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-075
   text: "Dyqani është i hapur."
@@ -470,18 +554,27 @@
     - when: ["e"]
       say: "Dyqan is masculine, so the adjective takes i: i hapur."
   tags: [statement, adjective.agreement, place]
+  gheg:
+    text: "Dyqani âsht i hapur."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-076
   text: "Farmacia është e hapur sot?"
   en: "Is the pharmacy open today?"
   accept: ["A është farmacia e hapur sot?", "Sot farmacia është e hapur?", "Është e hapur farmacia sot?"]
   tags: [question, adjective.agreement, place]
+  gheg:
+    text: "Farmacia âsht e hapur sot?"
+    patterns: [nasal-a]
 
 - id: sq.s.trav-077
   text: "Dhoma është shumë e bukur."
   en: "The room is very beautiful."
   accept_en: ["The room is very nice.", "The room is very pretty."]
   tags: [statement, adjective.agreement, place]
+  gheg:
+    text: "Dhoma âsht shumë e bukur."
+    patterns: [nasal-a]
 
 - id: sq.s.trav-078
   text: "Pasaportën, ju lutem."

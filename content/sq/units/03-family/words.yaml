@@ -6,6 +6,9 @@
   gender: f
   forms: { def_nom: "nëna", def_acc: "nënën" }
   tags: [noun.fem, family]
+  gheg:
+    text: "nânë"
+    patterns: [nasal-a]
 
 - id: sq.w.baba
   text: "baba"
@@ -178,6 +181,9 @@
   gender: f
   forms: { def_nom: "gruaja" }
   tags: [noun.fem, family]
+  gheg:
+    text: "grue"
+    patterns: [ua-ue]
 
 
 # To have

@@ -4,6 +4,9 @@
   en: "One, two, three."
   accept_en: ["1, 2, 3."]
   tags: [number]
+  gheg:
+    text: "Nji, dy, tre."
+    patterns: [nji]
 
 - id: sq.s.num-002
   text: "Katër dhe pesë."
@@ -26,6 +29,9 @@
   en: "Zero, one, two."
   accept_en: ["0, 1, 2."]
   tags: [number]
+  gheg:
+    text: "Zero, nji, dy."
+    patterns: [nji]
 
 - id: sq.s.num-006
   text: "Tre, katër, pesë."
@@ -81,6 +87,9 @@
   accept: ["Unë kam një libër."]
   accept_en: ["I have one book.", "I have got a book."]
   tags: [statement, verb.kam, number]
+  gheg:
+    text: "Kam nji libër."
+    patterns: [nji]
 
 - id: sq.s.num-021
   text: "Kam dy libra."
@@ -119,6 +128,9 @@
   accept: ["A ke një çantë?", "Ti ke një çantë?", "Ke çantë?"]
   accept_en: ["Have you got a bag?"]
   tags: [question, verb.kam]
+  gheg:
+    text: "Ke nji çantë?"
+    patterns: [nji]
 
 - id: sq.s.num-025
   text: "Kam pesë mollë."
@@ -165,6 +177,9 @@
     - when: ["tre"]
       say: "Mollë is feminine, so \"three\" is tri: tri mollë."
   tags: [statement, verb.kam, numeral.gender]
+  gheg:
+    text: "Kam tri mollë dhe nji libër."
+    patterns: [nji]
 
 - id: sq.s.num-033
   text: "Nuk kam çantë."
@@ -197,6 +212,9 @@
   en: "Twenty-one."
   accept_en: ["Twenty one.", "21."]
   tags: [number]
+  gheg:
+    text: "Njizet e nji."
+    patterns: [nji]
 
 - id: sq.s.num-041
   text: "Tridhjetë e pesë."
@@ -210,6 +228,9 @@
   accept: ["Unë kam njëmbëdhjetë libra."]
   accept_en: ["I have 11 books."]
   tags: [statement, verb.kam, number]
+  gheg:
+    text: "Kam njimbëdhjetë libra."
+    patterns: [nji]
 
 - id: sq.s.num-043
   text: "Kam dymbëdhjetë mollë."
@@ -229,6 +250,9 @@
   en: "Twenty-two bags."
   accept_en: ["Twenty two bags.", "22 bags."]
   tags: [number, noun.plural]
+  gheg:
+    text: "Njizet e dy çanta."
+    patterns: [nji]
 
 - id: sq.s.num-046
   text: "Tridhjetë e tre."
@@ -277,12 +301,18 @@
   en: "One hundred books."
   accept_en: ["A hundred books.", "100 books."]
   tags: [number, noun.plural]
+  gheg:
+    text: "Njiqind libra."
+    patterns: [nji]
 
 - id: sq.s.num-057
   text: "Njëqind e dhjetë."
   en: "One hundred and ten."
   accept_en: ["One hundred ten.", "A hundred and ten.", "110."]
   tags: [number]
+  gheg:
+    text: "Njiqind e dhjetë."
+    patterns: [nji]
 
 
 # How old?
@@ -313,6 +343,9 @@
   accept: ["Unë jam njëzet vjeç."]
   accept_en: ["I am twenty.", "I am 20 years old.", "I am 20."]
   tags: [statement, age, verb.jam]
+  gheg:
+    text: "Jam njizet vjeç."
+    patterns: [nji]
 
 - id: sq.s.num-063
   text: "Jam tridhjetë vjeçe."
@@ -333,6 +366,9 @@
     - when: ["vjeçe"]
       say: "Ai is masculine, so use vjeç."
   tags: [statement, age, verb.jam]
+  gheg:
+    text: "Ai âsht dyzet vjeç."
+    patterns: [nasal-a]
 
 - id: sq.s.num-065
   text: "Ajo është pesë vjeçe."
@@ -342,18 +378,27 @@
     - when: ["vjeç"]
       say: "Ajo is feminine, so use vjeçe."
   tags: [statement, age, verb.jam]
+  gheg:
+    text: "Ajo âsht pesë vjeçe."
+    patterns: [nasal-a]
 
 - id: sq.s.num-066
   text: "Ben është njëzet e një vjeç."
   en: "Ben is twenty-one years old."
   accept_en: ["Ben is twenty one years old.", "Ben is twenty-one.", "Ben is twenty one.", "Ben is 21 years old.", "Ben is 21."]
   tags: [statement, age, verb.jam]
+  gheg:
+    text: "Ben âsht njizet e nji vjeç."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.num-068
   text: "Ajo është vetëm dhjetë vjeçe."
   en: "She is only ten years old."
   accept_en: ["She is only ten.", "She is just ten years old.", "She is only 10 years old."]
   tags: [statement, age, verb.jam]
+  gheg:
+    text: "Ajo âsht vetëm dhjetë vjeçe."
+    patterns: [nasal-a]
 
 - id: sq.s.num-069
   text: "Sa vjeç jeni?"
@@ -402,12 +447,18 @@
   en: "The bag costs one hundred euros."
   accept_en: ["The bag costs a hundred euros.", "The bag costs 100 euros.", "The bag costs one hundred euro.", "The bag is one hundred euros."]
   tags: [statement, price, definite.nominative]
+  gheg:
+    text: "Çanta kushton njiqind euro."
+    patterns: [nji]
 
 - id: sq.s.num-075
   text: "Është shumë shtrenjtë."
   en: "It is very expensive."
   accept_en: ["That is very expensive.", "This is very expensive."]
   tags: [statement, price]
+  gheg:
+    text: "Âsht shumë shtrenjtë."
+    patterns: [nasal-a]
 
 - id: sq.s.num-076
   text: "Nuk është shtrenjtë."
@@ -415,12 +466,18 @@
   accept: ["S'është shtrenjtë."]
   accept_en: ["That is not expensive.", "This is not expensive."]
   tags: [statement, price, negation]
+  gheg:
+    text: "Nuk âsht shtrenjtë."
+    patterns: [nasal-a]
 
 - id: sq.s.num-077
   text: "Është lirë."
   en: "It is cheap."
   accept_en: ["That is cheap.", "This is cheap.", "It is inexpensive."]
   tags: [statement, price]
+  gheg:
+    text: "Âsht lirë."
+    patterns: [nasal-a]
 
 - id: sq.s.num-078
   text: "Sa kushton çanta?"
@@ -433,6 +490,9 @@
   en: "What time is it?"
   accept_en: ["What is the time?"]
   tags: [question, time]
+  gheg:
+    text: "Sa âsht ora?"
+    patterns: [nasal-a]
 
 - id: sq.s.num-081
   text: "Ora është dy."
@@ -440,6 +500,9 @@
   accept: ["Është ora dy."]
   accept_en: ["It is two.", "It is 2 o'clock.", "The time is two o'clock."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht dy."
+    patterns: [nasal-a]
 
 - id: sq.s.num-082
   text: "Ora është tre e gjysmë."
@@ -447,6 +510,9 @@
   accept: ["Është ora tre e gjysmë."]
   accept_en: ["It is three thirty.", "It is 3:30."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht tre e gjysmë."
+    patterns: [nasal-a]
 
 - id: sq.s.num-083
   text: "Ora është pesë e një çerek."
@@ -454,6 +520,9 @@
   accept: ["Ora është pesë e çerek.", "Është ora pesë e një çerek."]
   accept_en: ["It is quarter past five.", "It is five fifteen.", "It is 5:15."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht pesë e nji çerek."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.num-084
   text: "Ora është gjashtë pa një çerek."
@@ -461,6 +530,9 @@
   accept: ["Ora është gjashtë pa çerek.", "Është ora gjashtë pa një çerek."]
   accept_en: ["It is quarter to six.", "It is five forty-five.", "It is 5:45."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht gjashtë pa nji çerek."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.num-085
   text: "Tani ora është tetë."
@@ -468,6 +540,9 @@
   accept: ["Ora është tetë tani.", "Tani është ora tetë."]
   accept_en: ["Now it is eight o'clock.", "It is eight now.", "Now it is eight."]
   tags: [statement, time]
+  gheg:
+    text: "Tash ora âsht tetë."
+    patterns: [nasal-a, lexical]
 
 - id: sq.s.num-086
   text: "Ora është dhjetë pa dhjetë."
@@ -475,6 +550,9 @@
   accept: ["Është ora dhjetë pa dhjetë."]
   accept_en: ["It is ten minutes to ten.", "It is nine fifty.", "It is 9:50."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht dhjetë pa dhjetë."
+    patterns: [nasal-a]
 
 - id: sq.s.num-087
   text: "Ora është nëntë e njëzet."
@@ -482,6 +560,9 @@
   accept: ["Është ora nëntë e njëzet."]
   accept_en: ["It is nine twenty.", "It is twenty minutes past nine.", "It is 9:20."]
   tags: [statement, time]
+  gheg:
+    text: "Ora âsht nëntë e njizet."
+    patterns: [nasal-a, nji]
 
 - id: sq.s.num-088
   text: "Pesë minuta, ju lutem."

@@ -1,0 +1,51 @@
+- id: sq.r.pronouns
+  title: Personal pronouns
+  group: Pronouns
+  head: [Person, Albanian, English]
+  rows:
+    - [1st singular, unë, I]
+    - [2nd singular, ti, you]
+    - [3rd singular masculine, ai, he]
+    - [3rd singular feminine, ajo, she]
+    - [1st plural, ne, we]
+    - [2nd plural or polite, ju, you]
+    - [3rd plural masculine, ata, they]
+    - [3rd plural feminine, ato, they]
+
+- id: sq.r.jam-present
+  title: "jam (to be), present"
+  group: Verbs
+  head: [Person, Form]
+  rows:
+    - [unë, jam]
+    - [ti, je]
+    - [ai / ajo, është]
+    - [ne, jemi]
+    - [ju, jeni]
+    - [ata / ato, janë]
+
+- id: sq.r.flas-present
+  title: "flas (to speak), present"
+  group: Verbs
+  note: The stem vowel changes in the second and third person.
+  head: [Person, Form]
+  rows:
+    - [unë, flas]
+    - [ti, flet]
+    - [ai / ajo, flet]
+    - [ne, flasim]
+    - [ju, flisni]
+    - [ata / ato, flasin]
+
+- id: sq.r.definite-singular
+  title: Definite forms, singular
+  group: Nouns
+  note: The ending depends on gender and on the last sound of the noun.
+  head: [Type, Indefinite, Definite, Meaning]
+  rows:
+    - [masculine, emër, emri, name]
+    - [masculine, mësues, mësuesi, teacher]
+    - ["masculine after k, g, h", shok, shoku, friend]
+    - [feminine in -ë, Kosovë, Kosova, Kosovo]
+    - [feminine in -e, mësuese, mësuesja, teacher]
+    - [feminine in stressed -i, Shqipëri, Shqipëria, Albania]

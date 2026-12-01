@@ -1,0 +1,345 @@
+# Hello
+- id: sq.w.pershendetje
+  text: përshëndetje
+  en: [hello, hi, greetings]
+  pos: interjection
+  tags: [greeting]
+
+- id: sq.w.miredita
+  text: mirëdita
+  en: [good day, good afternoon, hello]
+  pos: interjection
+  tags: [greeting]
+  note: Used from late morning until evening.
+
+- id: sq.w.miremengjes
+  text: mirëmëngjes
+  en: [good morning]
+  pos: interjection
+  tags: [greeting]
+
+- id: sq.w.mirembrema
+  text: mirëmbrëma
+  en: [good evening]
+  pos: interjection
+  tags: [greeting]
+
+- id: sq.w.po
+  text: po
+  en: ["yes"]
+  pos: particle
+  tags: [statement]
+  note: Before a pronoun in a question, po means "and what about" (Po ti?).
+
+- id: sq.w.jo
+  text: jo
+  en: ["no"]
+  pos: particle
+  tags: [negation]
+
+- id: sq.w.mirupafshim
+  text: mirupafshim
+  en: [goodbye, bye, see you]
+  pos: interjection
+  tags: [greeting]
+
+- id: sq.w.naten-e-mire
+  text: natën e mirë
+  en: [good night]
+  pos: phrase
+  tags: [greeting]
+
+- id: sq.w.faleminderit
+  text: faleminderit
+  en: [thank you, thanks]
+  pos: interjection
+  tags: [politeness]
+
+- id: sq.w.ju-lutem
+  text: ju lutem
+  en: [please]
+  pos: phrase
+  tags: [politeness, formal]
+
+- id: sq.w.me-fal
+  text: më fal
+  en: [sorry, excuse me]
+  pos: phrase
+  tags: [politeness, informal]
+
+- id: sq.w.dhe
+  text: dhe
+  en: [and]
+  pos: conjunction
+  tags: [conjunction]
+
+# How are you?
+- id: sq.w.si
+  text: si
+  en: [how]
+  pos: adverb
+  tags: [question]
+
+- id: sq.w.jam
+  text: jam
+  en: [I am, am]
+  pos: verb
+  tags: [verb.jam]
+
+- id: sq.w.je
+  text: je
+  en: [you are]
+  pos: verb
+  tags: [verb.jam, informal]
+  note: For one person you address as ti.
+
+- id: sq.w.mire
+  text: mirë
+  en: [well, good, fine]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.shume
+  text: shumë
+  en: [very, a lot, much]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.une
+  text: unë
+  en: [I]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sq.w.ti
+  text: ti
+  en: [you]
+  pos: pronoun
+  tags: [pronoun.personal, informal]
+  note: One person you know well.
+
+- id: sq.w.jeni
+  text: jeni
+  en: [you are (formal)]
+  pos: verb
+  tags: [verb.jam, formal]
+  note: For ju, which is polite or plural.
+
+- id: sq.w.ju
+  text: ju
+  en: [you (formal)]
+  pos: pronoun
+  tags: [pronoun.personal, formal]
+  note: Polite "you", and also "you all".
+
+- id: sq.w.keq
+  text: keq
+  en: [bad, badly]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.nuk
+  text: nuk
+  en: [not]
+  pos: particle
+  tags: [negation]
+  note: Goes directly before the verb. In speech it is often shortened to s'.
+
+- id: sq.w.edhe
+  text: edhe
+  en: [also, too]
+  pos: adverb
+  tags: [adverb]
+
+# Introductions
+- id: sq.w.emer
+  text: emër
+  en: [name]
+  pos: noun
+  gender: m
+  forms: { def_nom: emri, def_acc: emrin }
+  tags: [noun.masc]
+
+- id: sq.w.quhem
+  text: quhem
+  en: [I am called, my name is]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.quhesh
+  text: quhesh
+  en: [you are called]
+  pos: verb
+  tags: [verb.present, informal]
+
+- id: sq.w.quheni
+  text: quheni
+  en: [you are called (formal)]
+  pos: verb
+  tags: [verb.present, formal]
+
+- id: sq.w.im
+  text: im
+  en: [my]
+  pos: determiner
+  tags: [possessive]
+  note: Follows a masculine noun in its definite form (emri im).
+
+- id: sq.w.eshte
+  text: është
+  en: [is]
+  pos: verb
+  tags: [verb.jam]
+
+- id: sq.w.nga
+  text: nga
+  en: [from]
+  pos: preposition
+  tags: [preposition.nga]
+  note: Followed by the definite form (nga Shqipëria).
+
+- id: sq.w.shqiperi
+  text: Shqipëri
+  en: [Albania]
+  pos: noun
+  gender: f
+  forms: { def_nom: Shqipëria }
+  tags: [noun.fem, country]
+
+- id: sq.w.kosove
+  text: Kosovë
+  en: [Kosovo]
+  pos: noun
+  gender: f
+  forms: { def_nom: Kosova }
+  tags: [noun.fem, country]
+
+- id: sq.w.angli
+  text: Angli
+  en: [England]
+  pos: noun
+  gender: f
+  forms: { def_nom: Anglia }
+  tags: [noun.fem, country]
+
+- id: sq.w.amerike
+  text: Amerikë
+  en: [America]
+  pos: noun
+  gender: f
+  forms: { def_nom: Amerika }
+  tags: [noun.fem, country]
+
+- id: sq.w.gezohem
+  text: gëzohem
+  en: [I am glad, pleased]
+  pos: verb
+  tags: [verb.present, politeness]
+
+- id: sq.w.ai
+  text: ai
+  en: [he]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sq.w.ajo
+  text: ajo
+  en: [she]
+  pos: pronoun
+  tags: [pronoun.personal]
+
+- id: sq.w.mesues
+  text: mësues
+  en: [teacher]
+  pos: noun
+  gender: m
+  forms: { def_nom: mësuesi }
+  tags: [noun.masc]
+  note: A male teacher.
+
+- id: sq.w.mesuese
+  text: mësuese
+  en: [teacher (woman)]
+  pos: noun
+  gender: f
+  forms: { def_nom: mësuesja }
+  tags: [noun.fem]
+
+- id: sq.w.student
+  text: student
+  en: [student]
+  pos: noun
+  gender: m
+  forms: { def_nom: studenti }
+  tags: [noun.masc]
+  note: A male student.
+
+- id: sq.w.studente
+  text: studente
+  en: [student (woman)]
+  pos: noun
+  gender: f
+  forms: { def_nom: studentja }
+  tags: [noun.fem]
+
+# Getting by
+- id: sq.w.flas
+  text: flas
+  en: [I speak]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.flet
+  text: flet
+  en: [you speak]
+  pos: verb
+  tags: [verb.present, informal]
+
+- id: sq.w.shqip
+  text: shqip
+  en: [Albanian]
+  pos: adverb
+  tags: [language]
+  note: The language. Literally "in Albanian".
+
+- id: sq.w.anglisht
+  text: anglisht
+  en: [English]
+  pos: adverb
+  tags: [language]
+
+- id: sq.w.pak
+  text: pak
+  en: [a little, a bit]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.kuptoj
+  text: kuptoj
+  en: [I understand]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.di
+  text: di
+  en: [I know]
+  pos: verb
+  tags: [verb.present]
+
+- id: sq.w.ngadale
+  text: ngadalë
+  en: [slowly]
+  pos: adverb
+  tags: [adverb]
+
+- id: sq.w.flisni
+  text: flisni
+  en: [you speak (formal)]
+  pos: verb
+  tags: [verb.present, formal]
+
+- id: sq.w.me-falni
+  text: më falni
+  en: [excuse me (formal), sorry (formal)]
+  pos: phrase
+  tags: [politeness, formal]

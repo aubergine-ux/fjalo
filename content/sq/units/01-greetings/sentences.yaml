@@ -1,0 +1,533 @@
+# Hello
+- id: sq.s.greet-001
+  text: Mirëdita!
+  en: Good day!
+  accept_en: [Good afternoon!, Hello!]
+  tags: [greeting]
+
+- id: sq.s.greet-002
+  text: Mirëmëngjes!
+  en: Good morning!
+  tags: [greeting]
+
+- id: sq.s.greet-003
+  text: Mirëmbrëma!
+  en: Good evening!
+  tags: [greeting]
+
+- id: sq.s.greet-004
+  text: Përshëndetje!
+  en: Hello!
+  accept_en: [Hi!, Greetings!]
+  tags: [greeting]
+
+- id: sq.s.greet-005
+  text: Po, faleminderit.
+  en: Yes, thank you.
+  accept_en: ["Yes, thanks."]
+  tags: [politeness]
+
+- id: sq.s.greet-006
+  text: Jo, faleminderit.
+  en: No, thank you.
+  accept_en: ["No, thanks."]
+  tags: [politeness, negation]
+
+- id: sq.s.greet-007
+  text: Mirupafshim!
+  en: Goodbye!
+  accept_en: [Bye!, See you!]
+  tags: [greeting]
+
+- id: sq.s.greet-008
+  text: Natën e mirë!
+  en: Good night!
+  tags: [greeting]
+
+- id: sq.s.greet-009
+  text: Po, ju lutem.
+  en: Yes, please.
+  tags: [politeness]
+
+- id: sq.s.greet-010
+  text: Më fal!
+  en: Sorry!
+  context: informal
+  accept: [Më falni!]
+  accept_en: [Excuse me!, I am sorry!]
+  tags: [politeness, informal]
+
+- id: sq.s.greet-011
+  text: Mirupafshim dhe natën e mirë!
+  en: Goodbye and good night!
+  accept_en: [Bye and good night!]
+  tags: [greeting, conjunction]
+
+- id: sq.s.greet-012
+  text: Mirëmëngjes dhe faleminderit!
+  en: Good morning and thank you!
+  accept_en: [Good morning and thanks!]
+  tags: [greeting, conjunction]
+
+- id: sq.s.greet-013
+  text: Jo, më fal.
+  en: No, sorry.
+  context: informal
+  accept: ["Jo, më falni."]
+  accept_en: ["No, I am sorry.", "No, excuse me."]
+  tags: [politeness, negation]
+
+# How are you?
+- id: sq.s.greet-020
+  text: Si je?
+  en: How are you?
+  context: informal
+  accept: [Si je ti?]
+  feedback:
+    - when: [jeni]
+      say: "Jeni goes with ju, the polite or plural \"you\". To a friend, say je."
+  tags: [question, verb.jam, informal]
+
+- id: sq.s.greet-021
+  text: Jam mirë.
+  en: I am well.
+  accept: [Unë jam mirë.]
+  accept_en: [I am fine., I am good., I am doing well., I am OK., I am okay.]
+  tags: [statement, verb.jam]
+
+- id: sq.s.greet-022
+  text: Jam shumë mirë.
+  en: I am very well.
+  accept: [Unë jam shumë mirë.]
+  accept_en: [I am very good., I am doing very well., I am really well.]
+  tags: [statement, verb.jam]
+
+- id: sq.s.greet-023
+  text: Unë jam mirë, faleminderit.
+  en: I am well, thank you.
+  accept: ["Jam mirë, faleminderit."]
+  accept_en: ["I am fine, thank you.", "I am fine, thanks.", "I am well, thanks.", "I am good, thank you.", "I am good, thanks."]
+  tags: [statement, verb.jam, politeness]
+
+- id: sq.s.greet-024
+  text: Shumë mirë, faleminderit.
+  en: Very well, thank you.
+  accept_en: ["Very well, thanks.", "Very good, thank you.", "Very good, thanks."]
+  tags: [statement, politeness]
+
+- id: sq.s.greet-025
+  text: Faleminderit shumë!
+  en: Thank you very much!
+  accept: [Shumë faleminderit!]
+  accept_en: [Thanks a lot!, Thank you so much!, Many thanks!, Thanks very much!]
+  tags: [politeness]
+
+- id: sq.s.greet-026
+  text: Po ti?
+  en: And you?
+  context: informal
+  accept: [Dhe ti?]
+  accept_en: [What about you?, How about you?]
+  feedback:
+    - when: [ju]
+      say: "Ju is the polite or plural \"you\". To a friend, say ti."
+  tags: [question, informal, pronoun.personal]
+
+- id: sq.s.greet-027
+  text: Mirëdita, si je?
+  en: Good day, how are you?
+  context: informal
+  accept: ["Mirëdita, si je ti?"]
+  accept_en: ["Good afternoon, how are you?", "Hello, how are you?"]
+  tags: [greeting, question, verb.jam, informal]
+
+- id: sq.s.greet-028
+  text: Si jeni?
+  en: How are you?
+  context: formal
+  accept: [Si jeni ju?]
+  feedback:
+    - when: [je]
+      say: "Je goes with ti, for one person you know well. For the polite form, say jeni."
+  tags: [question, verb.jam, formal]
+
+- id: sq.s.greet-029
+  text: Nuk jam mirë.
+  en: I am not well.
+  accept: [Unë nuk jam mirë., S'jam mirë.]
+  accept_en: [I am not fine., I am not good., I am not doing well., I am not OK.]
+  feedback:
+    - say: Nuk goes directly before the verb.
+  tags: [statement, negation, verb.jam]
+
+- id: sq.s.greet-030
+  text: Jo keq.
+  en: Not bad.
+  tags: [statement, negation]
+
+- id: sq.s.greet-031
+  text: Edhe unë jam mirë.
+  en: I am well too.
+  accept: [Unë jam mirë gjithashtu., Edhe unë mirë jam.]
+  accept_en: [I am also well., I am fine too., I am also fine., I am good too., I am also good., I too am well.]
+  tags: [statement, verb.jam, adverb]
+
+- id: sq.s.greet-032
+  text: Po ju?
+  en: And you?
+  context: formal
+  accept: [Dhe ju?]
+  accept_en: [What about you?, How about you?]
+  feedback:
+    - when: [ti]
+      say: "Ti is for one person you know well. The polite form is ju."
+  tags: [question, formal, pronoun.personal]
+
+- id: sq.s.greet-033
+  text: Mirë, po ju?
+  en: Fine, and you?
+  context: formal
+  accept: ["Mirë, dhe ju?"]
+  accept_en: ["Good, and you?", "Well, and you?", "Fine, what about you?"]
+  tags: [question, formal]
+
+- id: sq.s.greet-034
+  text: Jam mirë, po ti?
+  en: I am well, and you?
+  context: informal
+  accept: ["Unë jam mirë, po ti?", "Jam mirë, dhe ti?"]
+  accept_en: ["I am fine, and you?", "I am good, and you?", "I am well, what about you?"]
+  tags: [question, informal, verb.jam]
+
+- id: sq.s.greet-035
+  text: Mirëmbrëma, si jeni?
+  en: Good evening, how are you?
+  context: formal
+  accept: ["Mirëmbrëma, si jeni ju?"]
+  tags: [greeting, question, verb.jam, formal]
+
+# Introductions
+- id: sq.s.greet-040
+  text: Si quhesh?
+  en: What is your name?
+  context: informal
+  accept: [Si e ke emrin?, Si quhesh ti?]
+  accept_en: [What are you called?]
+  feedback:
+    - when: [quheni]
+      say: "Quheni goes with ju, the polite form. To a friend, say quhesh."
+  tags: [question, verb.present, informal]
+
+- id: sq.s.greet-041
+  text: Si quheni?
+  en: What is your name?
+  context: formal
+  accept: [Si e keni emrin?, Si quheni ju?]
+  accept_en: [What are you called?]
+  feedback:
+    - when: [quhesh]
+      say: "Quhesh goes with ti. The polite form is quheni."
+  tags: [question, verb.present, formal]
+
+- id: sq.s.greet-042
+  text: Unë quhem Ana.
+  en: My name is Ana.
+  accept: [Quhem Ana., Emri im është Ana.]
+  accept_en: [I am called Ana.]
+  tags: [statement, verb.present]
+
+- id: sq.s.greet-043
+  text: Emri im është Ben.
+  en: My name is Ben.
+  accept: [Unë quhem Ben., Quhem Ben.]
+  accept_en: [I am called Ben.]
+  feedback:
+    - when: [emër]
+      say: "\"My name\" needs the definite form: emri im, not {given} im."
+  tags: [statement, possessive, definite.nominative, verb.jam]
+
+- id: sq.s.greet-044
+  text: Si e ke emrin?
+  en: What is your name?
+  context: informal
+  accept: [Si quhesh?, Si quhesh ti?]
+  accept_en: [What are you called?]
+  feedback:
+    - when: [emri, emër]
+      say: "The name is the object of ke here, so it takes the definite accusative: emrin, not {given}."
+  tags: [question, definite.accusative, informal]
+
+- id: sq.s.greet-045
+  text: Unë jam Ana.
+  en: I am Ana.
+  accept: [Jam Ana.]
+  tags: [statement, verb.jam]
+
+- id: sq.s.greet-046
+  text: Ti je Ben?
+  en: Are you Ben?
+  context: informal
+  accept: [Je Ben?, A je Ben?, A je ti Ben?, Je ti Ben?]
+  accept_en: [You are Ben?]
+  tags: [question, verb.jam, informal]
+
+- id: sq.s.greet-047
+  text: Po, unë jam Ben.
+  en: Yes, I am Ben.
+  accept: ["Po, jam Ben."]
+  tags: [statement, verb.jam]
+
+- id: sq.s.greet-048
+  text: Jo, unë quhem Ana.
+  en: No, my name is Ana.
+  accept: ["Jo, quhem Ana.", "Jo, emri im është Ana."]
+  accept_en: ["No, I am called Ana."]
+  tags: [statement, negation, verb.present]
+
+- id: sq.s.greet-050
+  text: Nga je?
+  en: Where are you from?
+  context: informal
+  accept: [Nga je ti?, Prej nga je?]
+  feedback:
+    - when: [jeni]
+      say: "Jeni goes with ju, the polite form. To a friend, say je."
+  tags: [question, preposition.nga, informal]
+
+- id: sq.s.greet-051
+  text: Nga jeni?
+  en: Where are you from?
+  context: formal
+  accept: [Nga jeni ju?, Prej nga jeni?]
+  feedback:
+    - when: [je]
+      say: "Je goes with ti. The polite form is jeni."
+  tags: [question, preposition.nga, formal]
+
+- id: sq.s.greet-052
+  text: Jam nga Shqipëria.
+  en: I am from Albania.
+  accept: [Unë jam nga Shqipëria.]
+  feedback:
+    - when: [Shqipëri]
+      say: "After nga, a country takes its definite form: Shqipëria, not {given}."
+  tags: [statement, preposition.nga, definite.nominative, country]
+
+- id: sq.s.greet-053
+  text: Unë jam nga Anglia.
+  en: I am from England.
+  accept: [Jam nga Anglia.]
+  feedback:
+    - when: [Angli]
+      say: "After nga, a country takes its definite form: Anglia, not {given}."
+  tags: [statement, preposition.nga, definite.nominative, country]
+
+- id: sq.s.greet-054
+  text: Jo, jam nga Amerika.
+  en: No, I am from America.
+  accept: ["Jo, unë jam nga Amerika."]
+  feedback:
+    - when: [Amerikë]
+      say: "After nga, a country takes its definite form: Amerika, not {given}."
+  tags: [statement, negation, preposition.nga, definite.nominative, country]
+
+- id: sq.s.greet-055
+  text: Ana është nga Kosova.
+  en: Ana is from Kosovo.
+  feedback:
+    - when: [Kosovë]
+      say: "After nga, a country takes its definite form: Kosova, not {given}."
+  tags: [statement, preposition.nga, definite.nominative, country]
+
+- id: sq.s.greet-056
+  text: Gëzohem që u njohëm.
+  en: Nice to meet you.
+  accept: [Gëzohem që u njohëm me ty., Gëzohem.]
+  accept_en: [Pleased to meet you., Glad to meet you., It is nice to meet you., Nice meeting you.]
+  tags: [politeness]
+
+- id: sq.s.greet-057
+  text: Ti je nga Anglia?
+  en: Are you from England?
+  context: informal
+  accept: [Je nga Anglia?, A je nga Anglia?, A je ti nga Anglia?]
+  accept_en: [You are from England?]
+  tags: [question, preposition.nga, informal, country]
+
+- id: sq.s.greet-060
+  text: Ai është mësues.
+  en: He is a teacher.
+  tags: [statement, verb.jam, noun.masc]
+
+- id: sq.s.greet-061
+  text: Ajo është mësuese.
+  en: She is a teacher.
+  feedback:
+    - when: [mësues]
+      say: "For a woman, use the feminine form mësuese."
+  tags: [statement, verb.jam, noun.fem]
+
+- id: sq.s.greet-062
+  text: Unë jam student.
+  en: I am a student.
+  accept: [Jam student., Unë jam studente., Jam studente.]
+  tags: [statement, verb.jam, noun.masc]
+
+- id: sq.s.greet-063
+  text: Ajo është studente.
+  en: She is a student.
+  feedback:
+    - when: [student]
+      say: "For a woman, use the feminine form studente."
+  tags: [statement, verb.jam, noun.fem]
+
+- id: sq.s.greet-064
+  text: Ai është nga Shqipëria.
+  en: He is from Albania.
+  feedback:
+    - when: [Shqipëri]
+      say: "After nga, a country takes its definite form: Shqipëria, not {given}."
+  tags: [statement, verb.jam, preposition.nga, country]
+
+- id: sq.s.greet-065
+  text: Ajo nuk është mësuese.
+  en: She is not a teacher.
+  accept: [Ajo s'është mësuese.]
+  feedback:
+    - say: Nuk goes directly before the verb.
+  tags: [statement, negation, verb.jam, noun.fem]
+
+- id: sq.s.greet-066
+  text: Ti je student?
+  en: Are you a student?
+  context: informal
+  accept: [Je student?, A je student?, Ti je studente?, Je studente?, A je studente?]
+  accept_en: [You are a student?]
+  tags: [question, verb.jam, informal]
+
+- id: sq.s.greet-067
+  text: Ben është student dhe Ana është mësuese.
+  en: Ben is a student and Ana is a teacher.
+  tags: [statement, verb.jam, conjunction]
+
+# Getting by
+- id: sq.s.greet-070
+  text: Flet shqip?
+  en: Do you speak Albanian?
+  context: informal
+  accept: [A flet shqip?, Ti flet shqip?, A flet ti shqip?]
+  feedback:
+    - when: [flisni]
+      say: "Flisni goes with ju, the polite form. To a friend, say flet."
+  tags: [question, verb.present, informal, language]
+
+- id: sq.s.greet-071
+  text: Flas pak shqip.
+  en: I speak a little Albanian.
+  accept: [Unë flas pak shqip., Flas shqip pak.]
+  accept_en: [I speak Albanian a little., I speak some Albanian., I speak a bit of Albanian.]
+  tags: [statement, verb.present, language]
+
+- id: sq.s.greet-072
+  text: Flet anglisht?
+  en: Do you speak English?
+  context: informal
+  accept: [A flet anglisht?, Ti flet anglisht?, A flet ti anglisht?]
+  feedback:
+    - when: [flisni]
+      say: "Flisni goes with ju, the polite form. To a friend, say flet."
+  tags: [question, verb.present, informal, language]
+
+- id: sq.s.greet-073
+  text: Po, flas anglisht.
+  en: Yes, I speak English.
+  accept: ["Po, unë flas anglisht."]
+  tags: [statement, verb.present, language]
+
+- id: sq.s.greet-074
+  text: Unë flas shqip dhe anglisht.
+  en: I speak Albanian and English.
+  accept: [Flas shqip dhe anglisht.]
+  tags: [statement, verb.present, language, conjunction]
+
+- id: sq.s.greet-075
+  text: Nuk flas shqip.
+  en: I do not speak Albanian.
+  accept: [Unë nuk flas shqip., S'flas shqip.]
+  feedback:
+    - say: Nuk goes directly before the verb.
+  tags: [statement, negation, verb.present, language]
+
+- id: sq.s.greet-076
+  text: Flas shumë pak shqip.
+  en: I speak very little Albanian.
+  accept: [Unë flas shumë pak shqip.]
+  accept_en: [I speak only a little Albanian., I speak Albanian very little.]
+  tags: [statement, verb.present, language]
+
+- id: sq.s.greet-077
+  text: Ti flet shqip shumë mirë.
+  en: You speak Albanian very well.
+  context: informal
+  accept: [Ti flet shumë mirë shqip., Flet shqip shumë mirë., Flet shumë mirë shqip.]
+  tags: [statement, verb.present, language, informal]
+
+- id: sq.s.greet-080
+  text: Nuk kuptoj.
+  en: I do not understand.
+  accept: [Unë nuk kuptoj., S'kuptoj.]
+  tags: [statement, negation, verb.present]
+
+- id: sq.s.greet-081
+  text: Nuk e di.
+  en: I do not know.
+  accept: [Unë nuk e di., S'e di.]
+  accept_en: [I do not know it.]
+  tags: [statement, negation, verb.present]
+
+- id: sq.s.greet-082
+  text: Flisni anglisht?
+  en: Do you speak English?
+  context: formal
+  accept: [A flisni anglisht?, Ju flisni anglisht?, A flisni ju anglisht?]
+  feedback:
+    - when: [flet]
+      say: "Flet goes with ti. The polite form is flisni."
+  tags: [question, verb.present, formal, language]
+
+- id: sq.s.greet-083
+  text: Më falni, flisni anglisht?
+  en: Excuse me, do you speak English?
+  context: formal
+  accept: ["Më falni, a flisni anglisht?"]
+  accept_en: ["Sorry, do you speak English?"]
+  tags: [question, politeness, verb.present, formal, language]
+
+- id: sq.s.greet-084
+  text: Flisni më ngadalë, ju lutem.
+  en: Please speak more slowly.
+  context: formal
+  accept: ["Ju lutem, flisni më ngadalë."]
+  accept_en: ["Speak more slowly, please.", "Please speak slower.", "Speak slower, please."]
+  tags: [politeness, verb.present, formal, adverb]
+
+- id: sq.s.greet-085
+  text: Kuptoj pak shqip.
+  en: I understand a little Albanian.
+  accept: [Unë kuptoj pak shqip.]
+  accept_en: [I understand some Albanian., I understand Albanian a little., I understand a bit of Albanian.]
+  tags: [statement, verb.present, language]
+
+- id: sq.s.greet-086
+  text: Po, kuptoj.
+  en: Yes, I understand.
+  accept: ["Po, unë kuptoj.", "Po, e kuptoj."]
+  tags: [statement, verb.present]
+
+- id: sq.s.greet-087
+  text: Më falni, nuk kuptoj.
+  en: Excuse me, I do not understand.
+  context: formal
+  accept: ["Më falni, unë nuk kuptoj.", "Më falni, s'kuptoj."]
+  accept_en: ["Sorry, I do not understand.", "I am sorry, I do not understand."]
+  tags: [statement, politeness, negation, verb.present, formal]

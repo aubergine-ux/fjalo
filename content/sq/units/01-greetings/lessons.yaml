@@ -1,0 +1,113 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sq.sk.hello
+    title: Hello
+    icon: hand
+    tip: sq.g.sounds
+    lessons:
+      - id: sq.l.hello-1
+        words: [sq.w.pershendetje, sq.w.miredita, sq.w.miremengjes, sq.w.mirembrema, sq.w.po, sq.w.jo, sq.w.faleminderit]
+        sentences: [sq.s.greet-001, sq.s.greet-002, sq.s.greet-003, sq.s.greet-004, sq.s.greet-005, sq.s.greet-006]
+      - id: sq.l.hello-2
+        words: [sq.w.mirupafshim, sq.w.naten-e-mire, sq.w.ju-lutem, sq.w.me-fal, sq.w.dhe]
+        sentences: [sq.s.greet-007, sq.s.greet-008, sq.s.greet-009, sq.s.greet-010, sq.s.greet-011, sq.s.greet-012, sq.s.greet-013]
+
+  - id: sq.sk.how-are-you
+    title: How are you?
+    icon: chat
+    tip: sq.g.ti-ju
+    lessons:
+      - id: sq.l.how-1
+        words: [sq.w.si, sq.w.je, sq.w.jam, sq.w.mire, sq.w.shume, sq.w.une, sq.w.ti]
+        sentences: [sq.s.greet-020, sq.s.greet-021, sq.s.greet-022, sq.s.greet-023, sq.s.greet-024, sq.s.greet-025, sq.s.greet-026, sq.s.greet-027]
+      - id: sq.l.how-2
+        words: [sq.w.jeni, sq.w.ju, sq.w.keq, sq.w.nuk, sq.w.edhe]
+        sentences: [sq.s.greet-028, sq.s.greet-029, sq.s.greet-030, sq.s.greet-031, sq.s.greet-032, sq.s.greet-033, sq.s.greet-034, sq.s.greet-035]
+        exercises:
+          - type: fill_blank
+            item: sq.s.greet-035
+            blank: jeni
+            options: [je, jam]
+            tag: verb.jam
+            explain: "This is the polite form, so the verb goes with ju: ju jeni."
+
+  - id: sq.sk.introductions
+    title: Introductions
+    icon: person
+    tip: sq.g.jam
+    lessons:
+      - id: sq.l.intro-1
+        words: [sq.w.quhem, sq.w.quhesh, sq.w.quheni, sq.w.emer, sq.w.im, sq.w.eshte]
+        sentences: [sq.s.greet-040, sq.s.greet-041, sq.s.greet-042, sq.s.greet-043, sq.s.greet-045, sq.s.greet-046, sq.s.greet-047, sq.s.greet-048]
+      - id: sq.l.intro-2
+        words: [sq.w.nga, sq.w.shqiperi, sq.w.kosove, sq.w.angli, sq.w.amerike, sq.w.gezohem]
+        sentences: [sq.s.greet-050, sq.s.greet-051, sq.s.greet-052, sq.s.greet-053, sq.s.greet-054, sq.s.greet-055, sq.s.greet-056, sq.s.greet-057]
+        exercises:
+          - type: choose_ending
+            item: sq.s.greet-052
+            blank: Shqipëria
+            options: [Shqipëri, Shqipërinë]
+            tag: definite.nominative
+            explain: "After nga, the country takes its definite form with -a: Shqipëria."
+      - id: sq.l.intro-3
+        words: [sq.w.ai, sq.w.ajo, sq.w.mesues, sq.w.mesuese, sq.w.student, sq.w.studente]
+        sentences: [sq.s.greet-060, sq.s.greet-061, sq.s.greet-062, sq.s.greet-063, sq.s.greet-064, sq.s.greet-065, sq.s.greet-066]
+        exercises:
+          - type: fill_blank
+            item: sq.s.greet-060
+            blank: është
+            options: [jam, je]
+            tag: verb.jam
+            explain: "Ai (he) takes është: unë jam, ti je, ai është."
+          - type: choose_ending
+            item: sq.s.greet-061
+            blank: mësuese
+            options: [mësues, mësuesi]
+            tag: noun.fem
+            explain: "Ajo is feminine, so the noun takes the feminine form: mësuese."
+
+  - id: sq.sk.the-name
+    title: The name
+    icon: tag
+    tip: sq.g.definite
+    lessons:
+      - id: sq.l.name-1
+        sentences: [sq.s.greet-043, sq.s.greet-044, sq.s.greet-040, sq.s.greet-055, sq.s.greet-064, sq.s.greet-067]
+        exercises:
+          - type: choose_ending
+            item: sq.s.greet-043
+            blank: Emri
+            options: [Emër, Emrin]
+            tag: definite.nominative
+            explain: "\"My name\" is the subject and is definite: emër becomes emri."
+          - type: choose_ending
+            item: sq.s.greet-044
+            blank: emrin
+            options: [emri, emër]
+            tag: definite.accusative
+            explain: "The name is the object of ke, so it takes the definite accusative ending -in: emrin."
+          - type: choose_ending
+            item: sq.s.greet-055
+            blank: Kosova
+            options: [Kosovë, Kosovën]
+            tag: definite.nominative
+            explain: "After nga, the country takes its definite form: Kosovë becomes Kosova."
+
+  - id: sq.sk.getting-by
+    title: Getting by
+    icon: language
+    lessons:
+      - id: sq.l.getby-1
+        words: [sq.w.flas, sq.w.flet, sq.w.shqip, sq.w.anglisht, sq.w.pak]
+        sentences: [sq.s.greet-070, sq.s.greet-071, sq.s.greet-072, sq.s.greet-073, sq.s.greet-074, sq.s.greet-075, sq.s.greet-076, sq.s.greet-077]
+        exercises:
+          - type: fill_blank
+            item: sq.s.greet-074
+            blank: flas
+            options: [flet, flisni]
+            tag: verb.present
+            explain: "Unë takes flas: unë flas, ti flet, ju flisni."
+      - id: sq.l.getby-2
+        words: [sq.w.kuptoj, sq.w.di, sq.w.ngadale, sq.w.flisni, sq.w.me-falni]
+        sentences: [sq.s.greet-080, sq.s.greet-081, sq.s.greet-082, sq.s.greet-083, sq.s.greet-084, sq.s.greet-085, sq.s.greet-086, sq.s.greet-087]

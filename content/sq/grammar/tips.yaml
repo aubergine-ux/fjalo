@@ -1,0 +1,71 @@
+# Mark the part of a word you want highlighted with braces: emr{i}.
+- id: sq.g.sounds
+  title: The sounds of Albanian
+  blocks:
+    - p: Albanian is spelled the way it sounds. Every letter always stands for the same sound, so once you know the alphabet you can read anything aloud.
+    - table:
+        head: [Letter, Sounds like, Example]
+        rows:
+          - ["{ë}", "the a in \"sofa\"", "mir{ë} (well)"]
+          - ["{ç}", "ch in \"church\"", "{ç}aj (tea)"]
+          - ["{j}", "y in \"yes\"", "{j}o (no)"]
+          - ["{sh}", "sh in \"ship\"", "{sh}qip (Albanian)"]
+          - ["{dh}", "th in \"this\"", "{dh}e (and)"]
+          - ["{th}", "th in \"thin\"", "{th}em (I say)"]
+          - ["{q}", "a soft \"ch\", made with the middle of the tongue", "{q}uhem (I am called)"]
+          - ["{gj}", "a soft \"j\", made the same way", "mirëmën{gj}es (good morning)"]
+          - ["{rr}", "a rolled r", "{rr}ugë (road)"]
+    - p: At the end of a word, ë is very weak and often not pronounced at all. Mirë sounds close to "meer".
+    - p: Leaving out the dots or the hook when you type is accepted here, but the correct spelling is always shown so you can learn it.
+
+- id: sq.g.ti-ju
+  title: Two ways to say "you"
+  blocks:
+    - p: "Albanian has two words for \"you\". Use {ti} with one person you know well: a friend, a relative, a child. Use {ju} with strangers and older people, and whenever you speak to more than one person."
+    - p: The verb changes with the pronoun.
+    - example: "Si j{e}?"
+      en: How are you? (to a friend)
+    - example: "Si j{eni}?"
+      en: How are you? (polite, or to several people)
+    - p: The pronoun itself is usually left out, because the verb ending already shows who is meant. A small label next to each sentence tells you which form is expected.
+
+- id: sq.g.jam
+  title: "Jam: to be"
+  blocks:
+    - p: The verb "to be" is irregular, as in English. These three forms cover most first conversations.
+    - table:
+        head: [Person, Form, Meaning]
+        rows:
+          - [unë, "{jam}", I am]
+          - [ti, "{je}", you are]
+          - [ai / ajo, "{është}", he / she is]
+          - [ne, "{jemi}", we are]
+          - [ju, "{jeni}", you are (polite or plural)]
+          - [ata / ato, "{janë}", they are]
+    - example: "Unë {jam} Ana."
+      en: I am Ana.
+    - example: "Ai {është} mësues."
+      en: He is a teacher.
+    - p: "Professions come without a word for \"a\": ai është mësues, literally \"he is teacher\"."
+    - p: "In the north of Albania and in Kosovo (Gheg speech) you will often hear {âsht} where the standard language has {është}."
+
+- id: sq.g.definite
+  title: "\"The\" is an ending"
+  blocks:
+    - p: "Albanian has no separate word for \"the\". Instead, the noun gets an ending."
+    - table:
+        head: [A / any, The, Meaning]
+        rows:
+          - [emër, "emr{i}", name]
+          - [mësues, "mësues{i}", teacher]
+          - [student, "student{i}", student]
+          - [Shqipëri, "Shqipëri{a}", Albania]
+          - [Kosovë, "Kosov{a}", Kosovo]
+          - [mësuese, "mësues{ja}", teacher (woman)]
+    - p: "Masculine nouns usually take {-i}. Feminine nouns take {-a} or {-ja}, and a final ë drops out before it."
+    - p: "My name is literally \"the name my\": emr{i} im. Country names are definite after nga: nga Shqipëri{a}."
+    - p: "When the noun is the object of the verb, the ending changes again. Masculine {-i} becomes {-in}."
+    - example: "Emr{i} im është Ben."
+      en: My name is Ben. (subject)
+    - example: "Si e ke emr{in}?"
+      en: What is your name? (object)

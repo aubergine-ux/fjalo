@@ -1,0 +1,35 @@
+id: sq
+version: 1
+name: Albanian
+special_keys: [ë, ç]
+# Proper names used in sentences. They keep their capital letter on word tiles.
+names: [Ana, Ben, Shqipëria, Kosova, Anglia, Amerika]
+
+units:
+  - id: sq.u.greetings
+    dir: 01-greetings
+    title: Greetings
+    description: Say hello, ask how someone is, and introduce yourself.
+
+# Every tag used on a word, sentence or drill must be listed here.
+tags:
+  - greeting
+  - politeness
+  - question
+  - statement
+  - negation
+  - formal
+  - informal
+  - verb.jam
+  - verb.present
+  - pronoun.personal
+  - possessive
+  - noun.masc
+  - noun.fem
+  - definite.nominative
+  - definite.accusative
+  - adverb
+  - conjunction
+  - preposition.nga
+  - country
+  - language

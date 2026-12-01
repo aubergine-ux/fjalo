@@ -1,0 +1,349 @@
+# My family
+- id: sk.w.rodina
+  text: rodina
+  en: [family]
+  pos: noun
+  gender: f
+  forms: { acc: rodinu }
+  tags: [noun.fem, family]
+
+- id: sk.w.matka
+  text: matka
+  en: [mother]
+  pos: noun
+  gender: f
+  forms: { acc: matku }
+  tags: [noun.fem, family]
+
+- id: sk.w.otec
+  text: otec
+  en: [father]
+  pos: noun
+  gender: m
+  forms: { acc: otca }
+  tags: [noun.masc, family]
+
+- id: sk.w.brat
+  text: brat
+  en: [brother]
+  pos: noun
+  gender: m
+  forms: { acc: brata }
+  tags: [noun.masc, family]
+
+- id: sk.w.sestra
+  text: sestra
+  en: [sister]
+  pos: noun
+  gender: f
+  forms: { acc: sestru }
+  tags: [noun.fem, family]
+
+- id: sk.w.moj
+  text: môj
+  en: [my]
+  pos: determiner
+  forms: { f: moja, pl: moji }
+  tags: [possessive]
+  note: Môj with masculine nouns, moja with feminine, moje with neuter.
+
+- id: sk.w.mama
+  text: mama
+  en: [mum, mom]
+  pos: noun
+  gender: f
+  forms: { acc: mamu }
+  tags: [noun.fem, family]
+
+- id: sk.w.syn
+  text: syn
+  en: [son]
+  pos: noun
+  gender: m
+  forms: { acc: syna }
+  tags: [noun.masc, family]
+
+- id: sk.w.dcera
+  text: dcéra
+  en: [daughter]
+  pos: noun
+  gender: f
+  forms: { acc: dcéru }
+  tags: [noun.fem, family]
+
+- id: sk.w.manzel
+  text: manžel
+  en: [husband]
+  pos: noun
+  gender: m
+  forms: { acc: manžela }
+  tags: [noun.masc, family]
+
+- id: sk.w.manzelka
+  text: manželka
+  en: [wife]
+  pos: noun
+  gender: f
+  forms: { acc: manželku }
+  tags: [noun.fem, family]
+
+- id: sk.w.tvoj
+  text: tvoj
+  en: [your]
+  pos: determiner
+  forms: { f: tvoja, n: tvoje }
+  tags: [possessive, informal]
+  note: For one person you address as ty.
+
+- id: sk.w.kto
+  text: kto
+  en: [who]
+  pos: pronoun
+  tags: [question]
+
+# People
+- id: sk.w.muz
+  text: muž
+  en: [man]
+  pos: noun
+  gender: m
+  forms: { acc: muža }
+  tags: [noun.masc]
+
+- id: sk.w.zena
+  text: žena
+  en: [woman]
+  pos: noun
+  gender: f
+  forms: { acc: ženu }
+  tags: [noun.fem]
+
+- id: sk.w.chlapec
+  text: chlapec
+  en: [boy]
+  pos: noun
+  gender: m
+  forms: { acc: chlapca }
+  tags: [noun.masc]
+
+- id: sk.w.dievca
+  text: dievča
+  en: [girl]
+  pos: noun
+  gender: n
+  tags: [noun.neut]
+  note: Grammatically neuter, like most words for young ones.
+
+- id: sk.w.ten
+  text: ten
+  en: [that, the]
+  pos: determiner
+  forms: { f: tá }
+  tags: [adjective.agreement]
+  note: Ten with masculine nouns, tá with feminine, to with neuter.
+
+- id: sk.w.tu
+  text: tu
+  en: [here]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.tam
+  text: tam
+  en: [there, over there]
+  pos: adverb
+  tags: [adverb]
+
+# I have a sister
+- id: sk.w.mame
+  text: máme
+  en: [we have]
+  pos: verb
+  tags: [verb.mat]
+
+- id: sk.w.maju
+  text: majú
+  en: [they have]
+  pos: verb
+  tags: [verb.mat]
+
+- id: sk.w.ale
+  text: ale
+  en: [but]
+  pos: conjunction
+  tags: [conjunction]
+
+- id: sk.w.dieta
+  text: dieťa
+  en: [child, kid]
+  pos: noun
+  gender: n
+  forms: { pl: deti }
+  tags: [noun.neut, family]
+
+# Relatives
+- id: sk.w.babka
+  text: babka
+  en: [grandmother, grandma]
+  pos: noun
+  gender: f
+  forms: { acc: babku }
+  tags: [noun.fem, family]
+
+- id: sk.w.dedko
+  text: dedko
+  en: [grandfather, grandpa]
+  pos: noun
+  gender: m
+  forms: { acc: dedka }
+  tags: [noun.masc, family]
+  note: Ends in -o but is masculine, because it names a man.
+
+- id: sk.w.teta
+  text: teta
+  en: [aunt]
+  pos: noun
+  gender: f
+  forms: { acc: tetu }
+  tags: [noun.fem, family]
+
+- id: sk.w.stryko
+  text: strýko
+  en: [uncle]
+  pos: noun
+  gender: m
+  forms: { acc: strýka }
+  tags: [noun.masc, family]
+
+- id: sk.w.priatel
+  text: priateľ
+  en: [friend, boyfriend]
+  pos: noun
+  gender: m
+  forms: { acc: priateľa }
+  tags: [noun.masc]
+
+- id: sk.w.priatelka
+  text: priateľka
+  en: [friend (woman), girlfriend]
+  pos: noun
+  gender: f
+  forms: { acc: priateľku }
+  tags: [noun.fem]
+
+- id: sk.w.rodicia
+  text: rodičia
+  en: [parents]
+  pos: noun
+  gender: m
+  tags: [noun.masc, family]
+  note: Plural only.
+
+- id: sk.w.nas
+  text: náš
+  en: [our]
+  pos: determiner
+  forms: { f: naša, n: naše }
+  tags: [possessive]
+
+- id: sk.w.jeho
+  text: jeho
+  en: [his]
+  pos: determiner
+  tags: [possessive]
+  note: Never changes.
+
+- id: sk.w.jej
+  text: jej
+  en: [her]
+  pos: determiner
+  tags: [possessive]
+  note: Never changes.
+
+- id: sk.w.vola-sa
+  text: volá sa
+  en: [is called, his name is, her name is]
+  pos: phrase
+  forms: { inverted: sa volá }
+  tags: [verb.present, reflexive]
+
+- id: sk.w.pes
+  text: pes
+  en: [dog]
+  pos: noun
+  gender: m
+  forms: { acc: psa }
+  tags: [noun.masc]
+
+- id: sk.w.macka
+  text: mačka
+  en: [cat]
+  pos: noun
+  gender: f
+  forms: { acc: mačku }
+  tags: [noun.fem]
+
+# What are they like?
+- id: sk.w.velky
+  text: veľký
+  en: [big, large]
+  pos: adjective
+  forms: { f: veľká, n: veľké }
+  tags: [adjective.agreement]
+
+- id: sk.w.maly
+  text: malý
+  en: [small, little]
+  pos: adjective
+  forms: { f: malá, n: malé }
+  tags: [adjective.agreement]
+
+- id: sk.w.mlady
+  text: mladý
+  en: [young]
+  pos: adjective
+  forms: { f: mladá, n: mladé }
+  tags: [adjective.agreement]
+
+- id: sk.w.stary
+  text: starý
+  en: [old]
+  pos: adjective
+  forms: { f: stará, n: staré }
+  tags: [adjective.agreement]
+
+- id: sk.w.krasny
+  text: krásny
+  en: [beautiful]
+  pos: adjective
+  forms: { f: krásna, n: krásne }
+  tags: [adjective.agreement, rhythmic]
+  note: The ending is short because the syllable before it is already long.
+
+- id: sk.w.pekny
+  text: pekný
+  en: [nice, pretty]
+  pos: adjective
+  forms: { f: pekná, n: pekné }
+  tags: [adjective.agreement]
+
+- id: sk.w.mily
+  text: milý
+  en: [kind, nice]
+  pos: adjective
+  forms: { f: milá, n: milé }
+  tags: [adjective.agreement]
+
+- id: sk.w.stastny
+  text: šťastný
+  en: [happy]
+  pos: adjective
+  forms: { f: šťastná, n: šťastné }
+  tags: [adjective.agreement]
+
+- id: sk.w.smutny
+  text: smutný
+  en: [sad]
+  pos: adjective
+  forms: { f: smutná, n: smutné }
+  tags: [adjective.agreement]

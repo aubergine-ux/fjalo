@@ -1,0 +1,609 @@
+# My family
+- id: sk.s.fam-001
+  text: To je moja rodina.
+  en: This is my family.
+  accept_en: [That is my family., It is my family.]
+  feedback:
+    - when: [môj, moje]
+      say: "Rodina is feminine, so \"my\" is moja, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-002
+  text: To je moja matka.
+  en: This is my mother.
+  accept: [To je moja mama.]
+  accept_en: [That is my mother., She is my mother., This is my mum., This is my mom.]
+  feedback:
+    - when: [môj, moje]
+      say: "Matka is feminine, so \"my\" is moja, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-003
+  text: To je môj otec.
+  en: This is my father.
+  accept_en: [That is my father., He is my father., This is my dad.]
+  feedback:
+    - when: [moja, moje]
+      say: "Otec is masculine, so \"my\" is môj, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-004
+  text: To je môj brat.
+  en: This is my brother.
+  accept_en: [That is my brother., He is my brother.]
+  feedback:
+    - when: [moja, moje]
+      say: "Brat is masculine, so \"my\" is môj, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-005
+  text: To je moja sestra.
+  en: This is my sister.
+  accept_en: [That is my sister., She is my sister.]
+  feedback:
+    - when: [môj, moje]
+      say: "Sestra is feminine, so \"my\" is moja, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-006
+  text: Môj brat je študent.
+  en: My brother is a student.
+  tags: [statement, possessive, family, verb.byt]
+
+- id: sk.s.fam-007
+  text: Moja sestra je učiteľka.
+  en: My sister is a teacher.
+  feedback:
+    - when: [učiteľ]
+      say: "For a woman, use the feminine form učiteľka."
+  tags: [statement, possessive, family, verb.byt]
+
+- id: sk.s.fam-008
+  text: Môj otec je učiteľ.
+  en: My father is a teacher.
+  accept_en: [My dad is a teacher.]
+  tags: [statement, possessive, family, verb.byt]
+
+- id: sk.s.fam-010
+  text: Kto je to?
+  en: Who is that?
+  accept: [Kto to je?]
+  accept_en: [Who is this?, Who is it?]
+  tags: [question]
+
+- id: sk.s.fam-011
+  text: To je môj syn.
+  en: This is my son.
+  accept_en: [That is my son., He is my son.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-012
+  text: To je moja dcéra.
+  en: This is my daughter.
+  accept_en: [That is my daughter., She is my daughter.]
+  feedback:
+    - when: [môj, moje]
+      say: "Dcéra is feminine, so \"my\" is moja, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-013
+  text: To je môj manžel.
+  en: This is my husband.
+  accept: [To je môj muž.]
+  accept_en: [That is my husband., He is my husband.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-014
+  text: To je moja manželka.
+  en: This is my wife.
+  accept: [To je moja žena.]
+  accept_en: [That is my wife., She is my wife.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-015
+  text: Je to tvoj brat?
+  en: Is that your brother?
+  context: informal
+  accept: [To je tvoj brat?]
+  accept_en: [Is this your brother?, Is he your brother?]
+  tags: [question, possessive, family, informal]
+
+- id: sk.s.fam-016
+  text: Je to tvoja mama?
+  en: Is that your mum?
+  context: informal
+  accept: [To je tvoja mama?, Je to tvoja matka?]
+  accept_en: [Is that your mom?, Is that your mother?, Is this your mum?, Is this your mom?, Is she your mum?, Is she your mom?]
+  feedback:
+    - when: [tvoj, tvoje]
+      say: "Mama is feminine, so \"your\" is tvoja, not {given}."
+  tags: [question, possessive, family, informal]
+
+- id: sk.s.fam-017
+  text: Áno, to je moja mama.
+  en: Yes, that is my mum.
+  accept: ["Áno, je to moja mama.", "Áno, to je moja matka."]
+  accept_en: ["Yes, that is my mom.", "Yes, this is my mum.", "Yes, this is my mom.", "Yes, that is my mother.", "Yes, she is my mum.", "Yes, she is my mom."]
+  tags: [statement, possessive, family]
+
+# People
+- id: sk.s.fam-020
+  text: Kto je ten muž?
+  en: Who is that man?
+  accept: [Kto je to ten muž?]
+  accept_en: [Who is the man?, Who is this man?]
+  tags: [question, adjective.agreement]
+
+- id: sk.s.fam-021
+  text: Ten muž je môj otec.
+  en: That man is my father.
+  accept_en: [The man is my father., This man is my father., That man is my dad.]
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-022
+  text: Kto je tá žena?
+  en: Who is that woman?
+  accept_en: [Who is the woman?, Who is this woman?]
+  feedback:
+    - when: [ten]
+      say: "Žena is feminine, so \"that\" is tá, not ten."
+  tags: [question, adjective.agreement]
+
+- id: sk.s.fam-023
+  text: Tá žena je moja mama.
+  en: That woman is my mum.
+  accept: [Tá žena je moja matka.]
+  accept_en: [That woman is my mom., That woman is my mother., The woman is my mum., This woman is my mum.]
+  feedback:
+    - when: [ten]
+      say: "Žena is feminine, so \"that\" is tá, not ten."
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-024
+  text: Ten chlapec je môj syn.
+  en: That boy is my son.
+  accept_en: [The boy is my son., This boy is my son.]
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-025
+  text: To dievča je moja dcéra.
+  en: That girl is my daughter.
+  accept_en: [The girl is my daughter., This girl is my daughter.]
+  feedback:
+    - when: [tá, ten]
+      say: "Dievča is a neuter noun, so it takes to: to dievča."
+  tags: [statement, adjective.agreement, family, noun.neut]
+
+- id: sk.s.fam-026
+  text: Tam je môj brat.
+  en: My brother is over there.
+  accept: [Môj brat je tam.]
+  accept_en: [There is my brother., My brother is there.]
+  tags: [statement, family, adverb]
+
+- id: sk.s.fam-027
+  text: Tu je moja sestra.
+  en: Here is my sister.
+  accept: [Moja sestra je tu.]
+  accept_en: [My sister is here.]
+  tags: [statement, family, adverb]
+
+# I have a sister
+- id: sk.s.fam-030
+  text: Mám brata.
+  en: I have a brother.
+  accept: [Ja mám brata.]
+  feedback:
+    - when: [brat]
+      say: "The brother is the object of mám, so it is in the accusative: brata, not {given}."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-031
+  text: Mám sestru.
+  en: I have a sister.
+  accept: [Ja mám sestru.]
+  feedback:
+    - when: [sestra]
+      say: "The sister is the object of mám, so it is in the accusative: sestru, not {given}."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-032
+  text: Mám brata a sestru.
+  en: I have a brother and a sister.
+  accept: [Ja mám brata a sestru., Mám sestru a brata.]
+  accept_en: [I have a brother and sister., I have a sister and a brother.]
+  feedback:
+    - when: [brat, sestra]
+      say: "Both are objects of mám, so both are in the accusative: brata a sestru."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-033
+  text: Nemám brata.
+  en: I do not have a brother.
+  accept: [Ja nemám brata.]
+  accept_en: [I have no brother., I have not got a brother.]
+  feedback:
+    - when: [nie]
+      say: "Verbs are negated with the prefix ne-, written as one word: nemám."
+    - when: [brat]
+      say: "The brother is still the object, so it is in the accusative: brata."
+  tags: [statement, negation, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-034
+  text: Máš sestru?
+  en: Do you have a sister?
+  context: informal
+  accept: [Ty máš sestru?, Máš ty sestru?]
+  accept_en: [Have you got a sister?, You have a sister?]
+  feedback:
+    - when: [máte]
+      say: "Máte goes with vy, the polite form. To a friend, say máš."
+    - when: [sestra]
+      say: "The sister is the object, so it is in the accusative: sestru."
+  tags: [question, verb.mat, case.accusative, family, informal]
+
+- id: sk.s.fam-035
+  text: Máte syna?
+  en: Do you have a son?
+  context: formal
+  accept: [Vy máte syna?, Máte vy syna?]
+  accept_en: [Have you got a son?, You have a son?]
+  feedback:
+    - when: [máš]
+      say: "Máš goes with ty. The polite form is máte."
+    - when: [syn]
+      say: "The son is the object, so it is in the accusative: syna."
+  tags: [question, verb.mat, case.accusative, family, formal]
+
+- id: sk.s.fam-036
+  text: Máme dcéru.
+  en: We have a daughter.
+  accept: [My máme dcéru.]
+  feedback:
+    - when: [dcéra]
+      say: "The daughter is the object, so it is in the accusative: dcéru."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-037
+  text: Majú syna a dcéru.
+  en: They have a son and a daughter.
+  accept: [Oni majú syna a dcéru., Majú dcéru a syna.]
+  accept_en: [They have a son and daughter., They have a daughter and a son.]
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-038
+  text: Nemám sestru, ale mám brata.
+  en: I do not have a sister, but I have a brother.
+  accept: ["Nemám sestru, ale brata mám.", "Ja nemám sestru, ale mám brata."]
+  accept_en: ["I have no sister, but I have a brother.", "I do not have a sister, but I do have a brother."]
+  tags: [statement, negation, verb.mat, case.accusative, family, conjunction]
+
+- id: sk.s.fam-040
+  text: Peter má sestru.
+  en: Peter has a sister.
+  feedback:
+    - when: [sestra]
+      say: "The sister is the object, so it is in the accusative: sestru."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-041
+  text: Jana má brata.
+  en: Jana has a brother.
+  feedback:
+    - when: [brat]
+      say: "The brother is the object, so it is in the accusative: brata."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-042
+  text: Máme syna.
+  en: We have a son.
+  accept: [My máme syna.]
+  feedback:
+    - when: [syn]
+      say: "The son is the object, so it is in the accusative: syna."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-043
+  text: Majú dieťa.
+  en: They have a child.
+  accept: [Oni majú dieťa.]
+  accept_en: [They have a kid.]
+  tags: [statement, verb.mat, case.accusative, family, noun.neut]
+
+- id: sk.s.fam-044
+  text: Mám manžela.
+  en: I have a husband.
+  accept: [Ja mám manžela., Mám muža.]
+  feedback:
+    - when: [manžel]
+      say: "The husband is the object, so it is in the accusative: manžela."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-045
+  text: Má manželku.
+  en: He has a wife.
+  accept: [On má manželku., Má ženu.]
+  feedback:
+    - when: [manželka]
+      say: "The wife is the object, so it is in the accusative: manželku."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-046
+  text: Mám jednu sestru.
+  en: I have one sister.
+  accept: [Ja mám jednu sestru.]
+  feedback:
+    - when: [jedna]
+      say: "Jedna changes like the noun it counts. In the accusative it is jednu: jednu sestru."
+    - when: [jeden]
+      say: "Sestra is feminine, and here it is the object: jednu sestru."
+  tags: [statement, verb.mat, case.accusative, family, numeral]
+
+# Relatives
+- id: sk.s.fam-050
+  text: To je moja babka.
+  en: This is my grandmother.
+  accept: [To je moja stará mama.]
+  accept_en: [This is my grandma., That is my grandmother., That is my grandma., She is my grandmother.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-051
+  text: Môj dedko má osemdesiat rokov.
+  en: My grandfather is eighty years old.
+  accept_en: [My grandpa is eighty years old., My grandfather is eighty., My grandpa is eighty., My grandfather is 80 years old., My grandpa is 80.]
+  feedback:
+    - when: [moja, moje]
+      say: "Dedko names a man, so it is masculine even though it ends in -o: môj dedko."
+    - when: [je]
+      say: "For age Slovak uses mať, not byť: má osemdesiat rokov."
+  tags: [statement, possessive, family, age, verb.mat]
+
+- id: sk.s.fam-052
+  text: Moja teta je zo Slovenska.
+  en: My aunt is from Slovakia.
+  tags: [statement, possessive, family, preposition.z, case.genitive]
+
+- id: sk.s.fam-053
+  text: Môj strýko je z Ameriky.
+  en: My uncle is from America.
+  feedback:
+    - when: [moja, moje]
+      say: "Strýko names a man, so it is masculine even though it ends in -o: môj strýko."
+  tags: [statement, possessive, family, preposition.z, case.genitive]
+
+- id: sk.s.fam-054
+  text: To je môj priateľ Peter.
+  en: This is my friend Peter.
+  accept_en: [This is my boyfriend Peter., That is my friend Peter.]
+  tags: [statement, possessive]
+
+- id: sk.s.fam-055
+  text: Jana je moja priateľka.
+  en: Jana is my friend.
+  accept_en: [Jana is my girlfriend.]
+  feedback:
+    - when: [priateľ]
+      say: "For a woman, use the feminine form priateľka."
+  tags: [statement, possessive, noun.fem]
+
+- id: sk.s.fam-056
+  text: Moji rodičia sú zo Slovenska.
+  en: My parents are from Slovakia.
+  feedback:
+    - when: [môj, moja, moje]
+      say: "Rodičia is plural, so \"my\" is moji, not {given}."
+    - when: [je]
+      say: "Parents are more than one, so the verb is plural: sú."
+  tags: [statement, possessive, family, verb.byt, preposition.z]
+
+- id: sk.s.fam-057
+  text: Mám tetu a strýka.
+  en: I have an aunt and an uncle.
+  accept: [Ja mám tetu a strýka., Mám strýka a tetu.]
+  accept_en: [I have an aunt and uncle., I have an uncle and an aunt.]
+  feedback:
+    - when: [teta, strýko]
+      say: "Both are objects of mám, so both are in the accusative: tetu a strýka."
+  tags: [statement, verb.mat, case.accusative, family]
+
+- id: sk.s.fam-060
+  text: Môj brat sa volá Peter.
+  en: My brother's name is Peter.
+  accept_en: [My brother is called Peter.]
+  feedback:
+    - say: "Sa takes the second place in the sentence, right after \"môj brat\": môj brat sa volá Peter."
+  tags: [statement, possessive, family, reflexive, verb.present]
+
+- id: sk.s.fam-061
+  text: Moja sestra sa volá Jana.
+  en: My sister's name is Jana.
+  accept_en: [My sister is called Jana.]
+  feedback:
+    - say: "Sa takes the second place in the sentence, right after \"moja sestra\": moja sestra sa volá Jana."
+  tags: [statement, possessive, family, reflexive, verb.present]
+
+- id: sk.s.fam-062
+  text: Ako sa volá tvoj otec?
+  en: What is your father's name?
+  context: informal
+  accept: [Ako sa tvoj otec volá?]
+  accept_en: [What is your father called?, What is your dad's name?, What is the name of your father?]
+  tags: [question, possessive, family, reflexive, informal]
+
+- id: sk.s.fam-063
+  text: To je naša rodina.
+  en: This is our family.
+  accept_en: [That is our family., It is our family.]
+  feedback:
+    - when: [náš, naše]
+      say: "Rodina is feminine, so \"our\" is naša, not {given}."
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-064
+  text: To je jeho sestra.
+  en: That is his sister.
+  accept_en: [This is his sister., She is his sister.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-065
+  text: To je jej brat.
+  en: That is her brother.
+  accept_en: [This is her brother., He is her brother.]
+  tags: [statement, possessive, family]
+
+- id: sk.s.fam-066
+  text: Máme psa a mačku.
+  en: We have a dog and a cat.
+  accept: [My máme psa a mačku., Máme mačku a psa.]
+  accept_en: [We have a cat and a dog., We have a dog and cat.]
+  feedback:
+    - when: [pes]
+      say: "The dog is the object, and animals count as living beings: psa, not {given}."
+    - when: [mačka]
+      say: "The cat is the object, so it is in the accusative: mačku."
+  tags: [statement, verb.mat, case.accusative]
+
+- id: sk.s.fam-067
+  text: Jeho pes sa volá Dunčo.
+  en: His dog's name is Dunčo.
+  accept_en: [His dog is called Dunčo.]
+  tags: [statement, possessive, reflexive, verb.present]
+
+# What are they like?
+- id: sk.s.fam-070
+  text: Môj brat je mladý.
+  en: My brother is young.
+  feedback:
+    - when: [mladá, mladé]
+      say: "Brat is masculine, so the adjective ends in -ý: mladý."
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-071
+  text: Môj dedko je starý.
+  en: My grandfather is old.
+  accept_en: [My grandpa is old.]
+  feedback:
+    - when: [stará, staré]
+      say: "Dedko is masculine, so the adjective ends in -ý: starý."
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-072
+  text: Moja sestra je krásna.
+  en: My sister is beautiful.
+  feedback:
+    - when: [krásny, krásne]
+      say: "Sestra is feminine, so the adjective ends in -a: krásna, not {given}."
+    - say: "Krásna has a short ending because the syllable before it is already long. This is the rhythmic rule."
+  tags: [statement, adjective.agreement, family, rhythmic]
+
+- id: sk.s.fam-073
+  text: Naša rodina je veľká.
+  en: Our family is big.
+  accept_en: [Our family is large.]
+  feedback:
+    - when: [veľký, veľké]
+      say: "Rodina is feminine, so the adjective ends in -á: veľká."
+  tags: [statement, adjective.agreement, family, possessive]
+
+- id: sk.s.fam-074
+  text: Jej dcéra je malá.
+  en: Her daughter is small.
+  accept_en: [Her daughter is little.]
+  feedback:
+    - when: [malý, malé]
+      say: "Dcéra is feminine, so the adjective ends in -á: malá."
+  tags: [statement, adjective.agreement, family, possessive]
+
+- id: sk.s.fam-075
+  text: Jeho manželka je milá.
+  en: His wife is kind.
+  accept: [Jeho žena je milá.]
+  accept_en: [His wife is nice.]
+  feedback:
+    - when: [milý, milé]
+      say: "Manželka is feminine, so the adjective ends in -á: milá."
+  tags: [statement, adjective.agreement, family, possessive]
+
+- id: sk.s.fam-076
+  text: Tvoj pes je pekný.
+  en: Your dog is nice.
+  context: informal
+  accept_en: [Your dog is pretty., Your dog is cute., Your dog is handsome., Your dog is good-looking.]
+  tags: [statement, adjective.agreement, possessive, informal]
+
+- id: sk.s.fam-077
+  text: To je krásne meno.
+  en: That is a beautiful name.
+  accept: [Je to krásne meno.]
+  accept_en: [This is a beautiful name., It is a beautiful name.]
+  feedback:
+    - when: [krásny, krásna]
+      say: "Meno is neuter, so the adjective ends in -e: krásne, not {given}."
+    - say: "Krásne has a short ending because the syllable before it is already long. This is the rhythmic rule."
+  tags: [statement, adjective.agreement, noun.neut, rhythmic]
+
+- id: sk.s.fam-078
+  text: Môj otec nie je starý.
+  en: My father is not old.
+  accept_en: [My dad is not old.]
+  tags: [statement, negation, adjective.agreement, family]
+
+- id: sk.s.fam-080
+  text: Môj syn je veľký.
+  en: My son is big.
+  accept_en: [My son is large., My son is tall.]
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-081
+  text: Moja dcéra je mladá.
+  en: My daughter is young.
+  feedback:
+    - when: [mladý, mladé]
+      say: "Dcéra is feminine, so the adjective ends in -á: mladá."
+  tags: [statement, adjective.agreement, family]
+
+- id: sk.s.fam-082
+  text: To je milé dieťa.
+  en: That is a nice child.
+  accept: [Je to milé dieťa.]
+  accept_en: [That is a kind child., This is a nice child., It is a nice child., That is a nice kid., That is a sweet child.]
+  feedback:
+    - when: [milý, milá]
+      say: "Dieťa is neuter, so the adjective ends in -é: milé."
+  tags: [statement, adjective.agreement, noun.neut]
+
+- id: sk.s.fam-083
+  text: Jana je milá a pekná.
+  en: Jana is kind and pretty.
+  accept: [Jana je pekná a milá.]
+  accept_en: [Jana is nice and pretty., Jana is pretty and kind., Jana is kind and nice-looking.]
+  tags: [statement, adjective.agreement]
+
+- id: sk.s.fam-084
+  text: Peter je mladý a milý.
+  en: Peter is young and kind.
+  accept: [Peter je milý a mladý.]
+  accept_en: [Peter is young and nice., Peter is kind and young.]
+  tags: [statement, adjective.agreement]
+
+- id: sk.s.fam-085
+  text: Naša rodina je šťastná.
+  en: Our family is happy.
+  feedback:
+    - when: [šťastný, šťastné]
+      say: "Rodina is feminine, so the adjective ends in -á: šťastná."
+  tags: [statement, adjective.agreement, family, possessive]
+
+- id: sk.s.fam-086
+  text: Moja mama nie je smutná.
+  en: My mum is not sad.
+  accept: [Moja matka nie je smutná.]
+  accept_en: [My mom is not sad., My mother is not sad.]
+  tags: [statement, negation, adjective.agreement, family]
+
+- id: sk.s.fam-087
+  text: Som šťastný.
+  en: I am happy.
+  context: male
+  accept: [Som šťastná., Ja som šťastný., Ja som šťastná.]
+  tags: [statement, adjective.agreement, verb.byt]

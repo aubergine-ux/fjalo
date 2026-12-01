@@ -1,0 +1,134 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.my-family
+    title: My family
+    icon: family
+    tip: sk.g.moj
+    lessons:
+      - id: sk.l.family-1
+        words: [sk.w.rodina, sk.w.matka, sk.w.otec, sk.w.brat, sk.w.sestra, sk.w.moj]
+        sentences: [sk.s.fam-001, sk.s.fam-002, sk.s.fam-003, sk.s.fam-004, sk.s.fam-005, sk.s.fam-006, sk.s.fam-007, sk.s.fam-008]
+        exercises:
+          - type: fill_blank
+            item: sk.s.fam-003
+            blank: môj
+            options: [moja, moje]
+            tag: possessive
+            explain: "Otec is masculine, so \"my\" is môj. Moja goes with feminine nouns and moje with neuter ones."
+      - id: sk.l.family-2
+        words: [sk.w.mama, sk.w.syn, sk.w.dcera, sk.w.manzel, sk.w.manzelka, sk.w.tvoj, sk.w.kto]
+        sentences: [sk.s.fam-010, sk.s.fam-011, sk.s.fam-012, sk.s.fam-013, sk.s.fam-014, sk.s.fam-015, sk.s.fam-016, sk.s.fam-017]
+        exercises:
+          - type: fill_blank
+            item: sk.s.fam-012
+            blank: moja
+            options: [môj, moje]
+            tag: possessive
+            explain: "Dcéra is feminine, so \"my\" is moja."
+
+  - id: sk.sk.people
+    title: People
+    icon: person
+    lessons:
+      - id: sk.l.people-1
+        words: [sk.w.muz, sk.w.zena, sk.w.chlapec, sk.w.dievca, sk.w.ten, sk.w.tu, sk.w.tam]
+        sentences: [sk.s.fam-020, sk.s.fam-021, sk.s.fam-022, sk.s.fam-023, sk.s.fam-024, sk.s.fam-025, sk.s.fam-026, sk.s.fam-027]
+        exercises:
+          - type: fill_blank
+            item: sk.s.fam-025
+            blank: To
+            options: [Ten, Tá]
+            tag: adjective.agreement
+            explain: "Dievča is a neuter noun, so \"that\" is to. Ten is masculine and tá is feminine."
+
+  - id: sk.sk.have
+    title: I have a sister
+    icon: heart
+    tip: sk.g.accusative-people
+    lessons:
+      - id: sk.l.have-1
+        words: [sk.w.mame, sk.w.maju, sk.w.ale, sk.w.dieta]
+        sentences: [sk.s.fam-030, sk.s.fam-031, sk.s.fam-032, sk.s.fam-033, sk.s.fam-034, sk.s.fam-035, sk.s.fam-036, sk.s.fam-037, sk.s.fam-038]
+      - id: sk.l.have-2
+        sentences: [sk.s.fam-040, sk.s.fam-041, sk.s.fam-042, sk.s.fam-043, sk.s.fam-044, sk.s.fam-045, sk.s.fam-046]
+        exercises:
+          - type: choose_ending
+            item: sk.s.fam-031
+            blank: sestru
+            options: [sestra, sestry]
+            tag: case.accusative
+            explain: "The object of a verb is in the accusative. Feminine -a becomes -u: sestra, sestru."
+          - type: choose_ending
+            item: sk.s.fam-030
+            blank: brata
+            options: [brat, bratom]
+            tag: case.accusative
+            explain: "Masculine nouns for people and animals add -a in the accusative: brat, brata."
+          - type: choose_ending
+            item: sk.s.fam-043
+            blank: dieťa
+            options: [dieťaťa, dieťaťu]
+            tag: case.accusative
+            explain: "Neuter nouns look the same in the nominative and the accusative: dieťa."
+          - type: fill_blank
+            item: sk.s.fam-040
+            blank: má
+            options: [mám, máš]
+            tag: verb.mat
+            explain: "Peter is \"he\", so the verb is má: ja mám, ty máš, on má."
+
+  - id: sk.sk.relatives
+    title: Relatives
+    icon: home
+    lessons:
+      - id: sk.l.relatives-1
+        words: [sk.w.babka, sk.w.dedko, sk.w.teta, sk.w.stryko, sk.w.priatel, sk.w.priatelka, sk.w.rodicia]
+        sentences: [sk.s.fam-050, sk.s.fam-051, sk.s.fam-052, sk.s.fam-053, sk.s.fam-054, sk.s.fam-055, sk.s.fam-056, sk.s.fam-057]
+      - id: sk.l.relatives-2
+        words: [sk.w.nas, sk.w.jeho, sk.w.jej, sk.w.vola-sa, sk.w.pes, sk.w.macka]
+        sentences: [sk.s.fam-060, sk.s.fam-061, sk.s.fam-062, sk.s.fam-063, sk.s.fam-064, sk.s.fam-065, sk.s.fam-066, sk.s.fam-067]
+        exercises:
+          - type: fill_blank
+            item: sk.s.fam-063
+            blank: naša
+            options: [náš, naše]
+            tag: possessive
+            explain: "Rodina is feminine, so \"our\" is naša."
+
+  - id: sk.sk.describe
+    title: What are they like?
+    icon: star
+    tip: sk.g.rhythm
+    lessons:
+      - id: sk.l.describe-1
+        words: [sk.w.velky, sk.w.maly, sk.w.mlady, sk.w.stary, sk.w.krasny, sk.w.pekny, sk.w.mily]
+        sentences: [sk.s.fam-070, sk.s.fam-071, sk.s.fam-072, sk.s.fam-073, sk.s.fam-074, sk.s.fam-075, sk.s.fam-076, sk.s.fam-077, sk.s.fam-078]
+      - id: sk.l.describe-2
+        words: [sk.w.stastny, sk.w.smutny]
+        sentences: [sk.s.fam-080, sk.s.fam-081, sk.s.fam-082, sk.s.fam-083, sk.s.fam-084, sk.s.fam-085, sk.s.fam-086, sk.s.fam-087]
+        exercises:
+          - type: choose_ending
+            item: sk.s.fam-072
+            blank: krásna
+            options: [krásny, krásne]
+            tag: rhythmic
+            explain: "Sestra is feminine. The ending is a short -a, not -á, because krás- is already long: two long syllables do not follow each other."
+          - type: choose_ending
+            item: sk.s.fam-077
+            blank: krásne
+            options: [krásny, krásna]
+            tag: rhythmic
+            explain: "Meno is neuter. The ending is a short -e, not -é, because krás- is already long."
+          - type: choose_ending
+            item: sk.s.fam-071
+            blank: starý
+            options: [stará, staré]
+            tag: adjective.agreement
+            explain: "Dedko is masculine, so the adjective ends in -ý: starý dedko."
+          - type: choose_ending
+            item: sk.s.fam-082
+            blank: milé
+            options: [milý, milá]
+            tag: adjective.agreement
+            explain: "Dieťa is neuter, so the adjective ends in -é: milé dieťa."

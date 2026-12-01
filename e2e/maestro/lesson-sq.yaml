@@ -1,0 +1,142 @@
+# Plays the first Albanian lesson from a fresh install: grammar tip, every exercise
+# type in the lesson, one deliberate mistake that has to come back at the end,
+# and the completion screen. Typing leaves out diacritics on purpose.
+appId: io.github.aubergineux.fjalo
+---
+- runFlow: onboard-sq.yaml
+- tapOn:
+    id: node-sq.sk.hello
+- tapOn:
+    id: skill-start
+- assertVisible:
+    id: tip-card
+- tapOn:
+    id: tip-start
+
+# Match pairs
+- tapOn:
+    id: match-l-sq.w.pershendetje
+- tapOn:
+    id: match-r-sq.w.pershendetje
+- tapOn:
+    id: match-l-sq.w.miredita
+- tapOn:
+    id: match-r-sq.w.miredita
+- tapOn:
+    id: match-l-sq.w.miremengjes
+- tapOn:
+    id: match-r-sq.w.miremengjes
+- tapOn:
+    id: match-l-sq.w.mirembrema
+- tapOn:
+    id: match-r-sq.w.mirembrema
+- tapOn:
+    id: match-l-sq.w.po
+- tapOn:
+    id: match-r-sq.w.po
+
+# Multiple choice, answered wrongly once
+- assertVisible:
+    id: "ex:choice:sq.w.pershendetje"
+- tapOn: "good day"
+- tapOn:
+    id: check-button
+- assertVisible:
+    id: feedback-wrong
+- assertVisible: "hello"
+- tapOn:
+    id: continue-button
+
+# Listen and choose
+- assertVisible:
+    id: "ex:listen_choose:sq.w.miredita"
+- tapOn:
+    id: audio-slow
+- tapOn: "good day"
+- runFlow: check.yaml
+
+# Multiple choice into Albanian
+- tapOn: "mirëmëngjes"
+- runFlow: check.yaml
+- tapOn: "good evening"
+- runFlow: check.yaml
+
+# Translate by typing, without diacritics
+- assertVisible:
+    id: "ex:translate:sq.s.greet-001"
+- tapOn:
+    id: answer-input
+- inputText: "miredita"
+- hideKeyboard
+- tapOn:
+    id: check-button
+- assertVisible:
+    id: feedback-spelling
+- tapOn:
+    id: continue-button
+
+# Listen and type, using the special-letter keys
+- assertVisible:
+    id: "ex:listen_type:sq.s.greet-002"
+- tapOn:
+    id: answer-input
+- inputText: "mir"
+- tapOn:
+    id: "key-ë"
+- inputText: "m"
+- tapOn:
+    id: "key-ë"
+- inputText: "ngjes"
+- runFlow: check.yaml
+
+- tapOn:
+    id: answer-input
+- inputText: "mirembrema"
+- runFlow: check.yaml
+
+- tapOn:
+    id: answer-input
+- inputText: "pershendetje"
+- runFlow: check.yaml
+
+# Word tiles
+- assertVisible:
+    id: "ex:translate:sq.s.greet-005"
+- tapOn:
+    id: tile-po
+- tapOn:
+    id: tile-faleminderit
+- runFlow: check.yaml
+
+# Speaking appears only when the device recognizes Albanian offline
+- runFlow:
+    when:
+      visible:
+        id: speak-skip
+    commands:
+      - tapOn:
+          id: speak-skip
+
+- tapOn:
+    id: answer-input
+- inputText: "jo faleminderit"
+- runFlow: check.yaml
+
+# The missed exercise returns at the end
+- assertVisible:
+    id: "ex:choice:sq.w.pershendetje"
+- tapOn: "hello"
+- runFlow: check.yaml
+
+- assertVisible:
+    id: complete-screen
+- tapOn:
+    id: complete-continue
+- assertVisible:
+    id: learn-screen
+- assertVisible: "1 of 2 lessons done"
+
+# The words now show up for review
+- tapOn:
+    id: tab-words
+- assertVisible: "përshëndetje"

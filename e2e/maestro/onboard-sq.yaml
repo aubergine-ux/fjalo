@@ -1,0 +1,22 @@
+appId: io.github.aubergineux.fjalo
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: onboarding-start
+    timeout: 120000
+- tapOn:
+    id: onboarding-start
+- tapOn:
+    id: course-sq
+- tapOn:
+    id: onboarding-next
+- tapOn:
+    id: goal-casual
+- tapOn:
+    id: onboarding-done
+- tapOn:
+    id: dialect-save
+- assertVisible:
+    id: learn-screen

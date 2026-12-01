@@ -200,18 +200,54 @@
     "freezeHelp": "A freeze saves your streak if you miss a day. You earn one every 7 days, up to 2."
   },
   "achievements": {
-    "first_lesson": { "title": "First steps", "body": "Finish your first lesson." },
-    "ten_lessons": { "title": "Finding your feet", "body": "Finish 10 lessons." },
-    "fifty_lessons": { "title": "Sure-footed", "body": "Finish 50 lessons." },
-    "streak_3": { "title": "Three in a row", "body": "Keep a 3-day streak." },
-    "streak_7": { "title": "A full week", "body": "Keep a 7-day streak." },
-    "streak_30": { "title": "Mountain habit", "body": "Keep a 30-day streak." },
-    "words_50": { "title": "Fifty words", "body": "Learn 50 words." },
-    "words_200": { "title": "Word collector", "body": "Learn 200 words." },
-    "perfect_5": { "title": "Clean run", "body": "Finish 5 lessons without a mistake." },
-    "first_unit": { "title": "First summit", "body": "Pass your first unit checkpoint." },
-    "xp_1000": { "title": "Four digits", "body": "Earn 1000 XP." },
-    "both_courses": { "title": "Two valleys", "body": "Start both courses." }
+    "first_lesson": {
+      "title": "First steps",
+      "body": "Finish your first lesson."
+    },
+    "ten_lessons": {
+      "title": "Finding your feet",
+      "body": "Finish 10 lessons."
+    },
+    "fifty_lessons": {
+      "title": "Sure-footed",
+      "body": "Finish 50 lessons."
+    },
+    "streak_3": {
+      "title": "Three in a row",
+      "body": "Keep a 3-day streak."
+    },
+    "streak_7": {
+      "title": "A full week",
+      "body": "Keep a 7-day streak."
+    },
+    "streak_30": {
+      "title": "Mountain habit",
+      "body": "Keep a 30-day streak."
+    },
+    "words_50": {
+      "title": "Fifty words",
+      "body": "Learn 50 words."
+    },
+    "words_200": {
+      "title": "Word collector",
+      "body": "Learn 200 words."
+    },
+    "perfect_5": {
+      "title": "Clean run",
+      "body": "Finish 5 lessons without a mistake."
+    },
+    "first_unit": {
+      "title": "First summit",
+      "body": "Pass your first unit checkpoint."
+    },
+    "xp_1000": {
+      "title": "Four digits",
+      "body": "Earn 1000 XP."
+    },
+    "both_courses": {
+      "title": "Two valleys",
+      "body": "Start both courses."
+    }
   },
   "reference": {
     "title": "Grammar reference",
@@ -231,9 +267,18 @@
     "betaNote": "The Gheg course follows Kosovo (Prishtina-area) speech. It has not been reviewed by a native Gheg speaker yet, and Gheg items have no audio until someone records them.",
     "sample": "Listen to a sample",
     "choose": "Choose",
-    "short": { "standard": "Standard", "gheg": "Gheg" },
-    "otherForm": { "standard": "In Gheg", "gheg": "In Standard Albanian" },
-    "youUsed": { "standard": "You used the Gheg form", "gheg": "You used the standard form. In Gheg" }
+    "short": {
+      "standard": "Standard",
+      "gheg": "Gheg"
+    },
+    "otherForm": {
+      "standard": "In Gheg",
+      "gheg": "In Standard Albanian"
+    },
+    "youUsed": {
+      "standard": "You used the Gheg form",
+      "gheg": "You used the standard form. In Gheg"
+    }
   },
   "settings": {
     "title": "Settings",
@@ -258,7 +303,11 @@
     "reminderDenied": "Notifications are turned off for Fjalo in your system settings.",
     "typing": "Typing",
     "diacritics": "Keyboard shortcuts for special letters",
-    "diacriticsMode": { "suffix": "Letter first", "deadkey": "Mark first", "off": "Off" },
+    "diacriticsMode": {
+      "suffix": "Letter first",
+      "deadkey": "Mark first",
+      "off": "Off"
+    },
     "diacriticsHint": {
       "suffix": "Type the letter, then the mark: e: gives ë, c, gives ç, a' gives á, c^ gives č.",
       "deadkey": "Type the mark, then the letter: :e gives ë, ,c gives ç, 'a gives á, ^c gives č.",
@@ -305,5 +354,28 @@
       "5": "Small steps every day reach the summit.",
       "6": "Time for today's words?"
     }
+  },
+  "recording": {
+    "title": "Recording mode",
+    "intro": "For native speakers. Read each item aloud in a quiet room, at a natural pace. Takes are saved on this device under the file names the course expects.",
+    "mobileOnly": "Recording mode is available in the Android and iOS apps.",
+    "filter": {
+      "todo": "Not recorded",
+      "all": "All",
+      "gheg": "Gheg"
+    },
+    "saved": "Recorded",
+    "record": "Tap to record",
+    "again": "Tap to record again",
+    "stop": "Stop recording",
+    "recordingNow": "Recording… tap to stop",
+    "previous": "Back",
+    "listen": "Listen",
+    "next": "Next",
+    "nothing": "Nothing left to record here.",
+    "export_one": "Export {{count}} recording",
+    "export_other": "Export {{count}} recordings",
+    "exported_one": "Exported {{count}} recording.",
+    "exported_other": "Exported {{count}} recordings."
   }
 }

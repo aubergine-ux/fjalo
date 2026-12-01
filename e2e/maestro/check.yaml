@@ -1,0 +1,10 @@
+appId: io.github.aubergineux.fjalo
+---
+# Checks the current answer, expects it to be right, and moves on.
+- hideKeyboard
+- tapOn:
+    id: check-button
+- assertVisible:
+    id: feedback-correct
+- tapOn:
+    id: continue-button

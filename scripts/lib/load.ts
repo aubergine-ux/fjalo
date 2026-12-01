@@ -16,7 +16,10 @@ import type {
   Variant,
   Word,
 } from '../../src/content/types';
+import { audioName } from '../../src/content/audioName';
 import { planLesson } from '../../src/engine/plan';
+
+export { audioName };
 import { normalize, tokens } from '../../src/engine/text';
 
 export const CONTENT_DIR = path.resolve(__dirname, '../../content');
@@ -277,11 +280,6 @@ export function loadCourse(course: CourseId, contentDir = CONTENT_DIR): LoadedCo
   }
 
   return { bundle, rawLessons, source, issues, allowedTags };
-}
-
-/** File name used for an item's audio. Dots and dashes are not safe in Android resource names. */
-export function audioName(key: string): string {
-  return key.replace(/@|\.gheg$/g, (m) => (m === '@' ? '__' : '__gheg')).replace(/[.\-]/g, '_');
 }
 
 export function audioPaths(course: string, key: string, contentDir = CONTENT_DIR) {

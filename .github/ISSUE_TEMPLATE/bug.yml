@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in the app does not work
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where?
+      options:
+        - Android
+        - iOS
+        - Web (desktop)
+        - Web (phone)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the bottom of Settings.
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version, or browser
+      placeholder: Pixel 6a, Android 15

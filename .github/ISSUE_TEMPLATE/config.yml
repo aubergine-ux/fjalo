@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help review the course
+    url: https://github.com/aubergine-ux/fjalo/blob/main/docs/CONTENT_GUIDE.md
+    about: Native speakers can review and record content. The guide explains how.

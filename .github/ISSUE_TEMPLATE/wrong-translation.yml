@@ -1,0 +1,69 @@
+name: Wrong translation
+description: A sentence, word or explanation in a course is wrong or sounds unnatural
+title: "[content] "
+labels: [content]
+body:
+  - type: dropdown
+    id: course
+    attributes:
+      label: Course
+      options:
+        - Albanian
+        - Slovak
+    validations:
+      required: true
+  - type: dropdown
+    id: dialect
+    attributes:
+      label: Dialect
+      description: Albanian only. Which form is the problem in?
+      options:
+        - Not applicable
+        - Standard Albanian (Tosk)
+        - Gheg
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: sentence
+    attributes:
+      label: What the app shows
+      description: The sentence or word, exactly as it appears.
+      placeholder: Si e ke emrin?
+    validations:
+      required: true
+  - type: input
+    id: better
+    attributes:
+      label: What it should be
+      placeholder: Leave empty if you are not sure
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The translation is wrong
+        - Correct, but nobody says it this way
+        - My correct answer was marked wrong
+        - Spelling or diacritics
+        - The explanation is wrong or confusing
+        - The audio is wrong
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: If your answer was rejected, write the answer you gave.
+  - type: dropdown
+    id: native
+    attributes:
+      label: Are you a native speaker of this language?
+      options:
+        - "Yes"
+        - "Yes, of this dialect (Gheg)"
+        - "No, but I am fluent"
+        - "No, I am a learner"
+    validations:
+      required: true

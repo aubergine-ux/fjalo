@@ -1,0 +1,16 @@
+# Short culture notes shown in the reference tab under "Dialect differences".
+- id: sq.n.one-language
+  title: One language, two traditions
+  body: "The Shkumbin river in central Albania is the traditional border: Gheg to the north, Tosk to the south. The standard language, fixed in 1972, is based mostly on Tosk. People from both sides understand each other, read the same books and watch the same television."
+
+- id: sq.n.kosovo-shkoder
+  title: Kosovo and Shkodër do not sound the same
+  body: "Gheg is a family of dialects, not one. This course follows everyday Kosovo speech. In Shkodër, in north-western Albania, nasal vowels are stronger (âsht with a clearly nasal a, where Prishtina says something close to osht), speech is slower and more melodic, and some words differ. If you learn the Kosovo forms here, you will be understood in Shkodër, and you will notice the difference at once."
+
+- id: sq.n.writing
+  title: Gheg in writing
+  body: "Gheg has no official spelling. Schools, newspapers and officials in Kosovo write Standard Albanian, and people switch to Gheg when they speak, text friends or write songs and poems. That is why you will see several spellings of the same Gheg word. This course picks one and uses it consistently."
+
+- id: sq.n.kom-jom
+  title: "Kom, jom, osht"
+  body: "In casual Kosovo speech, a before a nasal sound often turns into o: kam becomes kom, jam becomes jom, âsht sounds like osht, nânë like nonë. The course writes kam, jam and âsht, which every Gheg speaker recognises, but expect to hear the o."

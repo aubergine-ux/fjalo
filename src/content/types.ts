@@ -126,6 +126,12 @@ export interface DialectPattern {
   examples: { standard: string; gheg: string; en: string }[];
 }
 
+export interface CultureNote {
+  id: string;
+  title: string;
+  body: string;
+}
+
 export interface CourseBundle {
   id: CourseId;
   version: number;
@@ -141,4 +147,5 @@ export interface CourseBundle {
   tips: Record<string, GrammarTip>;
   reference: ReferenceTable[];
   patterns: Record<string, DialectPattern>;
+  notes: CultureNote[];
 }

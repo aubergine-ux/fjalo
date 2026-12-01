@@ -79,6 +79,11 @@
   en: [how]
   pos: adverb
   tags: [question]
+  gheg:
+    text: qysh
+    accept: [si]
+    patterns: [lexical]
+    note: Si is understood everywhere, but qysh is what you hear in Kosovo.
 
 - id: sq.w.jam
   text: jam
@@ -159,6 +164,10 @@
   gender: m
   forms: { def_nom: emri, def_acc: emrin }
   tags: [noun.masc]
+  gheg:
+    text: emën
+    patterns: [rhotacism]
+    note: "Gheg keeps n where the standard has r. The definite forms are emni and emnin."
 
 - id: sq.w.quhem
   text: quhem
@@ -184,12 +193,19 @@
   pos: determiner
   tags: [possessive]
   note: Follows a masculine noun in its definite form (emri im).
+  gheg:
+    text: jem
+    patterns: [possessive]
 
 - id: sq.w.eshte
   text: është
   en: [is]
   pos: verb
   tags: [verb.jam]
+  gheg:
+    text: âsht
+    patterns: [nasal-a]
+    note: In Prishtina it sounds close to "osht".
 
 - id: sq.w.nga
   text: nga
@@ -205,6 +221,10 @@
   gender: f
   forms: { def_nom: Shqipëria }
   tags: [noun.fem, country]
+  gheg:
+    text: Shqipni
+    patterns: [rhotacism]
+    note: "The definite form is Shqipnia."
 
 - id: sq.w.kosove
   text: Kosovë
@@ -331,6 +351,9 @@
   en: [slowly]
   pos: adverb
   tags: [adverb]
+  gheg:
+    text: kadalë
+    patterns: [lexical]
 
 - id: sq.w.flisni
   text: flisni

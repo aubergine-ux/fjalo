@@ -1,0 +1,85 @@
+# The regular differences between Standard Albanian and the Gheg taught in this course
+# (everyday Kosovo speech, written with the conventions in docs/CONTENT_GUIDE.md).
+# Every gheg variant in the course names at least one of these patterns.
+
+- id: rhotacism
+  title: "r or n: emër, emën"
+  summary: "Long ago, southern Albanian turned n between vowels into r. Gheg kept the n. Where the standard language has r in such words, expect n in the north."
+  examples:
+    - { standard: emër, gheg: emën, en: name }
+    - { standard: Shqipëri, gheg: Shqipni, en: Albania }
+    - { standard: verë, gheg: venë, en: wine }
+    - { standard: i vjetër, gheg: i vjetën, en: old }
+
+- id: nasal-a
+  title: "ë or â: është, âsht"
+  summary: "Gheg has nasal vowels, and the most common one is written â. Where the standard language has a stressed ë, Gheg often has â. In Prishtina it sounds close to o; in Shkodër it stays a nasal a."
+  examples:
+    - { standard: është, gheg: âsht, en: is }
+    - { standard: bëj, gheg: bâj, en: I do }
+    - { standard: nënë, gheg: nânë, en: mother }
+    - { standard: zë, gheg: zâ, en: voice }
+
+- id: ua-ue
+  title: "ua or ue: grua, grue"
+  summary: "The standard vowel pair ua is ue in Gheg. In Kosovo it is often shortened further to a long u in speech, but ue is how it is usually written."
+  examples:
+    - { standard: grua, gheg: grue, en: woman }
+    - { standard: duar, gheg: duer, en: hands }
+    - { standard: shkruaj, gheg: shkruej, en: I write }
+    - { standard: punuar, gheg: punue, en: worked }
+
+- id: infinitive
+  title: "The Gheg infinitive: me punue"
+  summary: "Standard Albanian has no true infinitive and uses të with a conjugated verb. Gheg has one: me plus the short participle. It appears after verbs such as want, can and must."
+  examples:
+    - { standard: dua të punoj, gheg: due me punue, en: I want to work }
+    - { standard: mund të shkoj, gheg: mundem me shkue, en: I can go }
+    - { standard: për të ngrënë, gheg: për me hângër, en: (something) to eat }
+
+- id: participle
+  title: "Short participles: punuar, punue"
+  summary: "Standard participles end in -uar, -ur or -rë. Gheg participles are shorter and have no final r. The past tense with kam uses them."
+  examples:
+    - { standard: kam punuar, gheg: kam punue, en: I have worked }
+    - { standard: kam bërë, gheg: kam bâ, en: I have done }
+    - { standard: kam shkuar, gheg: kam shkue, en: I have gone }
+
+- id: future
+  title: "The future: do të, kam me"
+  summary: "The standard future is do të plus the verb. Gheg traditionally uses kam me plus the infinitive. In Kosovo you will hear both."
+  examples:
+    - { standard: do të punoj, gheg: kam me punue, en: I will work }
+    - { standard: do të shkojmë, gheg: kemi me shkue, en: we will go }
+
+- id: verb-forms
+  title: "Verb forms: ke, ki"
+  summary: "A few very common verb forms differ. The best known is the second person of kam (to have)."
+  examples:
+    - { standard: ti ke, gheg: ti ki, en: you have }
+    - { standard: ata kanë, gheg: ata kânë, en: they have }
+    - { standard: dua, gheg: due, en: I want }
+
+- id: possessive
+  title: "My and your: im, jem"
+  summary: "Possessives have their own Gheg forms. They still follow the noun."
+  examples:
+    - { standard: emri im, gheg: emni jem, en: my name }
+    - { standard: nëna ime, gheg: nâna jeme, en: my mother }
+
+- id: comparative
+  title: "More: më, ma"
+  summary: "The word that makes comparisons, më in the standard language, is ma in Gheg."
+  examples:
+    - { standard: më mirë, gheg: ma mirë, en: better }
+    - { standard: më ngadalë, gheg: ma kadalë, en: more slowly }
+
+- id: lexical
+  title: Different words
+  summary: "Some everyday words are simply different in the north. Everyone understands the standard word, and these are the ones you will hear in Kosovo."
+  examples:
+    - { standard: si, gheg: qysh, en: how }
+    - { standard: çfarë, gheg: çka, en: what }
+    - { standard: tani, gheg: tash, en: now }
+    - { standard: ngadalë, gheg: kadalë, en: slowly }
+    - { standard: këtu, gheg: qitu, en: here }

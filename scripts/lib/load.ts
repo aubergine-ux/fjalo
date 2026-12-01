@@ -126,6 +126,7 @@ export function loadCourse(course: CourseId, contentDir = CONTENT_DIR): LoadedCo
     tips: {},
     reference: [],
     patterns: {},
+    notes: [],
   };
   const rawLessons: Record<string, RawLesson> = {};
   const allowedTags = new Set<string>(list<string>(meta.tags));
@@ -277,6 +278,11 @@ export function loadCourse(course: CourseId, contentDir = CONTENT_DIR): LoadedCo
       summary: p.summary,
       examples: list(p.examples),
     } satisfies DialectPattern;
+  }
+
+  for (const n of list<any>(readYaml(path.join(dir, 'dialect', 'notes.yaml')))) {
+    if (!claim(n.id, `${course}/dialect/notes.yaml`)) continue;
+    bundle.notes.push({ id: n.id, title: n.title, body: n.body });
   }
 
   return { bundle, rawLessons, source, issues, allowedTags };

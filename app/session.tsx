@@ -11,7 +11,7 @@ import { ProgressBar } from '@/components/ProgressBar';
 import { T } from '@/components/Text';
 import { TipCard } from '@/components/TipCard';
 import { getCourse, hasAudio } from '@/content';
-import type { ExerciseSpec, Sentence, Word } from '@/content/types';
+import type { CourseBundle, ExerciseSpec, GrammarTip, Sentence, Word } from '@/content/types';
 import type { CheckResult, Verdict } from '@/engine/check';
 import { evaluate, solutionText } from '@/engine/evaluate';
 import { accuracy, answer, current, isFinished, progress, skip, startSession, type Session } from '@/engine/lesson';
@@ -38,6 +38,29 @@ function buildSpecs(kind: Kind, id: string | undefined): ExerciseSpec[] {
   return practiceSession(kind, bundle, cards, lessons, settings.dialect, now);
 }
 
+/** Tip cards for Gheg patterns that appear in this lesson and that the learner has not met yet. */
+function patternTips(bundle: CourseBundle, specs: ExerciseSpec[], seen: string[], labels: [string, string, string]): GrammarTip[] {
+  const found: string[] = [];
+  for (const spec of specs) {
+    const ids = spec.type === 'match' ? spec.words : [spec.item];
+    for (const id of ids) {
+      const item = bundle.sentences[id] ?? bundle.words[id];
+      for (const pattern of item?.gheg?.patterns ?? []) {
+        if (!seen.includes(pattern) && !found.includes(pattern) && bundle.patterns[pattern]) found.push(pattern);
+      }
+    }
+  }
+  return found.slice(0, 2).map((id) => {
+    const p = bundle.patterns[id];
+    return {
+      id,
+      title: p.title,
+      blocks: [{ p: p.summary }, { table: { head: labels, rows: p.examples.map((e) => [e.standard, e.gheg, e.en]) } }],
+      review: { status: 'draft' },
+    };
+  });
+}
+
 export default function SessionScreen() {
   const params = useLocalSearchParams<{ kind?: Kind; id?: string; tip?: string }>();
   const kind: Kind = params.kind ?? 'lesson';
@@ -51,8 +74,17 @@ export default function SessionScreen() {
   const [specs] = useState(() => buildSpecs(kind, params.id));
   const [session, setSession] = useState<Session>(() => startSession(specs));
   const [speechOk, setSpeechOk] = useState<boolean | null>(null);
-  const tip = params.tip ? bundle.tips[params.tip] : undefined;
-  const [phase, setPhase] = useState<'tip' | 'answer' | 'feedback'>(tip ? 'tip' : 'answer');
+  const [tips] = useState<GrammarTip[]>(() => {
+    const grammar = params.tip && bundle.tips[params.tip] ? [bundle.tips[params.tip]] : [];
+    const wantsDialect = kind === 'lesson' && course === 'sq' && (settings.dialect === 'gheg' || settings.showBothDialects);
+    const dialect = wantsDialect
+      ? patternTips(bundle, specs, settings.seenPatterns, [t('dialect.short.standard'), t('dialect.short.gheg'), t('reference.meaning')])
+      : [];
+    return [...grammar, ...dialect];
+  });
+  const [tipIndex, setTipIndex] = useState(0);
+  const tip = tips[tipIndex];
+  const [phase, setPhase] = useState<'tip' | 'answer' | 'feedback'>(tips.length ? 'tip' : 'answer');
   const [value, setValueState] = useState('');
   // Enter can arrive before the last keystroke has re-rendered, so checking reads the newest text from a ref.
   const latestValue = useRef('');
@@ -243,7 +275,7 @@ export default function SessionScreen() {
       <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
         <View style={styles.column}>
           {phase === 'tip' && tip ? (
-            <TipCard tip={tip} />
+            <TipCard key={tip.id} tip={tip} />
           ) : exercise && speechOk !== null ? (
             <ExerciseView
               key={`${head!.index}-${head!.attempts}`}
@@ -264,7 +296,17 @@ export default function SessionScreen() {
       {phase === 'tip' && (
         <View style={[styles.footer, { paddingBottom: insets.bottom + space.lg }]}>
           <View style={styles.column}>
-            <Button testID="tip-start" label={t('lesson.startLesson')} onPress={() => setPhase('answer')} />
+            <Button
+              testID="tip-start"
+              label={tipIndex < tips.length - 1 ? t('common.continue') : t('lesson.startLesson')}
+              onPress={() => {
+                if (bundle.patterns[tip.id] && !settings.seenPatterns.includes(tip.id)) {
+                  store.updateSettings({ seenPatterns: [...store.getState().settings.seenPatterns, tip.id] });
+                }
+                if (tipIndex < tips.length - 1) setTipIndex(tipIndex + 1);
+                else setPhase('answer');
+              }}
+            />
           </View>
         </View>
       )}

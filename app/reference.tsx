@@ -92,6 +92,11 @@ export default function ReferenceScreen() {
               />
             </Fold>
           ))}
+          {bundle.notes.map((n) => (
+            <Fold key={n.id} testID={`ref-${n.id}`} title={n.title}>
+              <T>{n.body}</T>
+            </Fold>
+          ))}
         </View>
       )}
 

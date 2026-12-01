@@ -23,6 +23,8 @@ export interface Settings {
   /** False until the learner has seen the dialect choice screen. */
   dialectChosen: boolean;
   showBothDialects: boolean;
+  /** Dialect patterns whose tip card the learner has already seen. */
+  seenPatterns: string[];
   sounds: boolean;
   haptics: boolean;
   animations: boolean;
@@ -43,6 +45,7 @@ export const defaultSettings: Settings = {
   dialect: 'standard',
   dialectChosen: false,
   showBothDialects: false,
+  seenPatterns: [],
   sounds: true,
   haptics: true,
   animations: true,

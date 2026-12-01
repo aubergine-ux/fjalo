@@ -87,6 +87,10 @@
     - when: [jeni]
       say: "Jeni goes with ju, the polite or plural \"you\". To a friend, say je."
   tags: [question, verb.jam, informal]
+  gheg:
+    text: "Qysh je?"
+    accept: ["Si je?", "Qysh je ti?"]
+    patterns: [lexical]
 
 - id: sq.s.greet-021
   text: Jam mirë.
@@ -140,6 +144,10 @@
   accept: ["Mirëdita, si je ti?"]
   accept_en: ["Good afternoon, how are you?", "Hello, how are you?"]
   tags: [greeting, question, verb.jam, informal]
+  gheg:
+    text: "Mirëdita, qysh je?"
+    accept: ["Mirëdita, si je?"]
+    patterns: [lexical]
 
 - id: sq.s.greet-028
   text: Si jeni?
@@ -150,6 +158,10 @@
     - when: [je]
       say: "Je goes with ti, for one person you know well. For the polite form, say jeni."
   tags: [question, verb.jam, formal]
+  gheg:
+    text: "Qysh jeni?"
+    accept: ["Si jeni?", "Qysh jeni ju?"]
+    patterns: [lexical]
 
 - id: sq.s.greet-029
   text: Nuk jam mirë.
@@ -205,6 +217,10 @@
   context: formal
   accept: ["Mirëmbrëma, si jeni ju?"]
   tags: [greeting, question, verb.jam, formal]
+  gheg:
+    text: "Mirëmbrëma, qysh jeni?"
+    accept: ["Mirëmbrëma, si jeni?"]
+    patterns: [lexical]
 
 # Introductions
 - id: sq.s.greet-040
@@ -245,6 +261,10 @@
     - when: [emër]
       say: "\"My name\" needs the definite form: emri im, not {given} im."
   tags: [statement, possessive, definite.nominative, verb.jam]
+  gheg:
+    text: "Emni jem âsht Ben."
+    accept: ["Emni em âsht Ben.", "Unë quhem Ben.", "Quhem Ben."]
+    patterns: [rhotacism, possessive, nasal-a]
 
 - id: sq.s.greet-044
   text: Si e ke emrin?
@@ -256,6 +276,10 @@
     - when: [emri, emër]
       say: "The name is the object of ke here, so it takes the definite accusative: emrin, not {given}."
   tags: [question, definite.accusative, informal]
+  gheg:
+    text: "Qysh e ki emnin?"
+    accept: ["Si e ki emnin?", "Si quhesh?"]
+    patterns: [lexical, verb-forms, rhotacism]
 
 - id: sq.s.greet-045
   text: Unë jam Ana.
@@ -312,6 +336,10 @@
     - when: [Shqipëri]
       say: "After nga, a country takes its definite form: Shqipëria, not {given}."
   tags: [statement, preposition.nga, definite.nominative, country]
+  gheg:
+    text: "Jam nga Shqipnia."
+    accept: ["Unë jam nga Shqipnia.", "Jam prej Shqipnie."]
+    patterns: [rhotacism]
 
 - id: sq.s.greet-053
   text: Unë jam nga Anglia.
@@ -338,6 +366,10 @@
     - when: [Kosovë]
       say: "After nga, a country takes its definite form: Kosova, not {given}."
   tags: [statement, preposition.nga, definite.nominative, country]
+  gheg:
+    text: "Ana âsht nga Kosova."
+    accept: ["Ana âsht prej Kosove."]
+    patterns: [nasal-a]
 
 - id: sq.s.greet-056
   text: Gëzohem që u njohëm.
@@ -358,6 +390,9 @@
   text: Ai është mësues.
   en: He is a teacher.
   tags: [statement, verb.jam, noun.masc]
+  gheg:
+    text: "Ai âsht mësues."
+    patterns: [nasal-a]
 
 - id: sq.s.greet-061
   text: Ajo është mësuese.
@@ -366,6 +401,9 @@
     - when: [mësues]
       say: "For a woman, use the feminine form mësuese."
   tags: [statement, verb.jam, noun.fem]
+  gheg:
+    text: "Ajo âsht mësuese."
+    patterns: [nasal-a]
 
 - id: sq.s.greet-062
   text: Unë jam student.
@@ -380,6 +418,9 @@
     - when: [student]
       say: "For a woman, use the feminine form studente."
   tags: [statement, verb.jam, noun.fem]
+  gheg:
+    text: "Ajo âsht studente."
+    patterns: [nasal-a]
 
 - id: sq.s.greet-064
   text: Ai është nga Shqipëria.
@@ -388,6 +429,10 @@
     - when: [Shqipëri]
       say: "After nga, a country takes its definite form: Shqipëria, not {given}."
   tags: [statement, verb.jam, preposition.nga, country]
+  gheg:
+    text: "Ai âsht nga Shqipnia."
+    accept: ["Ai âsht prej Shqipnie."]
+    patterns: [nasal-a, rhotacism]
 
 - id: sq.s.greet-065
   text: Ajo nuk është mësuese.
@@ -396,6 +441,10 @@
   feedback:
     - say: Nuk goes directly before the verb.
   tags: [statement, negation, verb.jam, noun.fem]
+  gheg:
+    text: "Ajo nuk âsht mësuese."
+    accept: ["Ajo s'âsht mësuese."]
+    patterns: [nasal-a]
 
 - id: sq.s.greet-066
   text: Ti je student?
@@ -409,6 +458,9 @@
   text: Ben është student dhe Ana është mësuese.
   en: Ben is a student and Ana is a teacher.
   tags: [statement, verb.jam, conjunction]
+  gheg:
+    text: "Ben âsht student dhe Ana âsht mësuese."
+    patterns: [nasal-a]
 
 # Getting by
 - id: sq.s.greet-070
@@ -510,6 +562,10 @@
   accept: ["Ju lutem, flisni më ngadalë."]
   accept_en: ["Speak more slowly, please.", "Please speak slower.", "Speak slower, please."]
   tags: [politeness, verb.present, formal, adverb]
+  gheg:
+    text: "Flisni ma kadalë, ju lutem."
+    accept: ["Ju lutem, flisni ma kadalë."]
+    patterns: [comparative, lexical]
 
 - id: sq.s.greet-085
   text: Kuptoj pak shqip.

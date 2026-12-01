@@ -1,0 +1,626 @@
+# One to ten
+- id: sk.s.num-001
+  text: Jeden, dva, tri.
+  en: One, two, three.
+  accept_en: ["1, 2, 3"]
+  tags: [numeral]
+
+- id: sk.s.num-002
+  text: Tri, štyri, päť.
+  en: Three, four, five.
+  accept_en: ["3, 4, 5"]
+  tags: [numeral]
+
+- id: sk.s.num-003
+  text: Nula, jeden, dva.
+  en: Zero, one, two.
+  accept_en: ["0, 1, 2"]
+  tags: [numeral]
+
+- id: sk.s.num-004
+  text: Dva a tri je päť.
+  en: Two and three is five.
+  accept: [Dva plus tri je päť.]
+  accept_en: [Two plus three is five., Two and three makes five., Two and three are five., 2 and 3 is 5]
+  tags: [numeral, statement]
+
+- id: sk.s.num-005
+  text: Jeden a tri je štyri.
+  en: One and three is four.
+  accept: [Jeden plus tri je štyri.]
+  accept_en: [One plus three is four., One and three makes four., One and three are four., 1 and 3 is 4]
+  tags: [numeral, statement]
+
+- id: sk.s.num-006
+  text: Dva a dva je štyri.
+  en: Two and two is four.
+  accept: [Dva plus dva je štyri.]
+  accept_en: [Two plus two is four., Two and two makes four., Two and two are four., 2 and 2 is 4]
+  tags: [numeral, statement]
+
+- id: sk.s.num-010
+  text: Šesť, sedem, osem.
+  en: Six, seven, eight.
+  accept_en: ["6, 7, 8"]
+  tags: [numeral]
+
+- id: sk.s.num-011
+  text: Osem, deväť, desať.
+  en: Eight, nine, ten.
+  accept_en: ["8, 9, 10"]
+  tags: [numeral]
+
+- id: sk.s.num-012
+  text: Päť a päť je desať.
+  en: Five and five is ten.
+  accept: [Päť plus päť je desať.]
+  accept_en: [Five plus five is ten., Five and five makes ten., Five and five are ten., 5 and 5 is 10]
+  tags: [numeral, statement]
+
+- id: sk.s.num-013
+  text: Tri a štyri je sedem.
+  en: Three and four is seven.
+  accept: [Tri plus štyri je sedem.]
+  accept_en: [Three plus four is seven., Three and four makes seven., Three and four are seven., 3 and 4 is 7]
+  tags: [numeral, statement]
+
+- id: sk.s.num-014
+  text: Koľko je dva a štyri?
+  en: How much is two and four?
+  accept: [Koľko je dva plus štyri?]
+  accept_en: [What is two and four?, What is two plus four?, How much is two plus four?, How much is 2 and 4?]
+  tags: [numeral, question]
+
+- id: sk.s.num-015
+  text: Dva a štyri je šesť.
+  en: Two and four is six.
+  accept: [Dva plus štyri je šesť.]
+  accept_en: [Two plus four is six., Two and four makes six., Two and four are six., 2 and 4 is 6]
+  tags: [numeral, statement]
+
+- id: sk.s.num-016
+  text: Päť a štyri je deväť.
+  en: Five and four is nine.
+  accept: [Päť plus štyri je deväť.]
+  accept_en: [Five plus four is nine., Five and four makes nine., Five and four are nine., 5 and 4 is 9]
+  tags: [numeral, statement]
+
+# To a hundred
+- id: sk.s.num-020
+  text: Desať a jeden je jedenásť.
+  en: Ten and one is eleven.
+  accept: [Desať plus jeden je jedenásť.]
+  accept_en: [Ten plus one is eleven., Ten and one makes eleven., 10 and 1 is 11]
+  tags: [numeral, statement]
+
+- id: sk.s.num-021
+  text: Desať a dva je dvanásť.
+  en: Ten and two is twelve.
+  accept: [Desať plus dva je dvanásť.]
+  accept_en: [Ten plus two is twelve., Ten and two makes twelve., 10 and 2 is 12]
+  tags: [numeral, statement]
+
+- id: sk.s.num-022
+  text: Jedenásť, dvanásť, trinásť.
+  en: Eleven, twelve, thirteen.
+  accept_en: ["11, 12, 13"]
+  tags: [numeral]
+
+- id: sk.s.num-023
+  text: Desať a päť je pätnásť.
+  en: Ten and five is fifteen.
+  accept: [Desať plus päť je pätnásť.]
+  accept_en: [Ten plus five is fifteen., Ten and five makes fifteen., 10 and 5 is 15]
+  tags: [numeral, statement]
+
+- id: sk.s.num-024
+  text: Desať a desať je dvadsať.
+  en: Ten and ten is twenty.
+  accept: [Desať plus desať je dvadsať.]
+  accept_en: [Ten plus ten is twenty., Ten and ten makes twenty., 10 and 10 is 20]
+  tags: [numeral, statement]
+
+- id: sk.s.num-025
+  text: Trinásť, štrnásť, pätnásť.
+  en: Thirteen, fourteen, fifteen.
+  accept_en: ["13, 14, 15"]
+  tags: [numeral]
+
+- id: sk.s.num-026
+  text: Koľko je sedem a sedem?
+  en: How much is seven and seven?
+  accept: [Koľko je sedem plus sedem?]
+  accept_en: [What is seven and seven?, What is seven plus seven?, How much is seven plus seven?, How much is 7 and 7?]
+  tags: [numeral, question]
+
+- id: sk.s.num-027
+  text: Sedem a sedem je štrnásť.
+  en: Seven and seven is fourteen.
+  accept: [Sedem plus sedem je štrnásť.]
+  accept_en: [Seven plus seven is fourteen., Seven and seven makes fourteen., 7 and 7 is 14]
+  tags: [numeral, statement]
+
+- id: sk.s.num-030
+  text: Šestnásť, sedemnásť, osemnásť.
+  en: Sixteen, seventeen, eighteen.
+  accept_en: ["16, 17, 18"]
+  tags: [numeral]
+
+- id: sk.s.num-031
+  text: Devätnásť a jeden je dvadsať.
+  en: Nineteen and one is twenty.
+  accept: [Devätnásť plus jeden je dvadsať.]
+  accept_en: [Nineteen plus one is twenty., Nineteen and one makes twenty., 19 and 1 is 20]
+  tags: [numeral, statement]
+
+- id: sk.s.num-032
+  text: Dvadsať a desať je tridsať.
+  en: Twenty and ten is thirty.
+  accept: [Dvadsať plus desať je tridsať.]
+  accept_en: [Twenty plus ten is thirty., Twenty and ten makes thirty., 20 and 10 is 30]
+  tags: [numeral, statement]
+
+- id: sk.s.num-033
+  text: Tridsať a desať je štyridsať.
+  en: Thirty and ten is forty.
+  accept: [Tridsať plus desať je štyridsať.]
+  accept_en: [Thirty plus ten is forty., Thirty and ten makes forty., 30 and 10 is 40]
+  tags: [numeral, statement]
+
+- id: sk.s.num-034
+  text: Štyridsať a desať je päťdesiat.
+  en: Forty and ten is fifty.
+  accept: [Štyridsať plus desať je päťdesiat.]
+  accept_en: [Forty plus ten is fifty., Forty and ten makes fifty., 40 and 10 is 50]
+  tags: [numeral, statement]
+
+- id: sk.s.num-035
+  text: Osem a osem je šestnásť.
+  en: Eight and eight is sixteen.
+  accept: [Osem plus osem je šestnásť.]
+  accept_en: [Eight plus eight is sixteen., Eight and eight makes sixteen., 8 and 8 is 16]
+  tags: [numeral, statement]
+
+- id: sk.s.num-036
+  text: Deväť a deväť je osemnásť.
+  en: Nine and nine is eighteen.
+  accept: [Deväť plus deväť je osemnásť.]
+  accept_en: [Nine plus nine is eighteen., Nine and nine makes eighteen., 9 and 9 is 18]
+  tags: [numeral, statement]
+
+- id: sk.s.num-037
+  text: Desať a sedem je sedemnásť.
+  en: Ten and seven is seventeen.
+  accept: [Desať plus sedem je sedemnásť.]
+  accept_en: [Ten plus seven is seventeen., Ten and seven makes seventeen., 10 and 7 is 17]
+  tags: [numeral, statement]
+
+- id: sk.s.num-040
+  text: Päťdesiat a desať je šesťdesiat.
+  en: Fifty and ten is sixty.
+  accept: [Päťdesiat plus desať je šesťdesiat.]
+  accept_en: [Fifty plus ten is sixty., Fifty and ten makes sixty., 50 and 10 is 60]
+  tags: [numeral, statement]
+
+- id: sk.s.num-041
+  text: Sedemdesiat, osemdesiat, deväťdesiat.
+  en: Seventy, eighty, ninety.
+  accept_en: ["70, 80, 90"]
+  tags: [numeral]
+
+- id: sk.s.num-042
+  text: Päťdesiat a päťdesiat je sto.
+  en: Fifty and fifty is a hundred.
+  accept: [Päťdesiat plus päťdesiat je sto.]
+  accept_en: [Fifty plus fifty is a hundred., Fifty and fifty is one hundred., Fifty and fifty makes a hundred., 50 and 50 is 100]
+  tags: [numeral, statement]
+
+- id: sk.s.num-043
+  text: Dvadsať a jeden je dvadsaťjeden.
+  en: Twenty and one is twenty-one.
+  accept: [Dvadsať plus jeden je dvadsaťjeden.]
+  accept_en: [Twenty plus one is twenty-one., Twenty and one makes twenty-one., 20 and 1 is 21, Twenty and one is twenty one.]
+  feedback:
+    - say: "Tens and ones are written together, tens first: dvadsaťjeden."
+  tags: [numeral, statement]
+
+- id: sk.s.num-044
+  text: Deväťdesiat a desať je sto.
+  en: Ninety and ten is a hundred.
+  accept: [Deväťdesiat plus desať je sto.]
+  accept_en: [Ninety plus ten is a hundred., Ninety and ten is one hundred., Ninety and ten makes a hundred., 90 and 10 is 100]
+  tags: [numeral, statement]
+
+- id: sk.s.num-045
+  text: Koľko je štyridsať a tridsať?
+  en: How much is forty and thirty?
+  accept: [Koľko je štyridsať plus tridsať?]
+  accept_en: [What is forty and thirty?, What is forty plus thirty?, How much is forty plus thirty?, How much is 40 and 30?]
+  tags: [numeral, question]
+
+- id: sk.s.num-046
+  text: Štyridsať a tridsať je sedemdesiat.
+  en: Forty and thirty is seventy.
+  accept: [Štyridsať plus tridsať je sedemdesiat.]
+  accept_en: [Forty plus thirty is seventy., Forty and thirty makes seventy., 40 and 30 is 70]
+  tags: [numeral, statement]
+
+- id: sk.s.num-047
+  text: Osemdesiat, deväťdesiat, sto.
+  en: Eighty, ninety, a hundred.
+  accept_en: ["Eighty, ninety, one hundred.", "80, 90, 100"]
+  tags: [numeral]
+
+# How old?
+- id: sk.s.num-050
+  text: Koľko máš rokov?
+  en: How old are you?
+  context: informal
+  accept: [Koľko rokov máš?, Koľko máš ty rokov?]
+  feedback:
+    - when: [máte]
+      say: "Máte goes with vy, the polite form. To a friend, say máš."
+    - say: "Slovak asks \"how many years do you have?\": Koľko máš rokov?"
+  tags: [question, age, verb.mat, informal]
+
+- id: sk.s.num-051
+  text: Koľko máte rokov?
+  en: How old are you?
+  context: formal
+  accept: [Koľko rokov máte?]
+  feedback:
+    - when: [máš]
+      say: "Máš goes with ty. The polite form is máte."
+  tags: [question, age, verb.mat, formal]
+
+- id: sk.s.num-052
+  text: Mám dvadsať rokov.
+  en: I am twenty years old.
+  accept: [Ja mám dvadsať rokov.]
+  accept_en: [I am twenty., I am 20 years old., I am 20.]
+  feedback:
+    - when: [som]
+      say: "For age Slovak uses mať, not byť: mám dvadsať rokov, literally \"I have twenty years\"."
+    - when: [roky, rok]
+      say: "From five up, the counted noun is in the genitive plural: rokov, not {given}."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-053
+  text: Mám dvadsaťjeden rokov.
+  en: I am twenty-one years old.
+  accept: [Ja mám dvadsaťjeden rokov.]
+  accept_en: [I am twenty-one., I am 21 years old., I am 21., I am twenty one years old.]
+  feedback:
+    - when: [som]
+      say: "For age Slovak uses mať, not byť: mám dvadsaťjeden rokov."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-054
+  text: Peter má tri roky.
+  en: Peter is three years old.
+  accept_en: [Peter is three., Peter is 3 years old., Peter is 3.]
+  feedback:
+    - when: [rokov]
+      say: "With two, three and four the noun is in the plural: roky. Rokov starts at five."
+    - when: [rok]
+      say: "With two, three and four the noun is in the plural: tri roky, not tri {given}."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-055
+  text: Jana má jeden rok.
+  en: Jana is one year old.
+  accept_en: [Jana is one., Jana is 1 year old., Jana is a year old.]
+  feedback:
+    - when: [roky, rokov]
+      say: "One is singular: jeden rok."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-056
+  text: Ona má len štyri roky.
+  en: She is only four years old.
+  accept: [Má len štyri roky.]
+  accept_en: [She is only four., She is just four years old., She is only 4 years old., She is only 4.]
+  feedback:
+    - when: [rokov]
+      say: "With two, three and four the noun is in the plural: štyri roky."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-057
+  text: On má už päť rokov.
+  en: He is already five years old.
+  accept: [Má už päť rokov., On už má päť rokov., Už má päť rokov.]
+  accept_en: [He is already five., He is five years old already., He is already 5 years old., He is already 5.]
+  feedback:
+    - when: [roky]
+      say: "From five up, the counted noun is in the genitive plural: päť rokov."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-060
+  text: Mám tridsať rokov.
+  en: I am thirty years old.
+  accept: [Ja mám tridsať rokov.]
+  accept_en: [I am thirty., I am 30 years old., I am 30.]
+  feedback:
+    - when: [som]
+      say: "For age Slovak uses mať, not byť: mám tridsať rokov."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-061
+  text: Má dva roky.
+  en: He is two years old.
+  accept: [On má dva roky., Ona má dva roky.]
+  accept_en: [She is two years old., He is two., She is two., He is 2 years old., She is 2 years old.]
+  feedback:
+    - when: [rokov]
+      say: "With two, three and four the noun is in the plural: dva roky."
+    - when: [dve]
+      say: "Rok is masculine, so two is dva: dva roky."
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-062
+  text: Koľko má rokov?
+  en: How old is he?
+  accept: [Koľko rokov má?, Koľko má on rokov?, Koľko má ona rokov?]
+  accept_en: [How old is she?]
+  tags: [question, age, verb.mat]
+
+- id: sk.s.num-063
+  text: Učiteľ má štyridsať rokov.
+  en: The teacher is forty years old.
+  accept_en: [The teacher is forty., The teacher is 40 years old., The teacher is 40.]
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-064
+  text: Študentka má devätnásť rokov.
+  en: The student is nineteen years old.
+  accept_en: [The student is nineteen., The student is 19 years old., The student is 19.]
+  tags: [statement, age, verb.mat, number.agreement]
+
+- id: sk.s.num-065
+  text: Mám osemnásť rokov.
+  en: I am eighteen years old.
+  accept: [Ja mám osemnásť rokov.]
+  accept_en: [I am eighteen., I am 18 years old., I am 18.]
+  feedback:
+    - when: [som]
+      say: "For age Slovak uses mať, not byť: mám osemnásť rokov."
+  tags: [statement, age, verb.mat, number.agreement]
+
+# Prices
+- id: sk.s.num-070
+  text: Koľko to stojí?
+  en: How much does it cost?
+  accept: [Koľko stojí to?, Čo to stojí?]
+  accept_en: [How much is it?, How much does this cost?, How much is this?, How much does that cost?, How much is that?]
+  tags: [question, price]
+
+- id: sk.s.num-071
+  text: Stojí to päť eur.
+  en: It costs five euros.
+  accept: [To stojí päť eur.]
+  accept_en: [It is five euros., That costs five euros., This costs five euros., It costs 5 euros.]
+  feedback:
+    - when: [eurá, euro]
+      say: "From five up, the counted noun is in the genitive plural: päť eur, not päť {given}."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-072
+  text: Stojí to dve eurá.
+  en: It costs two euros.
+  accept: [To stojí dve eurá.]
+  accept_en: [It is two euros., That costs two euros., This costs two euros., It costs 2 euros.]
+  feedback:
+    - when: [dva]
+      say: "Euro is neuter, and with neuter and feminine nouns two is dve: dve eurá."
+    - when: [eur, euro]
+      say: "With two, three and four the noun is in the plural: dve eurá."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-073
+  text: Stojí to jedno euro.
+  en: It costs one euro.
+  accept: [To stojí jedno euro., Stojí to euro.]
+  accept_en: [It is one euro., It costs a euro., That costs one euro., It costs 1 euro.]
+  feedback:
+    - when: [jeden, jedna]
+      say: "Euro is neuter, so one is jedno: jedno euro."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-074
+  text: Stojí to tri eurá.
+  en: It costs three euros.
+  accept: [To stojí tri eurá.]
+  accept_en: [It is three euros., That costs three euros., This costs three euros., It costs 3 euros.]
+  feedback:
+    - when: [eur, euro]
+      say: "With two, three and four the noun is in the plural: tri eurá."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-075
+  text: To je drahé.
+  en: That is expensive.
+  accept: [Je to drahé.]
+  accept_en: [This is expensive., It is expensive.]
+  tags: [statement, price, adjective.agreement]
+
+- id: sk.s.num-076
+  text: To nie je drahé.
+  en: That is not expensive.
+  accept: [Nie je to drahé.]
+  accept_en: [This is not expensive., It is not expensive.]
+  tags: [statement, negation, price, adjective.agreement]
+
+- id: sk.s.num-077
+  text: To je lacné.
+  en: That is cheap.
+  accept: [Je to lacné.]
+  accept_en: [This is cheap., It is cheap.]
+  tags: [statement, price, adjective.agreement]
+
+- id: sk.s.num-078
+  text: Stojí to desať eur a päťdesiat centov.
+  en: It costs ten euros and fifty cents.
+  accept: [To stojí desať eur a päťdesiat centov.]
+  accept_en: [It is ten euros and fifty cents., That costs ten euros and fifty cents., It costs 10 euros and 50 cents., It costs ten euros fifty.]
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-080
+  text: Spolu to stojí dvadsať eur.
+  en: Together it costs twenty euros.
+  accept: [Spolu stojí to dvadsať eur., Stojí to spolu dvadsať eur., To stojí spolu dvadsať eur.]
+  accept_en: [In total it costs twenty euros., It costs twenty euros in total., It costs twenty euros altogether., Altogether it costs twenty euros., Together it costs 20 euros.]
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-081
+  text: To je veľa.
+  en: That is a lot.
+  accept: [Je to veľa.]
+  accept_en: [This is a lot., It is a lot., That is much.]
+  tags: [statement, adverb]
+
+- id: sk.s.num-082
+  text: To je málo.
+  en: That is not much.
+  accept: [Je to málo.]
+  accept_en: [That is little., It is not much., This is not much., That is too little., It is little.]
+  tags: [statement, adverb]
+
+- id: sk.s.num-083
+  text: Stojí to štyri eurá.
+  en: It costs four euros.
+  accept: [To stojí štyri eurá.]
+  accept_en: [It is four euros., That costs four euros., This costs four euros., It costs 4 euros.]
+  feedback:
+    - when: [eur, euro]
+      say: "With two, three and four the noun is in the plural: štyri eurá."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-084
+  text: Stojí to sto eur.
+  en: It costs a hundred euros.
+  accept: [To stojí sto eur.]
+  accept_en: [It costs one hundred euros., It is a hundred euros., That costs a hundred euros., It costs 100 euros.]
+  feedback:
+    - when: [eurá, euro]
+      say: "From five up, the counted noun is in the genitive plural: sto eur."
+  tags: [statement, price, number.agreement]
+
+- id: sk.s.num-085
+  text: To je veľmi drahé.
+  en: That is very expensive.
+  accept: [Je to veľmi drahé.]
+  accept_en: [This is very expensive., It is very expensive.]
+  tags: [statement, price, adjective.agreement]
+
+- id: sk.s.num-086
+  text: To je veľmi lacné.
+  en: That is very cheap.
+  accept: [Je to veľmi lacné.]
+  accept_en: [This is very cheap., It is very cheap.]
+  tags: [statement, price, adjective.agreement]
+
+- id: sk.s.num-087
+  text: Stojí to len jeden cent.
+  en: It costs only one cent.
+  accept: [To stojí len jeden cent.]
+  accept_en: [It only costs one cent., It is only one cent., It costs just one cent., It costs only a cent.]
+  tags: [statement, price, number.agreement]
+
+# What time is it?
+- id: sk.s.num-090
+  text: Koľko je hodín?
+  en: What time is it?
+  accept: [Koľko je teraz hodín?]
+  accept_en: [What is the time?]
+  feedback:
+    - say: "Slovak asks \"how many hours is it?\": Koľko je hodín?"
+  tags: [question, time]
+
+- id: sk.s.num-091
+  text: Je jedna hodina.
+  en: It is one o'clock.
+  accept: [Je jedna.]
+  accept_en: [It is one., It is 1 o'clock.]
+  feedback:
+    - when: [jeden, jedno]
+      say: "Hodina is feminine, so one is jedna: jedna hodina."
+  tags: [statement, time, number.agreement]
+
+- id: sk.s.num-092
+  text: Sú dve hodiny.
+  en: It is two o'clock.
+  accept: [Sú dve.]
+  accept_en: [It is two., It is 2 o'clock.]
+  feedback:
+    - when: [je]
+      say: "With two, three and four the verb is plural: sú dve hodiny."
+    - when: [dva]
+      say: "Hodina is feminine, so two is dve: dve hodiny."
+    - when: [hodín, hodina]
+      say: "With two, three and four the noun is in the plural: dve hodiny."
+  tags: [statement, time, number.agreement, verb.byt]
+
+- id: sk.s.num-093
+  text: Sú tri hodiny.
+  en: It is three o'clock.
+  accept: [Sú tri.]
+  accept_en: [It is three., It is 3 o'clock.]
+  feedback:
+    - when: [je]
+      say: "With two, three and four the verb is plural: sú tri hodiny."
+    - when: [hodín, hodina]
+      say: "With two, three and four the noun is in the plural: tri hodiny."
+  tags: [statement, time, number.agreement, verb.byt]
+
+- id: sk.s.num-094
+  text: Sú štyri hodiny.
+  en: It is four o'clock.
+  accept: [Sú štyri.]
+  accept_en: [It is four., It is 4 o'clock.]
+  feedback:
+    - when: [je]
+      say: "With two, three and four the verb is plural: sú štyri hodiny."
+  tags: [statement, time, number.agreement, verb.byt]
+
+- id: sk.s.num-095
+  text: Je päť hodín.
+  en: It is five o'clock.
+  accept: [Je päť.]
+  accept_en: [It is five., It is 5 o'clock.]
+  feedback:
+    - when: [sú]
+      say: "From five up the verb goes back to the singular: je päť hodín."
+    - when: [hodiny, hodina]
+      say: "From five up, the counted noun is in the genitive plural: päť hodín."
+  tags: [statement, time, number.agreement, verb.byt]
+
+- id: sk.s.num-096
+  text: Je desať hodín.
+  en: It is ten o'clock.
+  accept: [Je desať.]
+  accept_en: [It is ten., It is 10 o'clock.]
+  feedback:
+    - when: [sú]
+      say: "From five up the verb goes back to the singular: je desať hodín."
+  tags: [statement, time, number.agreement, verb.byt]
+
+- id: sk.s.num-097
+  text: Teraz je sedem hodín.
+  en: It is seven o'clock now.
+  accept: [Je teraz sedem hodín., Teraz je sedem.]
+  accept_en: [Now it is seven o'clock., It is now seven o'clock., It is seven now., It is 7 o'clock now.]
+  tags: [statement, time, number.agreement]
+
+- id: sk.s.num-098
+  text: Je presne dvanásť hodín.
+  en: It is exactly twelve o'clock.
+  accept: [Je presne dvanásť.]
+  accept_en: [It is exactly twelve., It is twelve o'clock exactly., It is exactly 12 o'clock.]
+  tags: [statement, time, number.agreement]
+
+- id: sk.s.num-099
+  text: Je osem hodín ráno.
+  en: It is eight o'clock in the morning.
+  accept: [Je osem ráno., Ráno je osem hodín.]
+  accept_en: [It is eight in the morning., It is 8 o'clock in the morning., It is eight a.m.]
+  tags: [statement, time, number.agreement]

@@ -1,0 +1,306 @@
+# One to ten
+- id: sk.w.nula
+  text: nula
+  en: [zero]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.jeden
+  text: jeden
+  en: [one]
+  pos: numeral
+  forms: { f: jedna, n: jedno, acc_m: jedného, acc_f: jednu }
+  tags: [numeral]
+  note: Changes with gender, like an adjective. Jeden brat, jedna sestra, jedno euro.
+
+- id: sk.w.dva
+  text: dva
+  en: [two]
+  pos: numeral
+  forms: { f_n: dve }
+  tags: [numeral]
+  note: Dva with masculine nouns, dve with feminine and neuter ones.
+
+- id: sk.w.tri
+  text: tri
+  en: [three]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.styri
+  text: štyri
+  en: [four]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.pat
+  text: päť
+  en: [five]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sest
+  text: šesť
+  en: [six]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sedem
+  text: sedem
+  en: [seven]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.osem
+  text: osem
+  en: [eight]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.devat
+  text: deväť
+  en: [nine]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.desat
+  text: desať
+  en: [ten]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.kolko
+  text: koľko
+  en: [how much, how many]
+  pos: adverb
+  tags: [question]
+
+# To a hundred
+- id: sk.w.jedenast
+  text: jedenásť
+  en: [eleven]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.dvanast
+  text: dvanásť
+  en: [twelve]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.trinast
+  text: trinásť
+  en: [thirteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.strnast
+  text: štrnásť
+  en: [fourteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.patnast
+  text: pätnásť
+  en: [fifteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.dvadsat
+  text: dvadsať
+  en: [twenty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sestnast
+  text: šestnásť
+  en: [sixteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sedemnast
+  text: sedemnásť
+  en: [seventeen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.osemnast
+  text: osemnásť
+  en: [eighteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.devatnast
+  text: devätnásť
+  en: [nineteen]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.tridsat
+  text: tridsať
+  en: [thirty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.styridsat
+  text: štyridsať
+  en: [forty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.patdesiat
+  text: päťdesiat
+  en: [fifty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sestdesiat
+  text: šesťdesiat
+  en: [sixty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sedemdesiat
+  text: sedemdesiat
+  en: [seventy]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.osemdesiat
+  text: osemdesiat
+  en: [eighty]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.devatdesiat
+  text: deväťdesiat
+  en: [ninety]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.sto
+  text: sto
+  en: [a hundred, one hundred]
+  pos: numeral
+  tags: [numeral]
+
+- id: sk.w.dvadsatjeden
+  text: dvadsaťjeden
+  en: [twenty-one]
+  pos: numeral
+  tags: [numeral]
+  note: Tens and ones are written as one word, tens first. Dvadsaťpäť is twenty-five.
+
+# How old?
+- id: sk.w.rok
+  text: rok
+  en: [year]
+  pos: noun
+  gender: m
+  forms: { pl: roky, gen_pl: rokov }
+  tags: [noun.masc, number.agreement]
+  note: Jeden rok, dva roky, päť rokov.
+
+- id: sk.w.ma-3sg
+  text: má
+  en: [has]
+  pos: verb
+  forms: { neg: nemá }
+  tags: [verb.mat]
+  note: He, she or it has.
+
+- id: sk.w.len
+  text: len
+  en: [only, just]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.uz
+  text: už
+  en: [already]
+  pos: adverb
+  tags: [adverb]
+
+# Prices
+- id: sk.w.euro
+  text: euro
+  en: [euro]
+  pos: noun
+  gender: n
+  forms: { pl: eurá, gen_pl: eur }
+  tags: [noun.neut, price, number.agreement]
+  note: Jedno euro, dve eurá, päť eur.
+
+- id: sk.w.cent
+  text: cent
+  en: [cent]
+  pos: noun
+  gender: m
+  forms: { pl: centy, gen_pl: centov }
+  tags: [noun.masc, price, number.agreement]
+
+- id: sk.w.stoji
+  text: stojí
+  en: [costs, it costs]
+  pos: verb
+  tags: [verb.present, price]
+
+- id: sk.w.drahy
+  text: drahý
+  en: [expensive]
+  pos: adjective
+  forms: { f: drahá, n: drahé }
+  tags: [adjective.agreement, price]
+
+- id: sk.w.lacny
+  text: lacný
+  en: [cheap]
+  pos: adjective
+  forms: { f: lacná, n: lacné }
+  tags: [adjective.agreement, price]
+
+- id: sk.w.spolu
+  text: spolu
+  en: [together, in total]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.vela
+  text: veľa
+  en: [a lot, much, many]
+  pos: adverb
+  tags: [adverb]
+
+- id: sk.w.malo
+  text: málo
+  en: [little, not much, few]
+  pos: adverb
+  tags: [adverb]
+
+# What time is it?
+- id: sk.w.hodina
+  text: hodina
+  en: [hour, o'clock]
+  pos: noun
+  gender: f
+  forms: { pl: hodiny, gen_pl: hodín }
+  tags: [noun.fem, time, number.agreement]
+  note: Jedna hodina, dve hodiny, päť hodín.
+
+- id: sk.w.teraz
+  text: teraz
+  en: [now]
+  pos: adverb
+  tags: [adverb, time]
+
+- id: sk.w.su
+  text: sú
+  en: [are, they are]
+  pos: verb
+  tags: [verb.byt]
+
+- id: sk.w.presne
+  text: presne
+  en: [exactly]
+  pos: adverb
+  tags: [adverb]

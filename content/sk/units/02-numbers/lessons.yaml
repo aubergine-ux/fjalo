@@ -1,0 +1,109 @@
+# A lesson lists the new words and the sentences it teaches. The build turns them
+# into exercises; hand-written drills under "exercises" are added on top.
+skills:
+  - id: sk.sk.count-10
+    title: One to ten
+    icon: numbers
+    lessons:
+      - id: sk.l.num-1
+        words: [sk.w.nula, sk.w.jeden, sk.w.dva, sk.w.tri, sk.w.styri, sk.w.pat]
+        sentences: [sk.s.num-001, sk.s.num-002, sk.s.num-003, sk.s.num-004, sk.s.num-005, sk.s.num-006]
+      - id: sk.l.num-2
+        words: [sk.w.sest, sk.w.sedem, sk.w.osem, sk.w.devat, sk.w.desat, sk.w.kolko]
+        sentences: [sk.s.num-010, sk.s.num-011, sk.s.num-012, sk.s.num-013, sk.s.num-014, sk.s.num-015, sk.s.num-016]
+
+  - id: sk.sk.count-100
+    title: To a hundred
+    icon: numbers
+    lessons:
+      - id: sk.l.num-3
+        words: [sk.w.jedenast, sk.w.dvanast, sk.w.trinast, sk.w.strnast, sk.w.patnast, sk.w.dvadsat]
+        sentences: [sk.s.num-020, sk.s.num-021, sk.s.num-022, sk.s.num-023, sk.s.num-024, sk.s.num-025, sk.s.num-026, sk.s.num-027]
+      - id: sk.l.num-4
+        words: [sk.w.sestnast, sk.w.sedemnast, sk.w.osemnast, sk.w.devatnast, sk.w.tridsat, sk.w.styridsat, sk.w.patdesiat]
+        sentences: [sk.s.num-030, sk.s.num-031, sk.s.num-032, sk.s.num-033, sk.s.num-034, sk.s.num-035, sk.s.num-036, sk.s.num-037]
+      - id: sk.l.num-5
+        words: [sk.w.sestdesiat, sk.w.sedemdesiat, sk.w.osemdesiat, sk.w.devatdesiat, sk.w.sto, sk.w.dvadsatjeden]
+        sentences: [sk.s.num-040, sk.s.num-041, sk.s.num-042, sk.s.num-043, sk.s.num-044, sk.s.num-045, sk.s.num-046, sk.s.num-047]
+
+  - id: sk.sk.age
+    title: How old?
+    icon: calendar
+    tip: sk.g.counting
+    lessons:
+      - id: sk.l.age-1
+        words: [sk.w.rok, sk.w.ma-3sg, sk.w.len, sk.w.uz]
+        sentences: [sk.s.num-050, sk.s.num-051, sk.s.num-052, sk.s.num-053, sk.s.num-054, sk.s.num-055, sk.s.num-056, sk.s.num-057]
+      - id: sk.l.age-2
+        sentences: [sk.s.num-060, sk.s.num-061, sk.s.num-062, sk.s.num-063, sk.s.num-064, sk.s.num-065]
+        exercises:
+          - type: choose_ending
+            item: sk.s.num-054
+            blank: roky
+            options: [rok, rokov]
+            tag: number.agreement
+            explain: "After two, three and four the noun is in the nominative plural: tri roky."
+          - type: choose_ending
+            item: sk.s.num-052
+            blank: rokov
+            options: [rok, roky]
+            tag: number.agreement
+            explain: "From five up the noun is in the genitive plural: dvadsať rokov."
+          - type: choose_ending
+            item: sk.s.num-055
+            blank: rok
+            options: [roky, rokov]
+            tag: number.agreement
+            explain: "One is followed by the singular: jeden rok."
+
+  - id: sk.sk.prices
+    title: Prices
+    icon: cart
+    lessons:
+      - id: sk.l.price-1
+        words: [sk.w.euro, sk.w.cent, sk.w.stoji, sk.w.drahy, sk.w.lacny]
+        sentences: [sk.s.num-070, sk.s.num-071, sk.s.num-072, sk.s.num-073, sk.s.num-074, sk.s.num-075, sk.s.num-076, sk.s.num-077, sk.s.num-078]
+      - id: sk.l.price-2
+        words: [sk.w.spolu, sk.w.vela, sk.w.malo]
+        sentences: [sk.s.num-080, sk.s.num-081, sk.s.num-082, sk.s.num-083, sk.s.num-084, sk.s.num-085, sk.s.num-086, sk.s.num-087]
+        exercises:
+          - type: choose_ending
+            item: sk.s.num-072
+            blank: eurá
+            options: [euro, eur]
+            tag: number.agreement
+            explain: "After two, three and four the noun is in the nominative plural: dve eurá."
+          - type: choose_ending
+            item: sk.s.num-071
+            blank: eur
+            options: [euro, eurá]
+            tag: number.agreement
+            explain: "From five up the noun is in the genitive plural: päť eur."
+          - type: fill_blank
+            item: sk.s.num-072
+            blank: dve
+            options: [dva, jedno]
+            tag: number.agreement
+            explain: "Euro is neuter. With neuter and feminine nouns two is dve; dva is for masculine nouns."
+
+  - id: sk.sk.time
+    title: What time is it?
+    icon: clock
+    tip: sk.g.time
+    lessons:
+      - id: sk.l.time-1
+        words: [sk.w.hodina, sk.w.teraz, sk.w.su, sk.w.presne]
+        sentences: [sk.s.num-090, sk.s.num-091, sk.s.num-092, sk.s.num-093, sk.s.num-094, sk.s.num-095, sk.s.num-096, sk.s.num-097, sk.s.num-098, sk.s.num-099]
+        exercises:
+          - type: fill_blank
+            item: sk.s.num-092
+            blank: Sú
+            options: [Je, Si]
+            tag: verb.byt
+            explain: "With two, three and four the verb is plural: sú dve hodiny. With one, and from five up, it is je."
+          - type: choose_ending
+            item: sk.s.num-095
+            blank: hodín
+            options: [hodina, hodiny]
+            tag: number.agreement
+            explain: "From five up the noun is in the genitive plural: päť hodín."
